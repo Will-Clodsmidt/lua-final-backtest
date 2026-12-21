@@ -1,0 +1,211 @@
+competicao,temporada,fase,data,hora_local,fuso,time1,time2,placar,vencedor,fonte,estadio,hipotese
+Champions League,2020-21,Final,2021-05-29,21:00,Europe/Berlin,Manchester City,Chelsea FC,0-1 (0-1),Chelsea FC,2020-21_cl.txt,,H3a
+Copa da Alemanha,2020-21,Quartas,2021-03-02,20:45,Europe/Berlin,Bor. Mönchengladbach,Borussia Dortmund,0-1 (0-0),Borussia Dortmund,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Quartas,2021-03-03,20:45,Europe/Berlin,RB Leipzig,VfL Wolfsburg,2-0 (0-0),RB Leipzig,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Quartas,2021-03-03,18:30,Europe/Berlin,Rot-Weiss Essen,Holstein Kiel,0-3 (0-2),Holstein Kiel,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Quartas,2021-04-07,18:30,Europe/Berlin,Jahn Regensburg,Werder Bremen,0-1 (0-0),Werder Bremen,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Semifinal,2021-04-30,20:30,Europe/Berlin,Werder Bremen,RB Leipzig,1-2 a.e.t. (0-0),RB Leipzig,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Semifinal,2021-05-01,20:30,Europe/Berlin,Borussia Dortmund,Holstein Kiel,5-0 (5-0),Borussia Dortmund,2020-21_de.txt,,H3b
+Copa da Alemanha,2020-21,Final,2021-05-13,20:45,Europe/Berlin,RB Leipzig,Borussia Dortmund,1-4 (0-3),Borussia Dortmund,2020-21_de.txt,,H3a
+Europa League,2020-21,Final,2021-05-26,21:00,Europe/Berlin,Villarreal CF,Manchester United,"11-10 pen. 1-1 a.e.t. (1-1, 1-0)",Villarreal CF,2020-21_el.txt,,H3a
+Copa da Inglaterra,2020-21,Quartas,2021-03-20,12:15,Europe/London,AFC Bournemouth,Southampton FC,0-3 (0-2),Southampton FC,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Quartas,2021-03-20,17:30,Europe/London,Everton FC,Manchester City,0-2 (0-0),Manchester City,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Quartas,2021-03-21,13:30,Europe/London,Chelsea FC,Sheffield United,2-0 (1-0),Chelsea FC,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Quartas,2021-03-21,17:00,Europe/London,Leicester City,Manchester United,3-1 (1-1),Leicester City,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Semifinal,2021-04-17,17:30,Europe/London,Chelsea FC,Manchester City,1-0 (0-0),Chelsea FC,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Semifinal,2021-04-18,18:30,Europe/London,Leicester City,Southampton FC,1-0 (0-0),Leicester City,2020-21_en.txt,,H3b
+Copa da Inglaterra,2020-21,Final,2021-05-15,17:15,Europe/London,Chelsea FC,Leicester City,0-1 (0-0),Leicester City,2020-21_en.txt,,H3a
+Copa da Espanha,2020-21,Quartas,2021-02-02,21:00,Europe/Madrid,UD Almería,Sevilla FC,0-1 (0-0),Sevilla FC,2020-21_es.txt,,H3b
+Copa da Espanha,2020-21,Quartas,2021-02-03,21:00,Europe/Madrid,Granada CF,FC Barcelona,"3-5 a.e.t. (2-2, 1-0)",FC Barcelona,2020-21_es.txt,,H3b
+Copa da Espanha,2020-21,Quartas,2021-02-03,19:00,Europe/Madrid,Levante UD,Villarreal CF,1-0 a.e.t. (0-0),Levante UD,2020-21_es.txt,,H3b
+Copa da Espanha,2020-21,Quartas,2021-02-04,21:00,Europe/Madrid,Real Betis,Athletic Bilbao,"1-4 pen. 1-1 a.e.t. (1-1, 0-0)",Athletic Bilbao,2020-21_es.txt,,H3b
+Copa da Espanha,2020-21,Final,2021-04-17,21:30,Europe/Madrid,FC Barcelona,Athletic Bilbao,4-0 (0-0),FC Barcelona,2020-21_es.txt,,H3a
+Copa da Itália,2020-21,Quartas,2021-01-26,20:45,Europe/Rome,Inter,AC Milan,2-1 (0-1),Inter,2020-21_it.txt,,H3b
+Copa da Itália,2020-21,Quartas,2021-01-27,20:45,Europe/Rome,Juventus,SPAL 2013 Ferrara,4-0 (2-0),Juventus,2020-21_it.txt,,H3b
+Copa da Itália,2020-21,Quartas,2021-01-27,17:45,Europe/Rome,Atalanta,Lazio Roma,3-2 (2-2),Atalanta,2020-21_it.txt,,H3b
+Copa da Itália,2020-21,Quartas,2021-01-28,21:00,Europe/Rome,SSC Napoli,Spezia Calcio,4-2 (4-0),SSC Napoli,2020-21_it.txt,,H3b
+Copa da Itália,2020-21,Final,2021-05-19,21:00,Europe/Rome,Atalanta,Juventus,1-2 (1-1),Juventus,2020-21_it.txt,,H3a
+Champions League,2021-22,Final,2022-05-28,21:35,Europe/Berlin,Liverpool FC,Real Madrid,0-1 (0-0),Real Madrid,2021-22_cl.txt,,H3a
+Conference League,2021-22,Final,2022-05-25,21:00,Europe/Berlin,AS Roma,Feyenoord,1-0 (1-0),AS Roma,2021-22_conf.txt,,H3a
+Copa da Alemanha,2021-22,Quartas,2022-03-01,20:45,Europe/Berlin,1. FC Union Berlin,FC St. Pauli,2-1 (1-1),1. FC Union Berlin,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Quartas,2022-03-02,18:30,Europe/Berlin,Hannover 96,RB Leipzig,0-4 (0-2),RB Leipzig,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Quartas,2022-03-02,20:45,Europe/Berlin,VfL Bochum,SC Freiburg,"1-2 a.e.t. (1-1, 0-0)",SC Freiburg,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Quartas,2022-03-02,18:30,Europe/Berlin,Hamburger SV,Karlsruher SC,"3-2 pen. 2-2 a.e.t. (2-2, 0-1)",Hamburger SV,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Semifinal,2022-04-19,20:45,Europe/Berlin,Hamburger SV,SC Freiburg,1-3 (0-3),SC Freiburg,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Semifinal,2022-04-20,20:45,Europe/Berlin,RB Leipzig,1. FC Union Berlin,2-1 (0-1),RB Leipzig,2021-22_de.txt,,H3b
+Copa da Alemanha,2021-22,Final,2022-05-21,20:00,Europe/Berlin,SC Freiburg,RB Leipzig,"2-4 pen. 1-1 a.e.t. (1-1, 1-0)",RB Leipzig,2021-22_de.txt,,H3a
+Europa League,2021-22,Final,2022-05-18,21:00,Europe/Berlin,Eintracht Frankfurt,Rangers FC,"5-4 pen. 1-1 a.e.t. (1-1, 0-0)",Eintracht Frankfurt,2021-22_el.txt,,H3a
+Copa da Inglaterra,2021-22,Quartas,2022-03-19,17:15,Europe/London,Middlesbrough FC,Chelsea FC,0-2 (0-2),Chelsea FC,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Quartas,2022-03-20,12:30,Europe/London,Crystal Palace,Everton FC,4-0 (2-0),Crystal Palace,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Quartas,2022-03-20,15:00,Europe/London,Southampton FC,Manchester City,1-4 (1-1),Manchester City,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Quartas,2022-03-20,18:00,Europe/London,Nottingham Forest,Liverpool FC,0-1 (0-0),Liverpool FC,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Semifinal,2022-04-16,15:30,Europe/London,Manchester City,Liverpool FC,2-3 (0-3),Liverpool FC,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Semifinal,2022-04-17,16:30,Europe/London,Chelsea FC,Crystal Palace,2-0 (0-0),Chelsea FC,2021-22_en.txt,,H3b
+Copa da Inglaterra,2021-22,Final,2022-05-14,16:45,Europe/London,Chelsea FC,Liverpool FC,5-6 pen. 0-0 a.e.t. (0-0),Liverpool FC,2021-22_en.txt,,H3a
+Copa da Espanha,2021-22,Quartas,2022-02-02,21:00,Europe/Madrid,Valencia CF,Cádiz CF,2-1 (1-0),Valencia CF,2021-22_es.txt,,H3b
+Copa da Espanha,2021-22,Quartas,2022-02-02,20:00,Europe/Madrid,Rayo Vallecano,RCD Mallorca,1-0 (1-0),Rayo Vallecano,2021-22_es.txt,,H3b
+Copa da Espanha,2021-22,Quartas,2022-02-03,20:00,Europe/Madrid,Real Sociedad,Real Betis,0-4 (0-1),Real Betis,2021-22_es.txt,,H3b
+Copa da Espanha,2021-22,Quartas,2022-02-03,21:30,Europe/Madrid,Athletic Bilbao,Real Madrid,1-0 (0-0),Athletic Bilbao,2021-22_es.txt,,H3b
+Copa da Espanha,2021-22,Final,2022-04-23,22:00,Europe/Madrid,Real Betis,Valencia CF,"5-4 pen. 1-1 a.e.t. (1-1, 1-1)",Real Betis,2021-22_es.txt,,H3a
+Copa da Itália,2021-22,Quartas,2022-02-08,21:00,Europe/Rome,Inter,AS Roma,2-0 (1-0),Inter,2021-22_it.txt,,H3b
+Copa da Itália,2021-22,Quartas,2022-02-09,21:00,Europe/Rome,AC Milan,Lazio Roma,4-0 (3-0),AC Milan,2021-22_it.txt,,H3b
+Copa da Itália,2021-22,Quartas,2022-02-10,21:00,Europe/Rome,Juventus,Sassuolo Calcio,2-1 (1-1),Juventus,2021-22_it.txt,,H3b
+Copa da Itália,2021-22,Quartas,2022-02-10,18:00,Europe/Rome,Atalanta,ACF Fiorentina,2-3 (1-1),ACF Fiorentina,2021-22_it.txt,,H3b
+Copa da Itália,2021-22,Final,2022-05-11,21:00,Europe/Rome,Juventus,Inter,"2-4 a.e.t. (2-2, 0-1)",Inter,2021-22_it.txt,,H3a
+Champions League,2022-23,Final,2023-06-10,21:00,Europe/Berlin,Manchester City,Inter,1-0 (0-0),Manchester City,2022-23_cl.txt,,H3a
+Conference League,2022-23,Final,2023-06-07,21:00,Europe/Berlin,ACF Fiorentina,West Ham United,1-2 (0-0),West Ham United,2022-23_conf.txt,,H3a
+Copa da Alemanha,2022-23,Quartas,2023-04-04,20:45,Europe/Berlin,Bayern München,SC Freiburg,1-2 (1-1),SC Freiburg,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Quartas,2023-04-04,18:00,Europe/Berlin,Eintracht Frankfurt,1. FC Union Berlin,2-0 (2-0),Eintracht Frankfurt,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Quartas,2023-04-05,20:45,Europe/Berlin,RB Leipzig,Borussia Dortmund,2-0 (1-0),RB Leipzig,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Quartas,2023-04-05,18:30,Europe/Berlin,1. FC Nürnberg,VfB Stuttgart,0-1 (0-0),VfB Stuttgart,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Semifinal,2023-05-02,20:45,Europe/Berlin,SC Freiburg,RB Leipzig,1-5 (0-4),RB Leipzig,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Semifinal,2023-05-03,20:45,Europe/Berlin,VfB Stuttgart,Eintracht Frankfurt,2-3 (1-0),Eintracht Frankfurt,2022-23_de.txt,,H3b
+Copa da Alemanha,2022-23,Final,2023-06-03,20:00,Europe/Berlin,RB Leipzig,Eintracht Frankfurt,2-0 (0-0),RB Leipzig,2022-23_de.txt,,H3a
+Europa League,2022-23,Final,2023-05-31,21:00,Europe/Berlin,Sevilla FC,AS Roma,"4-1 pen. 1-1 a.e.t. (1-1, 0-1)",Sevilla FC,2022-23_el.txt,,H3a
+Copa da Inglaterra,2022-23,Quartas,2023-03-18,17:45,Europe/London,Manchester City,Burnley FC,6-0 (2-0),Manchester City,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Quartas,2023-03-19,12:00,Europe/London,Sheffield United,Blackburn Rovers,3-2 (1-1),Sheffield United,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Quartas,2023-03-19,14:15,Europe/London,Brighton & Hove Albion,Grimsby Town,5-0 (1-0),Brighton & Hove Albion,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Quartas,2023-03-19,16:30,Europe/London,Manchester United,Fulham FC,3-1 (0-0),Manchester United,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Semifinal,2023-04-22,16:45,Europe/London,Manchester City,Sheffield United,3-0 (1-0),Manchester City,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Semifinal,2023-04-23,16:30,Europe/London,Brighton & Hove Albion,Manchester United,6-7 pen. 0-0 a.e.t. (0-0),Manchester United,2022-23_en.txt,,H3b
+Copa da Inglaterra,2022-23,Final,2023-06-03,15:00,Europe/London,Manchester City,Manchester United,2-1 (1-1),Manchester City,2022-23_en.txt,,H3a
+Copa da Espanha,2022-23,Quartas,2023-01-25,22:00,Europe/Madrid,CA Osasuna,Sevilla FC,"2-1 a.e.t. (1-1, 0-0)",CA Osasuna,2022-23_es.txt,,H3b
+Copa da Espanha,2022-23,Quartas,2023-01-25,21:00,Europe/Madrid,FC Barcelona,Real Sociedad,1-0 (0-0),FC Barcelona,2022-23_es.txt,,H3b
+Copa da Espanha,2022-23,Quartas,2023-01-26,20:00,Europe/Madrid,Valencia CF,Athletic Bilbao,1-3 (1-2),Athletic Bilbao,2022-23_es.txt,,H3b
+Copa da Espanha,2022-23,Quartas,2023-01-26,21:00,Europe/Madrid,Real Madrid,Atlético Madrid,"3-1 a.e.t. (1-1, 0-1)",Real Madrid,2022-23_es.txt,,H3b
+Copa da Espanha,2022-23,Final,2023-05-06,22:00,Europe/Madrid,Real Madrid,CA Osasuna,2-1 (1-0),Real Madrid,2022-23_es.txt,,H3a
+Copa da Itália,2022-23,Quartas,2023-01-31,21:00,Europe/Rome,Inter,Atalanta,1-0 (0-0),Inter,2022-23_it.txt,,H3b
+Copa da Itália,2022-23,Quartas,2023-02-01,21:00,Europe/Rome,AS Roma,US Cremonese,1-2 (0-1),US Cremonese,2022-23_it.txt,,H3b
+Copa da Itália,2022-23,Quartas,2023-02-01,18:00,Europe/Rome,ACF Fiorentina,Torino FC,2-1 (0-0),ACF Fiorentina,2022-23_it.txt,,H3b
+Copa da Itália,2022-23,Quartas,2023-02-02,21:00,Europe/Rome,Juventus,Lazio Roma,1-0 (1-0),Juventus,2022-23_it.txt,,H3b
+Copa da Itália,2022-23,Final,2023-05-24,21:00,Europe/Rome,ACF Fiorentina,Inter,1-2 (1-2),Inter,2022-23_it.txt,,H3a
+Champions League,2023-24,Final,2024-06-01,21:00,Europe/Berlin,Borussia Dortmund,Real Madrid CF,0-2 (0-0),Real Madrid CF,2023-24_cl.txt,,H3a
+Conference League,2023-24,Final,2024-05-29,21:00,Europe/Berlin,Olympiakos Piraeus,ACF Fiorentina,1-0 a.e.t. (0-0),Olympiakos Piraeus,2023-24_conf.txt,,H3a
+Copa da Alemanha,2023-24,Quartas,2024-01-30,20:45,Europe/Berlin,FC St. Pauli,Fortuna Düsseldorf,"3-4 pen. 2-2 a.e.t. (1-1, 0-1)",Fortuna Düsseldorf,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Quartas,2024-01-31,20:45,Europe/Berlin,Hertha BSC,1. FC Kaiserslautern,1-3 (0-2),1. FC Kaiserslautern,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Quartas,2024-02-06,20:45,Europe/Berlin,Bayer Leverkusen,VfB Stuttgart,3-2 (0-1),Bayer Leverkusen,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Quartas,2024-03-12,20:30,Europe/Berlin,1. FC Saarbrücken,Bor. Mönchengladbach,2-1 (1-1),1. FC Saarbrücken,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Semifinal,2024-04-02,20:45,Europe/Berlin,1. FC Saarbrücken,1. FC Kaiserslautern,0-2 (0-0),1. FC Kaiserslautern,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Semifinal,2024-04-03,20:45,Europe/Berlin,Bayer Leverkusen,Fortuna Düsseldorf,4-0 (3-0),Bayer Leverkusen,2023-24_de.txt,,H3b
+Copa da Alemanha,2023-24,Final,2024-05-25,20:00,Europe/Berlin,1. FC Kaiserslautern,Bayer Leverkusen,0-1 (0-1),Bayer Leverkusen,2023-24_de.txt,,H3a
+Europa League,2023-24,Final,2024-05-22,21:00,Europe/Berlin,Atalanta,Bayer Leverkusen,3-0 (2-0),Atalanta,2023-24_el.txt,,H3a
+Copa da Inglaterra,2023-24,Quartas,2024-03-16,12:15,Europe/London,Wolverhampton Wanderers,Coventry City,2-3 (0-0),Coventry City,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Quartas,2024-03-16,17:30,Europe/London,Manchester City,Newcastle United,2-0 (2-0),Manchester City,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Quartas,2024-03-17,12:45,Europe/London,Chelsea FC,Leicester City,4-2 (2-0),Chelsea FC,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Quartas,2024-03-17,15:30,Europe/London,Manchester United,Liverpool FC,"4-3 a.e.t. (2-2, 1-2)",Manchester United,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Semifinal,2024-04-20,17:15,Europe/London,Manchester City,Chelsea FC,1-0 (0-0),Manchester City,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Semifinal,2024-04-21,15:30,Europe/London,Coventry City,Manchester United,"2-4 pen. 3-3 a.e.t. (3-3, 0-2)",Manchester United,2023-24_en.txt,,H3b
+Copa da Inglaterra,2023-24,Final,2024-05-25,15:00,Europe/London,Manchester City,Manchester United,1-2 (0-2),Manchester United,2023-24_en.txt,,H3a
+Copa da Espanha,2023-24,Quartas,2024-01-23,21:30,Europe/Madrid,RC Celta,Real Sociedad,1-2 (0-1),Real Sociedad,2023-24_es.txt,,H3b
+Copa da Espanha,2023-24,Quartas,2024-01-24,21:30,Europe/Madrid,Athletic Bilbao,FC Barcelona,"4-2 a.e.t. (2-2, 1-2)",Athletic Bilbao,2023-24_es.txt,,H3b
+Copa da Espanha,2023-24,Quartas,2024-01-24,19:30,Europe/Madrid,RCD Mallorca,Girona FC,3-2 (3-0),RCD Mallorca,2023-24_es.txt,,H3b
+Copa da Espanha,2023-24,Quartas,2024-01-25,21:00,Europe/Madrid,Atlético Madrid,Sevilla FC,1-0 (0-0),Atlético Madrid,2023-24_es.txt,,H3b
+Copa da Espanha,2023-24,Final,2024-04-06,22:00,Europe/Madrid,Athletic Bilbao,RCD Mallorca,"4-2 pen. 1-1 a.e.t. (1-1, 0-1)",Athletic Bilbao,2023-24_es.txt,,H3a
+Copa da Itália,2023-24,Quartas,2024-01-09,21:00,Europe/Rome,ACF Fiorentina,Bologna FC,5-4 pen. 0-0 a.e.t. (0-0),ACF Fiorentina,2023-24_it.txt,,H3b
+Copa da Itália,2023-24,Quartas,2024-01-10,21:00,Europe/Rome,AC Milan,Atalanta,1-2 (1-1),Atalanta,2023-24_it.txt,,H3b
+Copa da Itália,2023-24,Quartas,2024-01-10,18:00,Europe/Rome,Lazio Roma,AS Roma,1-0 (0-0),Lazio Roma,2023-24_it.txt,,H3b
+Copa da Itália,2023-24,Quartas,2024-01-11,21:00,Europe/Rome,Juventus,Frosinone Calcio,4-0 (2-0),Juventus,2023-24_it.txt,,H3b
+Copa da Itália,2023-24,Final,2024-05-15,21:00,Europe/Rome,Atalanta,Juventus,0-1 (0-1),Juventus,2023-24_it.txt,,H3a
+Champions League,2024-25,Final,2025-05-31,21:00,Europe/Berlin,Paris Saint-Germain FC,FC Internazionale Milano,5-0 (2-0),Paris Saint-Germain FC,2024-25_cl.txt,,H3a
+Conference League,2024-25,Final,2025-05-28,21:00,Europe/Berlin,Real Betis,Chelsea FC,1-4 (1-0),Chelsea FC,2024-25_conf.txt,,H3a
+Copa da Alemanha,2024-25,Quartas,2025-02-04,20:45,Europe/Berlin,VfB Stuttgart,FC Augsburg,1-0 (1-0),VfB Stuttgart,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Quartas,2025-02-05,20:45,Europe/Berlin,Bayer Leverkusen,1. FC Köln,"3-2 a.e.t. (2-2, 0-1)",Bayer Leverkusen,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Quartas,2025-02-25,20:45,Europe/Berlin,Arminia Bielefeld,Werder Bremen,2-1 (2-0),Arminia Bielefeld,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Quartas,2025-02-26,20:45,Europe/Berlin,RB Leipzig,VfL Wolfsburg,1-0 (0-0),RB Leipzig,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Semifinal,2025-04-01,20:45,Europe/Berlin,Arminia Bielefeld,Bayer Leverkusen,2-1 (2-1),Arminia Bielefeld,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Semifinal,2025-04-02,20:45,Europe/Berlin,VfB Stuttgart,RB Leipzig,3-1 (1-0),VfB Stuttgart,2024-25_de.txt,,H3b
+Copa da Alemanha,2024-25,Final,2025-05-24,20:00,Europe/Berlin,Arminia Bielefeld,VfB Stuttgart,2-4 (0-3),VfB Stuttgart,2024-25_de.txt,,H3a
+Europa League,2024-25,Final,2025-05-21,21:00,Europe/Berlin,Tottenham Hotspur,Manchester United,1-0 (1-0),Tottenham Hotspur,2024-25_el.txt,,H3a
+Copa da Inglaterra,2024-25,Quartas,2025-03-29,12:15,Europe/London,Fulham FC,Crystal Palace,0-3 (0-2),Crystal Palace,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Quartas,2025-03-29,17:15,Europe/London,Brighton & Hove Albion,Nottingham Forest,3-4 pen. 0-0 a.e.t. (0-0),Nottingham Forest,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Quartas,2025-03-30,13:30,Europe/London,Preston North End,Aston Villa,0-3 (0-0),Aston Villa,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Quartas,2025-03-30,16:30,Europe/London,AFC Bournemouth,Manchester City,1-2 (1-0),Manchester City,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Semifinal,2025-04-26,17:15,Europe/London,Crystal Palace,Aston Villa,3-0 (1-0),Crystal Palace,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Semifinal,2025-04-27,16:30,Europe/London,Nottingham Forest,Manchester City,0-2 (0-1),Manchester City,2024-25_en.txt,,H3b
+Copa da Inglaterra,2024-25,Final,2025-05-17,16:30,Europe/London,Crystal Palace,Manchester City,1-0 (1-0),Crystal Palace,2024-25_en.txt,,H3a
+Copa da Espanha,2024-25,Quartas,2025-02-04,21:30,Europe/Madrid,Atlético Madrid,Getafe CF,5-0 (3-0),Atlético Madrid,2024-25_es.txt,,H3b
+Copa da Espanha,2024-25,Quartas,2025-02-05,21:00,Europe/Madrid,CD Leganés,Real Madrid,2-3 (1-2),Real Madrid,2024-25_es.txt,,H3b
+Copa da Espanha,2024-25,Quartas,2025-02-06,19:30,Europe/Madrid,Real Sociedad,CA Osasuna,2-0 (2-0),Real Sociedad,2024-25_es.txt,,H3b
+Copa da Espanha,2024-25,Quartas,2025-02-06,21:30,Europe/Madrid,Valencia CF,FC Barcelona,0-5 (0-4),FC Barcelona,2024-25_es.txt,,H3b
+Copa da Espanha,2024-25,Final,2025-04-26,22:00,Europe/Madrid,FC Barcelona,Real Madrid,"3-2 a.e.t. (2-2, 1-0)",FC Barcelona,2024-25_es.txt,,H3a
+Copa da Itália,2024-25,Quartas,2025-02-04,21:00,Europe/Rome,Atalanta,Bologna FC,0-1 (0-0),Bologna FC,2024-25_it.txt,,H3b
+Copa da Itália,2024-25,Quartas,2025-02-05,21:00,Europe/Rome,AC Milan,AS Roma,3-1 (2-0),AC Milan,2024-25_it.txt,,H3b
+Copa da Itália,2024-25,Quartas,2025-02-25,21:00,Europe/Rome,Inter,Lazio Roma,2-0 (1-0),Inter,2024-25_it.txt,,H3b
+Copa da Itália,2024-25,Quartas,2025-02-26,21:00,Europe/Rome,Juventus,Empoli FC,"2-4 pen. (1-1, 0-1)",Empoli FC,2024-25_it.txt,,H3b
+Copa da Itália,2024-25,Final,2025-05-14,21:00,Europe/Rome,AC Milan,Bologna FC,0-1 (0-0),Bologna FC,2024-25_it.txt,,H3a
+Champions League,2025-26,Final,2026-05-30,18:00,Europe/Berlin,Paris Saint-Germain FC,Arsenal FC,"4-3 pen. 1-1 a.e.t. (1-1, 0-1)",Paris Saint-Germain FC,2025-26_cl.txt,,H3a
+Copa do Mundo,2010,Oitavas,2010-06-26,16:00,UTC+2,Uruguay,South Korea,"[2, 1]",Uruguay,wc2010.json,"Nelson Mandela Bay Stadium, Port Elizabeth",H3b
+Copa do Mundo,2010,Oitavas,2010-06-26,20:30,UTC+2,USA,Ghana,"{""et"": [1, 2], ""ft"": [1, 1]}",Ghana,wc2010.json,"Royal Bafokeng Stadium, Rustenburg",H3b
+Copa do Mundo,2010,Oitavas,2010-06-27,16:00,UTC+2,Germany,England,"[4, 1]",Germany,wc2010.json,"Free State Stadium, Bloemfontein",H3b
+Copa do Mundo,2010,Oitavas,2010-06-27,20:30,UTC+2,Argentina,Mexico,"[3, 1]",Argentina,wc2010.json,"Soccer City, Johannesburg",H3b
+Copa do Mundo,2010,Oitavas,2010-06-28,16:00,UTC+2,Netherlands,Slovakia,"[2, 1]",Netherlands,wc2010.json,"Moses Mabhida Stadium, Durban",H3b
+Copa do Mundo,2010,Oitavas,2010-06-28,20:30,UTC+2,Brazil,Chile,"[3, 0]",Brazil,wc2010.json,"Ellis Park Stadium, Johannesburg",H3b
+Copa do Mundo,2010,Oitavas,2010-06-29,16:00,UTC+2,Paraguay,Japan,"{""p"": [5, 3], ""et"": [0, 0], ""ft"": [0, 0]}",Paraguay,wc2010.json,"Loftus Versfeld Stadium, Pretoria",H3b
+Copa do Mundo,2010,Oitavas,2010-06-29,20:30,UTC+2,Spain,Portugal,"[1, 0]",Spain,wc2010.json,"Cape Town Stadium, Cape Town",H3b
+Copa do Mundo,2010,Quartas,2010-07-02,16:00,UTC+2,Netherlands,Brazil,"[2, 1]",Netherlands,wc2010.json,"Nelson Mandela Bay Stadium, Port Elizabeth",H3b
+Copa do Mundo,2010,Quartas,2010-07-02,20:30,UTC+2,Uruguay,Ghana,"{""p"": [4, 2], ""et"": [1, 1], ""ft"": [1, 1]}",Uruguay,wc2010.json,"Soccer City, Johannesburg",H3b
+Copa do Mundo,2010,Quartas,2010-07-03,16:00,UTC+2,Argentina,Germany,"[0, 4]",Germany,wc2010.json,"Cape Town Stadium, Cape Town",H3b
+Copa do Mundo,2010,Quartas,2010-07-03,20:30,UTC+2,Paraguay,Spain,"[0, 1]",Spain,wc2010.json,"Ellis Park Stadium, Johannesburg",H3b
+Copa do Mundo,2010,Semifinal,2010-07-06,20:30,UTC+2,Uruguay,Netherlands,"[2, 3]",Netherlands,wc2010.json,"Cape Town Stadium, Cape Town",H3b
+Copa do Mundo,2010,Semifinal,2010-07-07,20:30,UTC+2,Germany,Spain,"[0, 1]",Spain,wc2010.json,"Moses Mabhida Stadium, Durban",H3b
+Copa do Mundo,2010,Final,2010-07-11,20:30,UTC+2,Netherlands,Spain,"{""et"": [0, 1], ""ft"": [0, 0]}",Spain,wc2010.json,"Soccer City, Johannesburg",H3a
+Copa do Mundo,2014,Oitavas,2014-06-28,13:00,UTC-3,Brazil,Chile,"{""p"": [3, 2], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [1, 1]}",Brazil,wc2014.json,"Estádio Mineirão, Belo Horizonte",H3b
+Copa do Mundo,2014,Oitavas,2014-06-28,17:00,UTC-3,Colombia,Uruguay,"{""ft"": [2, 0], ""ht"": [1, 0]}",Colombia,wc2014.json,"Estádio do Maracanã, Rio de Janeiro",H3b
+Copa do Mundo,2014,Oitavas,2014-06-29,13:00,UTC-3,Netherlands,Mexico,"{""ft"": [2, 1], ""ht"": [0, 0]}",Netherlands,wc2014.json,"Estádio Castelão, Fortaleza",H3b
+Copa do Mundo,2014,Oitavas,2014-06-29,17:00,UTC-3,Costa Rica,Greece,"{""p"": [5, 3], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [0, 0]}",Costa Rica,wc2014.json,"Arena Pernambuco, Recife",H3b
+Copa do Mundo,2014,Oitavas,2014-06-30,13:00,UTC-3,France,Nigeria,"{""ft"": [2, 0], ""ht"": [0, 0]}",France,wc2014.json,"Estádio Nacional Mané Garrincha, Brasília",H3b
+Copa do Mundo,2014,Oitavas,2014-06-30,17:00,UTC-3,Germany,Algeria,"{""et"": [2, 1], ""ft"": [0, 0], ""ht"": [0, 0]}",Germany,wc2014.json,"Estádio Beira-Rio, Porto Alegre",H3b
+Copa do Mundo,2014,Oitavas,2014-07-01,13:00,UTC-3,Argentina,Switzerland,"{""et"": [1, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Argentina,wc2014.json,"Arena de São Paulo, São Paulo",H3b
+Copa do Mundo,2014,Oitavas,2014-07-01,17:00,UTC-3,Belgium,USA,"{""et"": [2, 1], ""ft"": [0, 0], ""ht"": [0, 0]}",Belgium,wc2014.json,"Arena Fonte Nova, Salvador",H3b
+Copa do Mundo,2014,Quartas,2014-07-04,13:00,UTC-3,France,Germany,"{""ft"": [0, 1], ""ht"": [0, 1]}",Germany,wc2014.json,"Estádio do Maracanã, Rio de Janeiro",H3b
+Copa do Mundo,2014,Quartas,2014-07-04,17:00,UTC-3,Brazil,Colombia,"{""ft"": [2, 1], ""ht"": [1, 0]}",Brazil,wc2014.json,"Estádio Castelão, Fortaleza",H3b
+Copa do Mundo,2014,Quartas,2014-07-05,13:00,UTC-3,Argentina,Belgium,"{""ft"": [1, 0], ""ht"": [1, 0]}",Argentina,wc2014.json,"Estádio Nacional Mané Garrincha, Brasília",H3b
+Copa do Mundo,2014,Quartas,2014-07-05,17:00,UTC-3,Netherlands,Costa Rica,"{""p"": [4, 3], ""et"": [0, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Netherlands,wc2014.json,"Arena Fonte Nova, Salvador",H3b
+Copa do Mundo,2014,Semifinal,2014-07-08,17:00,UTC-3,Brazil,Germany,"{""ft"": [1, 7], ""ht"": [0, 5]}",Germany,wc2014.json,"Estádio Mineirão, Belo Horizonte",H3b
+Copa do Mundo,2014,Semifinal,2014-07-09,17:00,UTC-3,Netherlands,Argentina,"{""p"": [2, 4], ""et"": [0, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Argentina,wc2014.json,"Arena de São Paulo, São Paulo",H3b
+Copa do Mundo,2014,Final,2014-07-13,16:00,UTC-3,Germany,Argentina,"{""et"": [1, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Germany,wc2014.json,"Estádio do Maracanã, Rio de Janeiro",H3a
+Copa do Mundo,2018,Oitavas,2018-06-30,17:00,UTC+3,France,Argentina,"{""ft"": [4, 3], ""ht"": [1, 1]}",France,wc2018.json,"Kazan Arena, Kazan",H3b
+Copa do Mundo,2018,Oitavas,2018-06-30,21:00,UTC+3,Uruguay,Portugal,"{""ft"": [2, 1], ""ht"": [1, 0]}",Uruguay,wc2018.json,"Fisht Stadium, Sochi",H3b
+Copa do Mundo,2018,Oitavas,2018-07-01,17:00,UTC+3,Spain,Russia,"{""p"": [3, 4], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [1, 1]}",Russia,wc2018.json,"Luzhniki Stadium, Moscow",H3b
+Copa do Mundo,2018,Oitavas,2018-07-01,21:00,UTC+3,Croatia,Denmark,"{""p"": [3, 2], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [1, 1]}",Croatia,wc2018.json,"Nizhny Novgorod Stadium, Nizhny Novgorod",H3b
+Copa do Mundo,2018,Oitavas,2018-07-02,18:00,UTC+4,Brazil,Mexico,"{""ft"": [2, 0], ""ht"": [0, 0]}",Brazil,wc2018.json,"Samara Arena, Samara",H3b
+Copa do Mundo,2018,Oitavas,2018-07-02,21:00,UTC+3,Belgium,Japan,"{""ft"": [3, 2], ""ht"": [0, 0]}",Belgium,wc2018.json,"Rostov Arena, Rostov-on-Don",H3b
+Copa do Mundo,2018,Oitavas,2018-07-03,17:00,UTC+3,Sweden,Switzerland,"{""ft"": [1, 0], ""ht"": [0, 0]}",Sweden,wc2018.json,"Saint Petersburg Stadium, Saint Petersburg",H3b
+Copa do Mundo,2018,Oitavas,2018-07-03,21:00,UTC+3,Colombia,England,"{""p"": [3, 4], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [0, 0]}",England,wc2018.json,"Spartak Stadium, Moscow",H3b
+Copa do Mundo,2018,Quartas,2018-07-06,17:00,UTC+3,Uruguay,France,"{""ft"": [0, 2], ""ht"": [0, 1]}",France,wc2018.json,"Nizhny Novgorod Stadium, Nizhny Novgorod",H3b
+Copa do Mundo,2018,Quartas,2018-07-06,21:00,UTC+3,Brazil,Belgium,"{""ft"": [1, 2], ""ht"": [0, 2]}",Belgium,wc2018.json,"Kazan Arena, Kazan",H3b
+Copa do Mundo,2018,Quartas,2018-07-07,18:00,UTC+4,Sweden,England,"{""ft"": [0, 2], ""ht"": [0, 1]}",England,wc2018.json,"Samara Arena, Samara",H3b
+Copa do Mundo,2018,Quartas,2018-07-07,21:00,UTC+3,Russia,Croatia,"{""p"": [3, 4], ""et"": [2, 2], ""ft"": [1, 1], ""ht"": [1, 1]}",Croatia,wc2018.json,"Fisht Stadium, Sochi",H3b
+Copa do Mundo,2018,Semifinal,2018-07-10,21:00,UTC+3,France,Belgium,"{""ft"": [1, 0], ""ht"": [0, 0]}",France,wc2018.json,"Saint Petersburg Stadium, St. Petersburg",H3b
+Copa do Mundo,2018,Semifinal,2018-07-11,21:00,UTC+3,Croatia,England,"{""et"": [2, 1], ""ft"": [1, 1], ""ht"": [0, 1]}",Croatia,wc2018.json,"Luzhniki Stadium, Moscow",H3b
+Copa do Mundo,2018,Final,2018-07-15,18:00,UTC+3,France,Croatia,"{""ft"": [4, 2], ""ht"": [2, 1]}",France,wc2018.json,"Luzhniki Stadium, Moscow",H3a
+Copa do Mundo,2022,Oitavas,2022-12-03,18:00,UTC+3,Netherlands,USA,"{""ft"": [3, 1], ""ht"": [2, 0]}",Netherlands,wc2022.json,"Khalifa International Stadium, Al Rayyan",H3b
+Copa do Mundo,2022,Oitavas,2022-12-03,22:00,UTC+3,Argentina,Australia,"{""ft"": [2, 1], ""ht"": [1, 0]}",Argentina,wc2022.json,"Ahmad bin Ali Stadium, Al Rayyan",H3b
+Copa do Mundo,2022,Oitavas,2022-12-04,18:00,UTC+3,France,Poland,"{""ft"": [3, 1], ""ht"": [1, 0]}",France,wc2022.json,"Al Thumama Stadium, Doha",H3b
+Copa do Mundo,2022,Oitavas,2022-12-04,22:00,UTC+3,England,Senegal,"{""ft"": [3, 0], ""ht"": [2, 0]}",England,wc2022.json,"Al Bayt Stadium, Al Khor",H3b
+Copa do Mundo,2022,Oitavas,2022-12-05,18:00,UTC+3,Japan,Croatia,"{""p"": [1, 3], ""et"": [1, 1], ""ft"": [1, 1], ""ht"": [1, 0]}",Croatia,wc2022.json,"Al Janoub Stadium, Al Wakrah",H3b
+Copa do Mundo,2022,Oitavas,2022-12-05,22:00,UTC+3,Brazil,South Korea,"{""ft"": [4, 1], ""ht"": [4, 0]}",Brazil,wc2022.json,"Stadium 974, Doha",H3b
+Copa do Mundo,2022,Oitavas,2022-12-06,18:00,UTC+3,Morocco,Spain,"{""p"": [3, 0], ""et"": [0, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Morocco,wc2022.json,"Education City Stadium, Al Rayyan",H3b
+Copa do Mundo,2022,Oitavas,2022-12-06,22:00,UTC+3,Portugal,Switzerland,"{""ft"": [6, 1], ""ht"": [2, 0]}",Portugal,wc2022.json,"Lusail Iconic Stadium, Lusail",H3b
+Copa do Mundo,2022,Quartas,2022-12-09,18:00,UTC+3,Croatia,Brazil,"{""p"": [4, 2], ""et"": [1, 1], ""ft"": [0, 0], ""ht"": [0, 0]}",Croatia,wc2022.json,"Education City Stadium, Al Rayyan",H3b
+Copa do Mundo,2022,Quartas,2022-12-09,22:00,UTC+3,Netherlands,Argentina,"{""p"": [3, 4], ""et"": [2, 2], ""ft"": [2, 2], ""ht"": [1, 0]}",Argentina,wc2022.json,"Lusail Iconic Stadium, Lusail",H3b
+Copa do Mundo,2022,Quartas,2022-12-10,18:00,UTC+3,Morocco,Portugal,"{""ft"": [1, 0], ""ht"": [1, 0]}",Morocco,wc2022.json,"Al Thumama Stadium, Doha",H3b
+Copa do Mundo,2022,Quartas,2022-12-10,22:00,UTC+3,England,France,"{""ft"": [1, 2], ""ht"": [0, 1]}",France,wc2022.json,"Al Bayt Stadium, Al Khor",H3b
+Copa do Mundo,2022,Semifinal,2022-12-13,22:00,UTC+3,Argentina,Croatia,"{""ft"": [3, 0], ""ht"": [2, 0]}",Argentina,wc2022.json,"Lusail Iconic Stadium, Lusail",H3b
+Copa do Mundo,2022,Semifinal,2022-12-14,22:00,UTC+3,France,Morocco,"{""ft"": [2, 0], ""ht"": [1, 0]}",France,wc2022.json,"Al Bayt Stadium, Al Khor",H3b
+Copa do Mundo,2022,Final,2022-12-18,18:00,UTC+3,Argentina,France,"{""p"": [4, 2], ""et"": [3, 3], ""ft"": [2, 2], ""ht"": [2, 0]}",Argentina,wc2022.json,"Lusail Iconic Stadium, Lusail",H3a
+Copa do Mundo,2026,Oitavas,2026-07-04,17:00,UTC-4,Paraguay,France,"{""ft"": [0, 1], ""ht"": [0, 0]}",France,wc2026.json,Philadelphia,H3b
+Copa do Mundo,2026,Oitavas,2026-07-04,12:00,UTC-5,Canada,Morocco,"{""ft"": [0, 3], ""ht"": [0, 0]}",Morocco,wc2026.json,Houston,H3b
+Copa do Mundo,2026,Oitavas,2026-07-05,16:00,UTC-4,Brazil,Norway,"{""ft"": [1, 2], ""ht"": [0, 0]}",Norway,wc2026.json,New York/New Jersey (East Rutherford),H3b
+Copa do Mundo,2026,Oitavas,2026-07-05,18:00,UTC-6,Mexico,England,"{""ft"": [2, 3], ""ht"": [1, 2]}",England,wc2026.json,Mexico City,H3b
+Copa do Mundo,2026,Oitavas,2026-07-06,14:00,UTC-5,Portugal,Spain,"{""ft"": [0, 1], ""ht"": [0, 0]}",Spain,wc2026.json,Dallas (Arlington),H3b
+Copa do Mundo,2026,Oitavas,2026-07-06,17:00,UTC-7,USA,Belgium,"{""ft"": [1, 4], ""ht"": [1, 2]}",Belgium,wc2026.json,Seattle,H3b
+Copa do Mundo,2026,Oitavas,2026-07-07,12:00,UTC-4,Argentina,Egypt,"{""ft"": [3, 2], ""ht"": [0, 1]}",Argentina,wc2026.json,Atlanta,H3b
+Copa do Mundo,2026,Oitavas,2026-07-07,13:00,UTC-7,Switzerland,Colombia,"{""p"": [4, 3], ""et"": [0, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Switzerland,wc2026.json,Vancouver,H3b
+Copa do Mundo,2026,Quartas,2026-07-09,16:00,UTC-4,France,Morocco,"{""ft"": [2, 0], ""ht"": [0, 0]}",France,wc2026.json,Boston (Foxborough),H3b
+Copa do Mundo,2026,Quartas,2026-07-10,12:00,UTC-7,Spain,Belgium,"{""ft"": [2, 1], ""ht"": [1, 1]}",Spain,wc2026.json,Los Angeles (Inglewood),H3b
+Copa do Mundo,2026,Quartas,2026-07-11,17:00,UTC-4,Norway,England,"{""et"": [1, 2], ""ft"": [1, 1], ""ht"": [1, 1]}",England,wc2026.json,Miami (Miami Gardens),H3b
+Copa do Mundo,2026,Quartas,2026-07-11,20:00,UTC-5,Argentina,Switzerland,"{""et"": [3, 1], ""ft"": [1, 1], ""ht"": [1, 0]}",Argentina,wc2026.json,Kansas City,H3b
+Copa do Mundo,2026,Semifinal,2026-07-14,14:00,UTC-5,France,Spain,"{""ft"": [0, 2], ""ht"": [0, 1]}",Spain,wc2026.json,Dallas (Arlington),H3b
+Copa do Mundo,2026,Semifinal,2026-07-15,15:00,UTC-4,England,Argentina,"{""ft"": [1, 2], ""ht"": [0, 0]}",Argentina,wc2026.json,Atlanta,H3b
+Copa do Mundo,2026,Final,2026-07-19,15:00,UTC-4,Spain,Argentina,"{""et"": [1, 0], ""ft"": [0, 0], ""ht"": [0, 0]}",Spain,wc2026.json,New York/New Jersey (East Rutherford),H3a

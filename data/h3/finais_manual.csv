@@ -1,0 +1,27 @@
+competicao,temporada,fase,inicio_utc,time1,time2,vencedor,fonte_hora,verificado
+Libertadores,2021,Final,2021-11-27T20:00Z,Palmeiras,Flamengo,Palmeiras,17h Montevidéu (UTC-3),memória
+Libertadores,2022,Final,2022-10-29T20:00Z,Flamengo,Athletico-PR,Flamengo,17h de Brasília (Lance!/Goal),sim
+Libertadores,2023,Final,2023-11-04T20:00Z,Fluminense,Boca Juniors,Fluminense,17h de Brasília,memória
+Libertadores,2024,Final,2024-11-30T20:00Z,Atlético-MG,Botafogo,Botafogo,17h de Brasília (90min),sim
+Libertadores,2025,Final,2025-11-29T21:00Z,Palmeiras,Flamengo,Flamengo,18h de Brasília (Conmebol via imprensa),sim
+Libertadores,2026,Final,2026-11-28T20:00Z,Palmeiras,Estudiantes,Palmeiras,17h de Brasília (Conmebol via Estadão),sim
+Sul-Americana,2021,Final,2021-11-20T20:00Z,Athletico-PR,Red Bull Bragantino,Athletico-PR,17h de Brasília,memória
+Sul-Americana,2022,Final,2022-10-01T20:00Z,São Paulo,Independiente del Valle,Independiente del Valle,17h de Brasília,memória
+Sul-Americana,2023,Final,2023-10-28T20:00Z,LDU Quito,Fortaleza,LDU Quito,17h de Brasília,memória
+Sul-Americana,2024,Final,2024-11-23T20:00Z,Racing,Cruzeiro,Racing,17h de Brasília (Um Dois Esportes),sim
+Sul-Americana,2025,Final,2025-11-22T20:00Z,Lanús,Atlético-MG,Lanús,17h de Brasília (Conmebol via Band),sim
+Sul-Americana,2026,Final,2026-11-21T22:30Z,Atlético-MG,Boca Juniors,Boca Juniors,19h30 de Brasília (Conmebol via Estadão),sim
+Copa do Brasil,2026,Final,2026-12-06T19:00Z,Grêmio,Palmeiras,Palmeiras,16h de Brasília,sim
+Europa League,2025-26,Final,2026-05-20T19:00Z,SC Freiburg,Aston Villa,Aston Villa,21:00 CEST (UEFA),sim
+Conference League,2025-26,Final,2026-05-27T19:00Z,Crystal Palace,Rayo Vallecano,Crystal Palace,21:00 CEST (UEFA),sim
+Copa da Alemanha,2025-26,Final,2026-05-23T18:00Z,Bayern München,VfB Stuttgart,Bayern München,20:00 (ran/DFB),sim
+Copa da Inglaterra,2025-26,Final,2026-05-16T14:00Z,Chelsea FC,Manchester City,Manchester City,15:00 BST (FA),sim
+Copa da Espanha,2025-26,Final,2026-04-18T19:00Z,Atlético Madrid,Real Sociedad,Real Sociedad,21:00 (RFEF),sim
+Copa da Espanha,2019-20,Final,2021-04-03T19:30Z,Real Sociedad,Athletic Bilbao,Real Sociedad,21:30 CEST (edição 19/20 terminou em 2021),memória
+Copa da Itália,2025-26,Final,2026-05-13T19:00Z,Lazio,Inter,Inter,21:00 (Lega Serie A),sim
+Copa da França,2020-21,Final,2021-05-19T19:15Z,AS Monaco,Paris SG,Paris SG,21:15 (PSG/FFF),sim
+Copa da França,2021-22,Final,2022-05-07T19:00Z,OGC Nice,FC Nantes,FC Nantes,21:00,memória
+Copa da França,2022-23,Final,2023-04-29T19:00Z,FC Nantes,Toulouse FC,Toulouse FC,21:00,memória
+Copa da França,2023-24,Final,2024-05-25T19:00Z,Olympique Lyonnais,Paris SG,Paris SG,21:00,memória
+Copa da França,2024-25,Final,2025-05-24T19:00Z,Paris SG,Stade de Reims,Paris SG,21:00 (FFF),sim
+Copa da França,2025-26,Final,2026-05-22T19:00Z,RC Lens,OGC Nice,RC Lens,21:00 (FFF),sim
