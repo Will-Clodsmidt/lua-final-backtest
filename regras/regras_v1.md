@@ -1,6 +1,6 @@
 # Regras v1: método do mapa de evento (Frawley, *Sports Astrology*, 2007)
 
-Status: **RASCUNHO, aguardando aprovação do Will.** Depois de aprovado, vira a tag `regras-v1` no git. Nenhuma regra muda depois de olhar resultados.
+Status: **APROVADO por Will em 21/12/2026** e congelado com a tag `regras-v1`. Nenhuma regra muda depois de olhar resultados. Ambiguidades encontradas na implementação viram `regras-v1.1`, com data, antes de qualquer rodada do backtest.
 
 As páginas citadas são do PDF. A fonte é o cap. 2, "The chart for the event", PDF p. 88–101.
 
@@ -112,10 +112,10 @@ Papel duplo do dispositor da Fortuna: se ele também é S10 ou S4, vale como dis
 4. Linha combinada: logit(p_fav') = logit(p_fav) + w·s, com p_empate fixo. O resto vai para o azarão.
 5. w é um único parâmetro, estimado por máxima verossimilhança só no treino.
 
-## 5. Pontos para o Will decidir antes de congelar
+## 5. Decisões de fechamento (21/12/2026)
 
-1. **Peso de C1/C2 (posição da Lua):** o livro não diz se é forte. Proponho ±1 para não contar a Lua duas vezes junto com C3.
-2. **Pesos de D1–D5 = ±2:** o livro chama de "poderoso" só o exemplo da p. 104. Mantém ±2?
-3. **E9 (Saturno maléfico):** o livro diz só "aflige o que toca". Operacionalizei como conjunção de até 1°.
-4. **Jogos sem odds de fechamento** (111 no holdout, nenhum no treino): ficam fora do teste principal ou usam a média `AvgC`?
-5. **Placar e empate** (p. 100–101: "testemunhos equilibrados → empate", "mapa vazio → 0×0") ficam para a fase 2 com o Prancheta xG, com hipótese própria.
+1. C1/C2 (posição da Lua) valem ±1.
+2. D1–D5 valem ±2.
+3. E9 (Saturno maléfico) é conjunção de até 1°.
+4. Jogos sem fechamento Pinnacle nem Betfair ficam **fora** do teste principal. A média `AvgC` aparece só na análise de sensibilidade.
+5. Placar e empate ficam para a fase 2 (Prancheta xG), com hipótese própria.
