@@ -119,3 +119,22 @@ Papel duplo do dispositor da Fortuna: se ele também é S10 ou S4, vale como dis
 3. E9 (Saturno maléfico) é conjunção de até 1°.
 4. Jogos sem fechamento Pinnacle nem Betfair ficam **fora** do teste principal. A média `AvgC` aparece só na análise de sensibilidade.
 5. Placar e empate ficam para a fase 2 (Prancheta xG), com hipótese própria.
+
+## 6. Versão 1.1 (21/12/2026): ajustes de implementação, antes de qualquer rodada com resultados
+
+Estes ajustes vieram da conferência do motor contra três mapas do livro (Juventus x Dortmund, Escócia x País de Gales e Marseille x Estrela Vermelha, PDF p. 103–106). Nenhum resultado de jogo da base foi olhado.
+
+1. **Nodo verdadeiro** (não o médio): é o que reproduz os nodos impressos nos mapas do livro (25°53' Vir; 19°27' Cap).
+2. **Planetas exteriores ≤ 2°** (não 1°): no exemplo central do livro, Plutão está a 1°34' do ASC e o autor conta o testemunho.
+3. **Proibição** (D1–D8): só conta quando o significador alcança antes um planeta tradicional **mais lento** que ele. A Lua nunca proíbe. Sem essa restrição, os planetas rápidos "proibiriam" quase todo aspecto de planeta lento.
+4. **O aspecto tem de se completar na efeméride real**, com estação retrógrada impedindo (p. 97). Consequência: no exemplo da Juventus, Júpiter estaciona a 21°56' de Aquário e **não** chega à oposição da Fortuna. O motor segue a regra escrita, não o comentário do exemplo.
+5. **Linha combinada na escala sem empate:** q = p_fav / (p_fav + p_azarão); q' = logística(logit(q) + w·s); p_fav' = (1 − p_empate)·q' e p_azarão' = (1 − p_empate)·(1 − q'). É a forma exata de "empate congelado".
+6. **Critério 1 da decisão** usa a melhora de log-loss **fora da amostra** (w estimado numa temporada e avaliado na outra). Dentro da amostra, a melhora é sempre ≥ 0 por construção e não serve de teste. O p-valor unilateral sai de 10.000 reamostragens bootstrap, com correção de Holm entre H1 e H2.
+
+### Conferência com o livro
+
+| Mapa | Posições | Livro | Motor (s) | Confere? |
+|---|---|---|---|---|
+| Juventus x Dortmund 1997 | ASC, MC e nodos ao minuto | azarão vence (Plutão no ASC; Lua sextil antíscio da Fortuna) | −1 (Plutão −2, Lua +1) | sim, na direção |
+| Marseille x Estrela Vermelha 1991 | idem | "nada acontece" em 5° | 0 | sim |
+| Escócia x País de Gales 1997 | idem | azarão vence (Lua → conjunção com Júpiter, S4) | +2 (Lua → oposição ao antíscio de Mercúrio, S10) | **não**: o autor levou a Lua a 5,4°, além do limite de 5° que ele mesmo escreveu |
