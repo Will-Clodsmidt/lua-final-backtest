@@ -73,12 +73,13 @@ class Mapa:
     p: dict = field(default_factory=dict)        # corpo -> (lon, vel)
     fortuna: float = 0.0
     sig: dict = field(default_factory=dict)      # 'L1','L7','L10','L4' -> corpo ou None
+    alcance_lua: float = ALCANCE_LUA             # 6° em jogos com prorrogação possível (H3)
 
     @classmethod
-    def calcular(cls, dt: datetime, lat: float, lon: float) -> "Mapa":
+    def calcular(cls, dt: datetime, lat: float, lon: float, alcance_lua: float = ALCANCE_LUA) -> "Mapa":
         jd = jd_de(dt)
         cusps, _ = swe.houses(jd, lat, lon, b"P")
-        m = cls(jd, lat, lon, [None] + list(cusps))
+        m = cls(jd, lat, lon, [None] + list(cusps), alcance_lua=alcance_lua)
         for c in TRADICIONAIS + [URANO, NETUNO, PLUTAO, NODO]:
             m.p[c] = pos(jd, c)
         m.fortuna = norm(m.cusp[1] + m.p[LUA][0] - m.p[SOL][0])  # sempre diurna (p. 93)
@@ -159,7 +160,7 @@ def _eventos_lua(m: Mapa):
     """Aspectos aplicativos da Lua dentro do alcance (linear, válido para ~10 h)."""
     mlon, mvel = m.p[LUA]
     resto_signo = 30.0 - (mlon % 30.0)
-    alcance = min(ALCANCE_LUA, resto_signo)
+    alcance = min(m.alcance_lua, resto_signo)
     alvos = []
     for k, corpo in m.sig.items():
         if corpo is None:
@@ -337,11 +338,11 @@ def testemunhos(m: Mapa):
     return t + f, desempate
 
 
-def sinal_do_ceu(dt: datetime, lat: float, lon: float, janela=(0, 3, 6), detalhes=False):
+def sinal_do_ceu(dt: datetime, lat: float, lon: float, janela=(0, 3, 6), detalhes=False, alcance_lua=ALCANCE_LUA):
     """s em [-2, 2] com a exigência de robustez: só conta o que se repete em t0, t0+3 e t0+6 min."""
     conjuntos, desempates, mapas = [], [], []
     for mins in janela:
-        m = Mapa.calcular(dt + timedelta(minutes=mins), lat, lon)
+        m = Mapa.calcular(dt + timedelta(minutes=mins), lat, lon, alcance_lua)
         t, d = testemunhos(m)
         conjuntos.append({(i, p): desc for i, p, desc in t})
         desempates.append({(i, p): desc for i, p, desc in d})
