@@ -1,0 +1,7098 @@
+{
+"Manchester City": {
+"id": "2228",
+"pais": "ENG"
+},
+"Chelsea FC": {
+"id": "635",
+"pais": "ENG"
+},
+"Liverpool FC": {
+"id": "2157",
+"pais": "ENG"
+},
+"Manchester United": {
+"id": "2229",
+"pais": "ENG"
+},
+"Arsenal FC": {
+"id": "248",
+"pais": "ENG"
+},
+"Tottenham Hotspur": {
+"id": "3343",
+"pais": "ENG"
+},
+"Leicester City": {
+"id": "2124",
+"pais": "ENG"
+},
+"West Ham United": {
+"id": "3673",
+"pais": "ENG"
+},
+"Leeds United": {
+"id": "2120",
+"pais": "ENG"
+},
+"Everton FC": {
+"id": "910",
+"pais": "ENG"
+},
+"Aston Villa": {
+"id": "294",
+"pais": "ENG"
+},
+"Wolverhampton Wanderers": {
+"id": "3693",
+"pais": "ENG"
+},
+"Newcastle United": {
+"id": "2366",
+"pais": "ENG"
+},
+"Southampton FC": {
+"id": "3061",
+"pais": "ENG"
+},
+"Brighton & Hove Albion": {
+"id": "466",
+"pais": "ENG"
+},
+"Burnley FC": {
+"id": "522",
+"pais": "ENG"
+},
+"Crystal Palace": {
+"id": "694",
+"pais": "ENG"
+},
+"Brentford FC": {
+"id": "464",
+"pais": "ENG"
+},
+"Watford FC": {
+"id": "3665",
+"pais": "ENG"
+},
+"Norwich City": {
+"id": "2448",
+"pais": "ENG"
+},
+"Sheffield United": {
+"id": "2964",
+"pais": "ENG"
+},
+"AFC Bournemouth": {
+"id": "120",
+"pais": "ENG"
+},
+"Fulham FC": {
+"id": "1577",
+"pais": "ENG"
+},
+"West Bromwich Albion": {
+"id": "3672",
+"pais": "ENG"
+},
+"Swansea City": {
+"id": "3271",
+"pais": "ENG"
+},
+"Cardiff City": {
+"id": "548",
+"pais": "ENG"
+},
+"Barnsley FC": {
+"id": "369",
+"pais": "ENG"
+},
+"Queens Park Rangers": {
+"id": "2677",
+"pais": "ENG"
+},
+"Reading FC": {
+"id": "2737",
+"pais": "ENG"
+},
+"Hull City": {
+"id": "1797",
+"pais": "ENG"
+},
+"Preston North End": {
+"id": "2654",
+"pais": "ENG"
+},
+"Blackburn Rovers": {
+"id": "418",
+"pais": "ENG"
+},
+"Stoke City": {
+"id": "3192",
+"pais": "ENG"
+},
+"Millwall FC": {
+"id": "2285",
+"pais": "ENG"
+},
+"Luton Town": {
+"id": "2200",
+"pais": "ENG"
+},
+"Nottingham Forest": {
+"id": "2451",
+"pais": "ENG"
+},
+"Coventry City": {
+"id": "685",
+"pais": "ENG"
+},
+"Middlesbrough FC": {
+"id": "2277",
+"pais": "ENG"
+},
+"Blackpool FC": {
+"id": "419",
+"pais": "ENG"
+},
+"Peterborough United": {
+"id": "2595",
+"pais": "ENG"
+},
+"Sunderland AFC": {
+"id": "3205",
+"pais": "ENG"
+},
+"Huddersfield Town": {
+"id": "1795",
+"pais": "ENG"
+},
+"Sheffield Wednesday": {
+"id": "2965",
+"pais": "ENG"
+},
+"Wycombe Wanderers": {
+"id": "3703",
+"pais": "ENG"
+},
+"Charlton Athletic": {
+"id": "634",
+"pais": "ENG"
+},
+"Birmingham City": {
+"id": "410",
+"pais": "ENG"
+},
+"Oxford United": {
+"id": "2537",
+"pais": "ENG"
+},
+"Derby County": {
+"id": "743",
+"pais": "ENG"
+},
+"Bristol City": {
+"id": "468",
+"pais": "ENG"
+},
+"Rotherham United": {
+"id": "2794",
+"pais": "ENG"
+},
+"Portsmouth FC": {
+"id": "2651",
+"pais": "ENG"
+},
+"Lincoln City": {
+"id": "2151",
+"pais": "ENG"
+},
+"Gillingham FC": {
+"id": "1623",
+"pais": "ENG"
+},
+"Burton Albion": {
+"id": "524",
+"pais": "ENG"
+},
+"Fleetwood Town": {
+"id": "1530",
+"pais": "ENG"
+},
+"Ipswich Town": {
+"id": "1862",
+"pais": "ENG"
+},
+"Crewe Alexandra": {
+"id": "690",
+"pais": "ENG"
+},
+"Wigan Athletic": {
+"id": "3683",
+"pais": "ENG"
+},
+"Milton Keynes Dons": {
+"id": "2286",
+"pais": "ENG"
+},
+"Doncaster Rovers": {
+"id": "786",
+"pais": "ENG"
+},
+"Accrington Stanley": {
+"id": "81",
+"pais": "ENG"
+},
+"Shrewsbury Town": {
+"id": "2971",
+"pais": "ENG"
+},
+"AFC Wimbledon": {
+"id": "126",
+"pais": "ENG"
+},
+"Rochdale AFC": {
+"id": "2782",
+"pais": "ENG"
+},
+"Cheltenham Town": {
+"id": "636",
+"pais": "ENG"
+},
+"Northampton Town": {
+"id": "2446",
+"pais": "ENG"
+},
+"Plymouth Argyle": {
+"id": "2622",
+"pais": "ENG"
+},
+"Bolton Wanderers": {
+"id": "437",
+"pais": "ENG"
+},
+"Morecambe FC": {
+"id": "2315",
+"pais": "ENG"
+},
+"Exeter City": {
+"id": "916",
+"pais": "ENG"
+},
+"Cambridge United": {
+"id": "544",
+"pais": "ENG"
+},
+"Salford City": {
+"id": "2838",
+"pais": "ENG"
+},
+"Newport County": {
+"id": "2367",
+"pais": "ENG"
+},
+"Tranmere Rovers": {
+"id": "3351",
+"pais": "ENG"
+},
+"Swindon Town": {
+"id": "3273",
+"pais": "ENG"
+},
+"Bristol Rovers": {
+"id": "469",
+"pais": "ENG"
+},
+"Mansfield Town": {
+"id": "2233",
+"pais": "ENG"
+},
+"Forest Green Rovers": {
+"id": "1539",
+"pais": "ENG"
+},
+"Carlisle United": {
+"id": "550",
+"pais": "ENG"
+},
+"Port Vale FC": {
+"id": "2646",
+"pais": "ENG"
+},
+"Stevenage FC": {
+"id": "3188",
+"pais": "ENG"
+},
+"Crawley Town": {
+"id": "689",
+"pais": "ENG"
+},
+"Bradford City": {
+"id": "456",
+"pais": "ENG"
+},
+"Leyton Orient": {
+"id": "2138",
+"pais": "ENG"
+},
+"Colchester United": {
+"id": "666",
+"pais": "ENG"
+},
+"Walsall FC": {
+"id": "3660",
+"pais": "ENG"
+},
+"Oldham Athletic": {
+"id": "2483",
+"pais": "ENG"
+},
+"Barrow AFC": {
+"id": "370",
+"pais": "ENG"
+},
+"Sutton United": {
+"id": "3207",
+"pais": "ENG"
+},
+"Southend United": {
+"id": "3062",
+"pais": "ENG"
+},
+"Stockport County": {
+"id": "3191",
+"pais": "ENG"
+},
+"Hartlepool United": {
+"id": "1729",
+"pais": "ENG"
+},
+"Harrogate Town": {
+"id": "1728",
+"pais": "ENG"
+},
+"Boston United": {
+"id": "451",
+"pais": "ENG"
+},
+"Torquay United": {
+"id": "3342",
+"pais": "ENG"
+},
+"Notts County": {
+"id": "2452",
+"pais": "ENG"
+},
+"Grimsby Town": {
+"id": "1667",
+"pais": "ENG"
+},
+"Macclesfield Town": {
+"id": "2216",
+"pais": "ENG"
+},
+"Scunthorpe United": {
+"id": "2926",
+"pais": "ENG"
+},
+"Wrexham AFC": {
+"id": "3698",
+"pais": "ENG"
+},
+"Bromley FC": {
+"id": "473",
+"pais": "ENG"
+},
+"Chesterfield FC": {
+"id": "645",
+"pais": "ENG"
+},
+"Solihull Moors": {
+"id": "3057",
+"pais": "ENG"
+},
+"Dagenham & Redbridge": {
+"id": "724",
+"pais": "ENG"
+},
+"Eastleigh FC": {
+"id": "826",
+"pais": "ENG"
+},
+"Halifax Town": {
+"id": "1691",
+"pais": "ENG"
+},
+"Boreham Wood": {
+"id": "445",
+"pais": "ENG"
+},
+"AFC Fylde": {
+"id": "122",
+"pais": "ENG"
+},
+"Gateshead FC": {
+"id": "1594",
+"pais": "ENG"
+},
+"York City": {
+"id": "3712",
+"pais": "ENG"
+},
+"Ebbsfleet United": {
+"id": "828",
+"pais": "ENG"
+},
+"Kingstonian FC": {
+"id": "2027",
+"pais": "ENG"
+},
+"Yeovil Town": {
+"id": "3710",
+"pais": "ENG"
+},
+"Maidenhead United": {
+"id": "2219",
+"pais": "ENG"
+},
+"Aldershot Town": {
+"id": "162",
+"pais": "ENG"
+},
+"Canvey Island": {
+"id": "547",
+"pais": "ENG"
+},
+"Darlington FC": {
+"id": "731",
+"pais": "ENG"
+},
+"Altrincham FC": {
+"id": "180",
+"pais": "ENG"
+},
+"Chorley FC": {
+"id": "653",
+"pais": "ENG"
+},
+"Dover Athletic": {
+"id": "792",
+"pais": "ENG"
+},
+"Barnet FC": {
+"id": "368",
+"pais": "ENG"
+},
+"Hayes & Yeading United": {
+"id": "1736",
+"pais": "ENG"
+},
+"Maidstone United": {
+"id": "2220",
+"pais": "ENG"
+},
+"Woking FC": {
+"id": "3691",
+"pais": "ENG"
+},
+"Eastbourne Borough": {
+"id": "825",
+"pais": "ENG"
+},
+"Weymouth FC": {
+"id": "3677",
+"pais": "ENG"
+},
+"Wealdstone FC": {
+"id": "3666",
+"pais": "ENG"
+},
+"King&#039;s Lynn": {
+"id": "2026",
+"pais": "ENG"
+},
+"Villarreal CF": {
+"id": "3615",
+"pais": "ENG"
+},
+"AS Roma": {
+"id": "270",
+"pais": "ENG"
+},
+"Real Madrid": {
+"id": "2741",
+"pais": "ENG"
+},
+"Paris Saint-Germain": {
+"id": "2571",
+"pais": "ENG"
+},
+"Slavia Praha": {
+"id": "3038",
+"pais": "ENG"
+},
+"Granada CF": {
+"id": "1654",
+"pais": "ENG"
+},
+"Borussia Dortmund": {
+"id": "446",
+"pais": "ENG"
+},
+"FC Porto": {
+"id": "1126",
+"pais": "ENG"
+},
+"AC Milan": {
+"id": "67",
+"pais": "ENG"
+},
+"Olympiakos Piraeus": {
+"id": "2499",
+"pais": "ENG"
+},
+"Dinamo Zagreb": {
+"id": "769",
+"pais": "ENG"
+},
+"Atlético Madrid": {
+"id": "313",
+"pais": "ENG"
+},
+"Bor. Mönchengladbach": {
+"id": "441",
+"pais": "ENG"
+},
+"RB Leipzig": {
+"id": "2723",
+"pais": "ENG"
+},
+"Real Sociedad": {
+"id": "2746",
+"pais": "ENG"
+},
+"SL Benfica": {
+"id": "3033",
+"pais": "ENG"
+},
+"Wolfsberger AC": {
+"id": "3692",
+"pais": "ENG"
+},
+"Royal Antwerp FC": {
+"id": "2804",
+"pais": "ENG"
+},
+"AEK Athen": {
+"id": "111",
+"pais": "ENG"
+},
+"Dundalk FC": {
+"id": "808",
+"pais": "ENG"
+},
+"Olympique Marseille": {
+"id": "2507",
+"pais": "ENG"
+},
+"FC Midtjylland": {
+"id": "1095",
+"pais": "ENG"
+},
+"FK Krasnodar": {
+"id": "1360",
+"pais": "ENG"
+},
+"LASK": {
+"id": "2107",
+"pais": "ENG"
+},
+"Rapid Wien": {
+"id": "2714",
+"pais": "ENG"
+},
+"Zorya Lugansk": {
+"id": "3739",
+"pais": "ENG"
+},
+"Sevilla FC": {
+"id": "2946",
+"pais": "ENG"
+},
+"AFC Ajax": {
+"id": "119",
+"pais": "ENG"
+},
+"Sporting Braga": {
+"id": "3100",
+"pais": "ENG"
+},
+"Molde FK": {
+"id": "2306",
+"pais": "ENG"
+},
+"PFC Ludogorets Razgrad": {
+"id": "2603",
+"pais": "ENG"
+},
+"Atalanta": {
+"id": "301",
+"pais": "ENG"
+},
+"Stade Rennais": {
+"id": "3171",
+"pais": "ENG"
+},
+"Istanbul Basaksehir": {
+"id": "1875",
+"pais": "ENG"
+},
+"Maccabi Haifa": {
+"id": "2209",
+"pais": "ENG"
+},
+"KF Shkëndija 79": {
+"id": "1997",
+"pais": "ENG"
+},
+"Lokomotiv Plovdiv": {
+"id": "2173",
+"pais": "ENG"
+},
+"Olympique Lyonnais": {
+"id": "2506",
+"pais": "ENG"
+},
+"FC København": {
+"id": "1057",
+"pais": "ENG"
+},
+"Bayern München": {
+"id": "378",
+"pais": "ENG"
+},
+"Kidderminster Harriers": {
+"id": "2021",
+"pais": "ENG"
+},
+"Havant & Waterlooville": {
+"id": "1733",
+"pais": "ENG"
+},
+"Guiseley AFC": {
+"id": "1676",
+"pais": "ENG"
+},
+"St. Albans City": {
+"id": "3153",
+"pais": "ENG"
+},
+"Eintracht Frankfurt": {
+"id": "848",
+"pais": "ENG"
+},
+"PSV Eindhoven": {
+"id": "2667",
+"pais": "ENG"
+},
+"Lille OSC": {
+"id": "2145",
+"pais": "ENG"
+},
+"Sporting CP": {
+"id": "3105",
+"pais": "ENG"
+},
+"Inter": {
+"id": "1852",
+"pais": "ENG"
+},
+"Randers FC": {
+"id": "2707",
+"pais": "ENG"
+},
+"SSC Napoli": {
+"id": "3144",
+"pais": "ENG"
+},
+"Zenit St. Petersburg": {
+"id": "3727",
+"pais": "ENG"
+},
+"BSC Young Boys": {
+"id": "484",
+"pais": "ENG"
+},
+"NŠ Mura": {
+"id": "2454",
+"pais": "ENG"
+},
+"Legia Warszawa": {
+"id": "2122",
+"pais": "ENG"
+},
+"Juventus": {
+"id": "1923",
+"pais": "ENG"
+},
+"Vitesse": {
+"id": "3620",
+"pais": "ENG"
+},
+"KRC Genk": {
+"id": "2055",
+"pais": "ENG"
+},
+"Spartak Moskva": {
+"id": "3075",
+"pais": "ENG"
+},
+"Club Brugge KV": {
+"id": "659",
+"pais": "ENG"
+},
+"Malmö FF": {
+"id": "2226",
+"pais": "ENG"
+},
+"Paços de Ferreira": {
+"id": "2540",
+"pais": "ENG"
+},
+"Llanelli Town": {
+"id": "2163",
+"pais": "ENG"
+},
+"Dorking Wanderers": {
+"id": "789",
+"pais": "ENG"
+},
+"ACF Fiorentina": {
+"id": "82",
+"pais": "ENG"
+},
+"AZ": {
+"id": "337",
+"pais": "ENG"
+},
+"KAA Gent": {
+"id": "1931",
+"pais": "ENG"
+},
+"AEK Larnaca": {
+"id": "113",
+"pais": "ENG"
+},
+"Real Betis": {
+"id": "2739",
+"pais": "ENG"
+},
+"FC Barcelona": {
+"id": "960",
+"pais": "ENG"
+},
+"FCSB": {
+"id": "1250",
+"pais": "ENG"
+},
+"FC Zürich": {
+"id": "1240",
+"pais": "ENG"
+},
+"Silkeborg IF": {
+"id": "2981",
+"pais": "ENG"
+},
+"FC Sheriff": {
+"id": "1160",
+"pais": "ENG"
+},
+"RB Salzburg": {
+"id": "2725",
+"pais": "ENG"
+},
+"RSC Anderlecht": {
+"id": "2811",
+"pais": "ENG"
+},
+"FK Bodø/Glimt": {
+"id": "1297",
+"pais": "ENG"
+},
+"Omonia Nikosia": {
+"id": "2511",
+"pais": "ENG"
+},
+"Rangers FC": {
+"id": "2708",
+"pais": "ENG"
+},
+"Viborg FF": {
+"id": "3592",
+"pais": "ENG"
+},
+"Slough Town": {
+"id": "3048",
+"pais": "ENG"
+},
+"Alfreton Town": {
+"id": "164",
+"pais": "ENG"
+},
+"Chester FC": {
+"id": "644",
+"pais": "ENG"
+},
+"Oxford City": {
+"id": "2536",
+"pais": "ENG"
+},
+"Bayer Leverkusen": {
+"id": "375",
+"pais": "ENG"
+},
+"AC Sparta Praha": {
+"id": "76",
+"pais": "ENG"
+},
+"SC Freiburg": {
+"id": "2885",
+"pais": "ENG"
+},
+"Zrinjski Mostar": {
+"id": "3740",
+"pais": "ENG"
+},
+"Union Saint-Gilloise": {
+"id": "3468",
+"pais": "ENG"
+},
+"Crvena Zvezda": {
+"id": "693",
+"pais": "ENG"
+},
+"TSC Backa Topola": {
+"id": "3366",
+"pais": "ENG"
+},
+"RC Lens": {
+"id": "2731",
+"pais": "ENG"
+},
+"Galatasaray": {
+"id": "1588",
+"pais": "ENG"
+},
+"Toulouse FC": {
+"id": "3344",
+"pais": "ENG"
+},
+"Hibernian FC": {
+"id": "1761",
+"pais": "ENG"
+},
+"Tamworth FC": {
+"id": "3289",
+"pais": "ENG"
+},
+"Braintree Town": {
+"id": "458",
+"pais": "ENG"
+},
+"Kettering Town": {
+"id": "1971",
+"pais": "ENG"
+},
+"Djurgårdens IF": {
+"id": "780",
+"pais": "ENG"
+},
+"Athletic Club": {
+"id": "304",
+"pais": "ENG"
+},
+"IF Elfsborg": {
+"id": "1810",
+"pais": "ENG"
+},
+"Girona FC": {
+"id": "1627",
+"pais": "ENG"
+},
+"Celtic FC": {
+"id": "611",
+"pais": "ENG"
+},
+"TSG Hoffenheim": {
+"id": "3373",
+"pais": "ENG"
+},
+"AS Monaco": {
+"id": "264",
+"pais": "ENG"
+},
+"Shamrock Rovers": {
+"id": "2961",
+"pais": "ENG"
+},
+"FK Astana": {
+"id": "1278",
+"pais": "ENG"
+},
+"Viktoria Plzen": {
+"id": "3611",
+"pais": "ENG"
+},
+"1. FC Heidenheim 1846": {
+"id": "7",
+"pais": "ENG"
+},
+"Feyenoord": {
+"id": "1259",
+"pais": "ENG"
+},
+"FC Noah": {
+"id": "1105",
+"pais": "ENG"
+},
+"PAOK Saloniki": {
+"id": "2565",
+"pais": "ENG"
+},
+"Panathinaikos": {
+"id": "2554",
+"pais": "ENG"
+},
+"Fenerbahçe": {
+"id": "1253",
+"pais": "ENG"
+},
+"Shakhtar Donetsk": {
+"id": "2957",
+"pais": "ENG"
+},
+"Bologna FC": {
+"id": "436",
+"pais": "ENG"
+},
+"Ferencvárosi TC": {
+"id": "1255",
+"pais": "ENG"
+},
+"Slovan Bratislava": {
+"id": "3050",
+"pais": "ENG"
+},
+"Qarabag FK": {
+"id": "2673",
+"pais": "ENG"
+},
+"FC Twente": {
+"id": "1192",
+"pais": "ENG"
+},
+"Servette FC": {
+"id": "2943",
+"pais": "ENG"
+},
+"Llandudno FC": {
+"id": "2162",
+"pais": "ENG"
+},
+"AFC Telford United": {
+"id": "124",
+"pais": "ENG"
+},
+"Truro City": {
+"id": "3363",
+"pais": "ENG"
+},
+"Brackley Town": {
+"id": "455",
+"pais": "ENG"
+},
+"Rayo Vallecano": {
+"id": "2722",
+"pais": "ENG"
+},
+"FK Kairat": {
+"id": "1349",
+"pais": "ENG"
+},
+"Pafos FC": {
+"id": "2545",
+"pais": "ENG"
+},
+"Kuopion PS": {
+"id": "2088",
+"pais": "ENG"
+},
+"Shelbourne FC": {
+"id": "2966",
+"pais": "ENG"
+},
+"FC Basel 1893": {
+"id": "963",
+"pais": "ENG"
+},
+"FC Utrecht": {
+"id": "1198",
+"pais": "ENG"
+},
+"Racing Strasbourg": {
+"id": "3827",
+"pais": "ENG"
+},
+"Maccabi Tel Aviv": {
+"id": "2215",
+"pais": "ENG"
+},
+"Sturm Graz": {
+"id": "3198",
+"pais": "ENG"
+},
+"Go Ahead Eagles": {
+"id": "1641",
+"pais": "ENG"
+},
+"Dinamo Kiev": {
+"id": "759",
+"pais": "ENG"
+},
+"Fredrikstad FK": {
+"id": "1553",
+"pais": "ENG"
+},
+"VfL Wolfsburg": {
+"id": "3579",
+"pais": "DEU"
+},
+"1. FC Union Berlin": {
+"id": "29",
+"pais": "DEU"
+},
+"1. FSV Mainz 05": {
+"id": "32",
+"pais": "DEU"
+},
+"VfB Stuttgart": {
+"id": "3560",
+"pais": "DEU"
+},
+"Hertha BSC": {
+"id": "1754",
+"pais": "DEU"
+},
+"Arminia Bielefeld": {
+"id": "242",
+"pais": "DEU"
+},
+"1. FC Köln": {
+"id": "12",
+"pais": "DEU"
+},
+"Werder Bremen": {
+"id": "3670",
+"pais": "DEU"
+},
+"FC Augsburg": {
+"id": "955",
+"pais": "DEU"
+},
+"VfL Bochum": {
+"id": "3567",
+"pais": "DEU"
+},
+"SpVgg Greuther Fürth": {
+"id": "3124",
+"pais": "DEU"
+},
+"Fortuna Düsseldorf": {
+"id": "1546",
+"pais": "DEU"
+},
+"SV Darmstadt 98": {
+"id": "3218",
+"pais": "DEU"
+},
+"Holstein Kiel": {
+"id": "1781",
+"pais": "DEU"
+},
+"Hamburger SV": {
+"id": "1696",
+"pais": "DEU"
+},
+"FC Schalke 04": {
+"id": "1152",
+"pais": "DEU"
+},
+"SC Paderborn 07": {
+"id": "2899",
+"pais": "DEU"
+},
+"Karlsruher SC": {
+"id": "1946",
+"pais": "DEU"
+},
+"1. FC Nürnberg": {
+"id": "20",
+"pais": "DEU"
+},
+"Hannover 96": {
+"id": "1703",
+"pais": "DEU"
+},
+"Dynamo Dresden": {
+"id": "817",
+"pais": "DEU"
+},
+"FC St. Pauli": {
+"id": "1167",
+"pais": "DEU"
+},
+"FC Ingolstadt 04": {
+"id": "1044",
+"pais": "DEU"
+},
+"TSV 1860 München": {
+"id": "3379",
+"pais": "DEU"
+},
+"Erzgebirge Aue": {
+"id": "886",
+"pais": "DEU"
+},
+"Hansa Rostock": {
+"id": "1705",
+"pais": "DEU"
+},
+"SV Sandhausen": {
+"id": "3242",
+"pais": "DEU"
+},
+"Jahn Regensburg": {
+"id": "1887",
+"pais": "DEU"
+},
+"FV Engers 07": {
+"id": "1578",
+"pais": "DEU"
+},
+"VfL Osnabrück": {
+"id": "3577",
+"pais": "DEU"
+},
+"1. FC Saarbrücken": {
+"id": "25",
+"pais": "DEU"
+},
+"Eintracht Braunschweig": {
+"id": "845",
+"pais": "DEU"
+},
+"1. FC Magdeburg": {
+"id": "15",
+"pais": "DEU"
+},
+"SV Wehen Wiesbaden": {
+"id": "3257",
+"pais": "DEU"
+},
+"Würzburger Kickers": {
+"id": "3702",
+"pais": "DEU"
+},
+"1. FC Kaiserslautern": {
+"id": "9",
+"pais": "DEU"
+},
+"Waldhof Mannheim": {
+"id": "3659",
+"pais": "DEU"
+},
+"SC Verl": {
+"id": "2913",
+"pais": "DEU"
+},
+"FSV Zwickau": {
+"id": "1575",
+"pais": "DEU"
+},
+"SV 07 Elversberg": {
+"id": "3208",
+"pais": "DEU"
+},
+"Hallescher FC": {
+"id": "1692",
+"pais": "DEU"
+},
+"Rot-Weiss Essen": {
+"id": "2798",
+"pais": "DEU"
+},
+"Borussia Dortmund II": {
+"id": "447",
+"pais": "DEU"
+},
+"Viktoria Köln": {
+"id": "3610",
+"pais": "DEU"
+},
+"MSV Duisburg": {
+"id": "2330",
+"pais": "DEU"
+},
+"SC Freiburg II": {
+"id": "2886",
+"pais": "DEU"
+},
+"KFC Uerdingen 05": {
+"id": "2011",
+"pais": "DEU"
+},
+"Bayern München II": {
+"id": "379",
+"pais": "DEU"
+},
+"Kickers Offenbach": {
+"id": "2020",
+"pais": "DEU"
+},
+"Preußen Münster": {
+"id": "2657",
+"pais": "DEU"
+},
+"FC 08 Villingen": {
+"id": "934",
+"pais": "DEU"
+},
+"VfB Lübeck": {
+"id": "3557",
+"pais": "DEU"
+},
+"SV Meppen": {
+"id": "3235",
+"pais": "DEU"
+},
+"Weiche Flensburg 08": {
+"id": "3667",
+"pais": "DEU"
+},
+"SpVgg Unterhaching": {
+"id": "3131",
+"pais": "DEU"
+},
+"SV Rödinghausen": {
+"id": "3241",
+"pais": "DEU"
+},
+"Chemnitzer FC": {
+"id": "638",
+"pais": "DEU"
+},
+"SSV Ulm 1846": {
+"id": "3150",
+"pais": "DEU"
+},
+"VfL Wolfsburg II": {
+"id": "3580",
+"pais": "DEU"
+},
+"FC 08 Homburg": {
+"id": "933",
+"pais": "DEU"
+},
+"Türkgücü München": {
+"id": "3401",
+"pais": "DEU"
+},
+"Energie Cottbus": {
+"id": "870",
+"pais": "DEU"
+},
+"TSV Steinbach Haiger": {
+"id": "3394",
+"pais": "DEU"
+},
+"Rot-Weiß Oberhausen": {
+"id": "2802",
+"pais": "DEU"
+},
+"FC Carl Zeiss Jena": {
+"id": "976",
+"pais": "DEU"
+},
+"Werder Bremen II": {
+"id": "3671",
+"pais": "DEU"
+},
+"VSG Altglienicke": {
+"id": "3640",
+"pais": "DEU"
+},
+"FC Viktoria 1889 Berlin": {
+"id": "1210",
+"pais": "DEU"
+},
+"Fortuna Köln": {
+"id": "1548",
+"pais": "DEU"
+},
+"Berliner AK 07": {
+"id": "390",
+"pais": "DEU"
+},
+"1. FC Lok Leipzig": {
+"id": "14",
+"pais": "DEU"
+},
+"1. FC Phönix Lübeck": {
+"id": "23",
+"pais": "DEU"
+},
+"TSV Havelse": {
+"id": "3388",
+"pais": "DEU"
+},
+"1. FC Köln II": {
+"id": "13",
+"pais": "DEU"
+},
+"VfB Stuttgart II": {
+"id": "3561",
+"pais": "DEU"
+},
+"Schwarz-Weiß Rehden": {
+"id": "2924",
+"pais": "DEU"
+},
+"SC Wiedenbrück": {
+"id": "2916",
+"pais": "DEU"
+},
+"SG Wattenscheid 09": {
+"id": "2953",
+"pais": "DEU"
+},
+"SV Drochtersen/Assel": {
+"id": "3219",
+"pais": "DEU"
+},
+"FSV Frankfurt": {
+"id": "1567",
+"pais": "DEU"
+},
+"FC Schalke 04 II": {
+"id": "1153",
+"pais": "DEU"
+},
+"Wuppertaler SV": {
+"id": "3701",
+"pais": "DEU"
+},
+"Sportfreunde Lotte": {
+"id": "3096",
+"pais": "DEU"
+},
+"Eintracht Norderstedt": {
+"id": "852",
+"pais": "DEU"
+},
+"VfB Oldenburg": {
+"id": "3559",
+"pais": "DEU"
+},
+"1. FC Schweinfurt 05": {
+"id": "26",
+"pais": "DEU"
+},
+"VfR Aalen": {
+"id": "3581",
+"pais": "DEU"
+},
+"Bor. Mönchengladbach II": {
+"id": "442",
+"pais": "DEU"
+},
+"1. FC Nürnberg II": {
+"id": "21",
+"pais": "DEU"
+},
+"Union Fürstenwalde": {
+"id": "3466",
+"pais": "DEU"
+},
+"BFC Dynamo": {
+"id": "401",
+"pais": "DEU"
+},
+"Hamburger SV II": {
+"id": "1697",
+"pais": "DEU"
+},
+"Hertha BSC II": {
+"id": "1755",
+"pais": "DEU"
+},
+"Fortuna Düsseldorf II": {
+"id": "1547",
+"pais": "DEU"
+},
+"Bahlinger SC": {
+"id": "349",
+"pais": "DEU"
+},
+"Hessen Kassel": {
+"id": "1758",
+"pais": "DEU"
+},
+"BSG Chemie Leipzig": {
+"id": "489",
+"pais": "DEU"
+},
+"Rot Weiss Ahlen": {
+"id": "2792",
+"pais": "DEU"
+},
+"FC-Astoria Walldorf": {
+"id": "1241",
+"pais": "DEU"
+},
+"FC Gießen": {
+"id": "1021",
+"pais": "DEU"
+},
+"FC St. Pauli II": {
+"id": "1168",
+"pais": "DEU"
+},
+"FK Pirmasens": {
+"id": "1433",
+"pais": "DEU"
+},
+"Alemannia Aachen": {
+"id": "163",
+"pais": "DEU"
+},
+"VfB Eichstätt": {
+"id": "3552",
+"pais": "DEU"
+},
+"TSG Hoffenheim II": {
+"id": "3374",
+"pais": "DEU"
+},
+"Hannover 96 II": {
+"id": "1704",
+"pais": "DEU"
+},
+"TeBe Berlin": {
+"id": "3303",
+"pais": "DEU"
+},
+"1. FSV Mainz 05 II": {
+"id": "33",
+"pais": "DEU"
+},
+"Viktoria Aschaffenburg": {
+"id": "3609",
+"pais": "DEU"
+},
+"SpVgg Bayreuth": {
+"id": "3122",
+"pais": "DEU"
+},
+"SG Sonnenhof Großaspach": {
+"id": "2951",
+"pais": "DEU"
+},
+"Rot-Weiß Erfurt": {
+"id": "2796",
+"pais": "DEU"
+},
+"FSV Salmrohr": {
+"id": "1572",
+"pais": "DEU"
+},
+"Rot-Weiß Koblenz": {
+"id": "2800",
+"pais": "DEU"
+},
+"SV 19 Straelen": {
+"id": "3209",
+"pais": "DEU"
+},
+"Lüneburger SK Hansa": {
+"id": "2197",
+"pais": "DEU"
+},
+"FC Augsburg II": {
+"id": "956",
+"pais": "DEU"
+},
+"SSV Jeddeloh II": {
+"id": "3147",
+"pais": "DEU"
+},
+"SV Lippstadt 08": {
+"id": "3231",
+"pais": "DEU"
+},
+"TSV Buchbach": {
+"id": "3385",
+"pais": "DEU"
+},
+"Bonner SC": {
+"id": "439",
+"pais": "DEU"
+},
+"ZFC Meuselwitz": {
+"id": "3730",
+"pais": "DEU"
+},
+"VfB Auerbach": {
+"id": "3550",
+"pais": "DEU"
+},
+"Holstein Kiel II": {
+"id": "1782",
+"pais": "DEU"
+},
+"SV Babelsberg 03": {
+"id": "3213",
+"pais": "DEU"
+},
+"TSG Balingen": {
+"id": "3370",
+"pais": "DEU"
+},
+"Heider SV": {
+"id": "1742",
+"pais": "DEU"
+},
+"FC Teutonia 05": {
+"id": "1180",
+"pais": "DEU"
+},
+"Wacker Burghausen": {
+"id": "3655",
+"pais": "DEU"
+},
+"SV Lichtenberg 47": {
+"id": "3230",
+"pais": "DEU"
+},
+"VfB Homberg": {
+"id": "3555",
+"pais": "DEU"
+},
+"FC Wegberg-Beeck": {
+"id": "1224",
+"pais": "DEU"
+},
+"Germania Halberstadt": {
+"id": "1611",
+"pais": "DEU"
+},
+"TSV Aubstadt": {
+"id": "3384",
+"pais": "DEU"
+},
+"FC Oberneuland": {
+"id": "1112",
+"pais": "DEU"
+},
+"Atlas Delmenhorst": {
+"id": "307",
+"pais": "DEU"
+},
+"TSV Schott Mainz": {
+"id": "3392",
+"pais": "DEU"
+},
+"TuS Haltern": {
+"id": "3408",
+"pais": "DEU"
+},
+"VfV Hildesheim": {
+"id": "3591",
+"pais": "DEU"
+},
+"SV Bergisch Gladbach 09": {
+"id": "3215",
+"pais": "DEU"
+},
+"SpVgg Greuther Fürth II": {
+"id": "3125",
+"pais": "DEU"
+},
+"SV Schalding-Heining": {
+"id": "3244",
+"pais": "DEU"
+},
+"FV Illertissen": {
+"id": "1579",
+"pais": "DEU"
+},
+"Optik Rathenow": {
+"id": "2518",
+"pais": "DEU"
+},
+"FC Memmingen": {
+"id": "1088",
+"pais": "DEU"
+},
+"HSC Hannover": {
+"id": "1790",
+"pais": "DEU"
+},
+"Bischofswerdaer FV": {
+"id": "412",
+"pais": "DEU"
+},
+"VfR Garching": {
+"id": "3584",
+"pais": "DEU"
+},
+"KSV Baunatal": {
+"id": "2079",
+"pais": "DEU"
+},
+"SV Heimstetten": {
+"id": "3227",
+"pais": "DEU"
+},
+"Altona 93": {
+"id": "179",
+"pais": "DEU"
+},
+"Eintracht Stadtallendorf": {
+"id": "855",
+"pais": "DEU"
+},
+"Bayern Alzenau": {
+"id": "377",
+"pais": "DEU"
+},
+"TSV 1896 Rain": {
+"id": "3383",
+"pais": "DEU"
+},
+"TSV 1860 Rosenheim": {
+"id": "3381",
+"pais": "DEU"
+},
+"FSV 63 Luckenwalde": {
+"id": "1564",
+"pais": "DEU"
+},
+"Lazio Roma": {
+"id": "2110",
+"pais": "DEU"
+},
+"Lokomotiv Moskva": {
+"id": "2172",
+"pais": "DEU"
+},
+"OGC Nice": {
+"id": "2478",
+"pais": "DEU"
+},
+"Hapoel Beer Sheva": {
+"id": "1709",
+"pais": "DEU"
+},
+"Slovan Liberec": {
+"id": "3051",
+"pais": "DEU"
+},
+"Desna Chernigov": {
+"id": "745",
+"pais": "DEU"
+},
+"FK Kukësi": {
+"id": "1367",
+"pais": "DEU"
+},
+"Bremer SV": {
+"id": "463",
+"pais": "DEU"
+},
+"SV Tasmania Berlin": {
+"id": "3294",
+"pais": "DEU"
+},
+"VfL Oldenburg": {
+"id": "3576",
+"pais": "DEU"
+},
+"FC Pipinsried": {
+"id": "1123",
+"pais": "DEU"
+},
+"FC Eilenburg": {
+"id": "1001",
+"pais": "DEU"
+},
+"SC Eltersdorf": {
+"id": "2879",
+"pais": "DEU"
+},
+"Besiktas": {
+"id": "395",
+"pais": "DEU"
+},
+"Stuttgarter Kickers": {
+"id": "3200",
+"pais": "DEU"
+},
+"1. FC Kaan-Marienborn": {
+"id": "8",
+"pais": "DEU"
+},
+"1. FC Düren": {
+"id": "4",
+"pais": "DEU"
+},
+"1. FC Bocholt": {
+"id": "3",
+"pais": "DEU"
+},
+"SpVgg Ansbach": {
+"id": "3120",
+"pais": "DEU"
+},
+"Blau-Weiß Lohne": {
+"id": "422",
+"pais": "DEU"
+},
+"SG Barockstadt Fulda-Lehnerz": {
+"id": "2948",
+"pais": "DEU"
+},
+"Wormatia Worms": {
+"id": "3696",
+"pais": "DEU"
+},
+"DJK Vilzing": {
+"id": "779",
+"pais": "DEU"
+},
+"Greifswalder FC": {
+"id": "1663",
+"pais": "DEU"
+},
+"Kickers Emden": {
+"id": "2019",
+"pais": "DEU"
+},
+"SGV Heilbronn-Freiberg": {
+"id": "2955",
+"pais": "DEU"
+},
+"Eintracht Trier": {
+"id": "856",
+"pais": "DEU"
+},
+"SpVgg Hankofen-Hailing": {
+"id": "3126",
+"pais": "DEU"
+},
+"TSG Neustrelitz": {
+"id": "3376",
+"pais": "DEU"
+},
+"1. FC Slovácko": {
+"id": "27",
+"pais": "DEU"
+},
+"Partizan": {
+"id": "2577",
+"pais": "DEU"
+},
+"FC Nantes": {
+"id": "1102",
+"pais": "DEU"
+},
+"Fehérvár FC": {
+"id": "1252",
+"pais": "DEU"
+},
+"FC Gütersloh": {
+"id": "1028",
+"pais": "DEU"
+},
+"Eintracht Frankfurt II": {
+"id": "849",
+"pais": "DEU"
+},
+"Eimsbütteler TV": {
+"id": "842",
+"pais": "DEU"
+},
+"Hansa Rostock II": {
+"id": "1706",
+"pais": "DEU"
+},
+"SC Paderborn 07 II": {
+"id": "2900",
+"pais": "DEU"
+},
+"SSVg Velbert": {
+"id": "3151",
+"pais": "DEU"
+},
+"TuS Koblenz": {
+"id": "3411",
+"pais": "DEU"
+},
+"Kilia Kiel": {
+"id": "2022",
+"pais": "DEU"
+},
+"Eintracht Bamberg": {
+"id": "844",
+"pais": "DEU"
+},
+"SC Spelle-Venhaus": {
+"id": "2904",
+"pais": "DEU"
+},
+"Aberdeen FC": {
+"id": "51",
+"pais": "DEU"
+},
+"BK Häcken": {
+"id": "415",
+"pais": "DEU"
+},
+"HJK Helsinki": {
+"id": "1767",
+"pais": "DEU"
+},
+"Levski Sofia": {
+"id": "2136",
+"pais": "DEU"
+},
+"Hertha Zehlendorf": {
+"id": "1756",
+"pais": "DEU"
+},
+"TSV Schwaben Augsburg": {
+"id": "3393",
+"pais": "DEU"
+},
+"Göppinger SV": {
+"id": "1644",
+"pais": "DEU"
+},
+"VFC Plauen": {
+"id": "3565",
+"pais": "DEU"
+},
+"SV Todesfelde": {
+"id": "3256",
+"pais": "DEU"
+},
+"Eintracht Hohkeppel": {
+"id": "851",
+"pais": "DEU"
+},
+"Türkspor Dortmund": {
+"id": "3403",
+"pais": "DEU"
+},
+"FC St. Gallen": {
+"id": "1166",
+"pais": "DEU"
+},
+"Heart of Midlothian": {
+"id": "1739",
+"pais": "DEU"
+},
+"FK RFS": {
+"id": "1445",
+"pais": "DEU"
+},
+"Stade Brestois 29": {
+"id": "3162",
+"pais": "DEU"
+},
+"Olimpija Ljubljana": {
+"id": "2490",
+"pais": "DEU"
+},
+"BFC Preussen": {
+"id": "404",
+"pais": "DEU"
+},
+"Sportfreunde Siegen": {
+"id": "3099",
+"pais": "DEU"
+},
+"1. FC Magdeburg II": {
+"id": "16",
+"pais": "DEU"
+},
+"VfL Bochum II": {
+"id": "3568",
+"pais": "DEU"
+},
+"FSV Schöningen": {
+"id": "1573",
+"pais": "DEU"
+},
+"RC Celta": {
+"id": "2729",
+"pais": "DEU"
+},
+"Sigma Olomouc": {
+"id": "2977",
+"pais": "DEU"
+},
+"Samsunspor": {
+"id": "2849",
+"pais": "DEU"
+},
+"Lech Poznan": {
+"id": "2118",
+"pais": "DEU"
+},
+"CS Universitatea Craiova": {
+"id": "1",
+"pais": "DEU"
+},
+"Rosenborg BK": {
+"id": "2790",
+"pais": "DEU"
+},
+"Valencia CF": {
+"id": "3516",
+"pais": "ESP"
+},
+"CA Osasuna": {
+"id": "533",
+"pais": "ESP"
+},
+"Levante UD": {
+"id": "2135",
+"pais": "ESP"
+},
+"Getafe CF": {
+"id": "660",
+"pais": "ESP"
+},
+"Espanyol Barcelona": {
+"id": "894",
+"pais": "ESP"
+},
+"CD Alavés": {
+"id": "566",
+"pais": "ESP"
+},
+"RCD Mallorca": {
+"id": "2733",
+"pais": "ESP"
+},
+"SD Eibar": {
+"id": "2930",
+"pais": "ESP"
+},
+"CD Leganés": {
+"id": "583",
+"pais": "ESP"
+},
+"Cádiz CF": {
+"id": "535",
+"pais": "ESP"
+},
+"SD Huesca": {
+"id": "2932",
+"pais": "ESP"
+},
+"Real Valladolid": {
+"id": "2749",
+"pais": "ESP"
+},
+"UD Almería": {
+"id": "3420",
+"pais": "ESP"
+},
+"Elche CF": {
+"id": "860",
+"pais": "ESP"
+},
+"CF Badalona": {
+"id": "617",
+"pais": "ESP"
+},
+"Sporting Gijón": {
+"id": "3109",
+"pais": "ESP"
+},
+"CD Tenerife": {
+"id": "595",
+"pais": "ESP"
+},
+"CF Fuenlabrada": {
+"id": "622",
+"pais": "ESP"
+},
+"Real Oviedo": {
+"id": "2744",
+"pais": "ESP"
+},
+"UD Las Palmas": {
+"id": "3424",
+"pais": "ESP"
+},
+"Deportivo A Coruña": {
+"id": "3878",
+"pais": "ESP"
+},
+"Real Zaragoza": {
+"id": "2750",
+"pais": "ESP"
+},
+"Real Murcia": {
+"id": "2743",
+"pais": "ESP"
+},
+"Cultural Leonesa": {
+"id": "584",
+"pais": "ESP"
+},
+"Málaga CF": {
+"id": "2224",
+"pais": "ESP"
+},
+"AD Alcorcón": {
+"id": "88",
+"pais": "ESP"
+},
+"CD Mirandés": {
+"id": "589",
+"pais": "ESP"
+},
+"SD Ponferradina": {
+"id": "2934",
+"pais": "ESP"
+},
+"FC Cartagena": {
+"id": "978",
+"pais": "ESP"
+},
+"Real Jaén": {
+"id": "2740",
+"pais": "ESP"
+},
+"UE Llagostera": {
+"id": "3435",
+"pais": "ESP"
+},
+"Pontevedra CF": {
+"id": "2640",
+"pais": "ESP"
+},
+"AD Ceuta FC": {
+"id": "531",
+"pais": "ESP"
+},
+"CE Sabadell": {
+"id": "607",
+"pais": "ESP"
+},
+"CD Numancia": {
+"id": "591",
+"pais": "ESP"
+},
+"CD Alcoyano": {
+"id": "567",
+"pais": "ESP"
+},
+"CD Lugo": {
+"id": "586",
+"pais": "ESP"
+},
+"Extremadura UD": {
+"id": "918",
+"pais": "ESP"
+},
+"CE L&#039;Hospitalet": {
+"id": "605",
+"pais": "ESP"
+},
+"Sestao SC": {
+"id": "2944",
+"pais": "ESP"
+},
+"Hércules CF": {
+"id": "1750",
+"pais": "ESP"
+},
+"UCAM Murcia CF": {
+"id": "3419",
+"pais": "ESP"
+},
+"Atlético Baleares": {
+"id": "311",
+"pais": "ESP"
+},
+"Albacete": {
+"id": "158",
+"pais": "ESP"
+},
+"Recreativo Huelva": {
+"id": "2751",
+"pais": "ESP"
+},
+"Racing Ferrol": {
+"id": "2688",
+"pais": "ESP"
+},
+"Rayo Majadahonda": {
+"id": "2721",
+"pais": "ESP"
+},
+"UD Logroñés": {
+"id": "3425",
+"pais": "ESP"
+},
+"UD Melilla": {
+"id": "3426",
+"pais": "ESP"
+},
+"Burgos CF": {
+"id": "521",
+"pais": "ESP"
+},
+"Racing Santander": {
+"id": "2690",
+"pais": "ESP"
+},
+"Terrassa FC": {
+"id": "3311",
+"pais": "ESP"
+},
+"Córdoba CF": {
+"id": "675",
+"pais": "ESP"
+},
+"CD Badajoz": {
+"id": "569",
+"pais": "ESP"
+},
+"CD Castellón": {
+"id": "572",
+"pais": "ESP"
+},
+"Barakaldo CF": {
+"id": "366",
+"pais": "ESP"
+},
+"Gimnàstic de Tarragona": {
+"id": "1624",
+"pais": "ESP"
+},
+"Lorca Deportiva": {
+"id": "2186",
+"pais": "ESP"
+},
+"Gimnástica Torrelavega": {
+"id": "1625",
+"pais": "ESP"
+},
+"HNK Rijeka": {
+"id": "1774",
+"pais": "ESP"
+},
+"Sivasspor": {
+"id": "2991",
+"pais": "ESP"
+},
+"Lokomotiv Tbilisi": {
+"id": "2175",
+"pais": "ESP"
+},
+"KF Teuta Durrës": {
+"id": "2001",
+"pais": "ESP"
+},
+"CD Eldense": {
+"id": "577",
+"pais": "ESP"
+},
+"UD Ibiza": {
+"id": "3423",
+"pais": "ESP"
+},
+"Real Sociedad B": {
+"id": "2851",
+"pais": "ESP"
+},
+"SD Amorebieta": {
+"id": "2927",
+"pais": "ESP"
+},
+"CE Europa": {
+"id": "603",
+"pais": "ESP"
+},
+"UD Alzira": {
+"id": "3421",
+"pais": "ESP"
+},
+"CFJ Mollerussa": {
+"id": "627",
+"pais": "ESP"
+},
+"FC Andorra": {
+"id": "946",
+"pais": "ESP"
+},
+"Villarreal CF B": {
+"id": "3616",
+"pais": "ESP"
+},
+"CD Guadalajara": {
+"id": "581",
+"pais": "ESP"
+},
+"Real Unión": {
+"id": "2748",
+"pais": "ESP"
+},
+"Austria Wien": {
+"id": "327",
+"pais": "ESP"
+},
+"Hajduk Split": {
+"id": "1688",
+"pais": "ESP"
+},
+"SD Compostela": {
+"id": "2928",
+"pais": "ESP"
+},
+"Aris Limassol": {
+"id": "237",
+"pais": "ESP"
+},
+"UE Sant Andreu": {
+"id": "3437",
+"pais": "ESP"
+},
+"Xerez CD": {
+"id": "3705",
+"pais": "ESP"
+},
+"Jagiellonia Bialystok": {
+"id": "1886",
+"pais": "ESP"
+},
+"Vitória Guimarães": {
+"id": "3622",
+"pais": "ESP"
+},
+"CS Petrocub": {
+"id": "704",
+"pais": "ESP"
+},
+"FK Mladá Boleslav": {
+"id": "1394",
+"pais": "ESP"
+},
+"NK Celje": {
+"id": "2386",
+"pais": "ESP"
+},
+"Kryvbas Kryvyi Rih": {
+"id": "2061",
+"pais": "ESP"
+},
+"CD Toledo": {
+"id": "596",
+"pais": "ESP"
+},
+"Caudal Deportivo": {
+"id": "562",
+"pais": "ESP"
+},
+"UP Langreo": {
+"id": "3476",
+"pais": "ESP"
+},
+"CD Constància": {
+"id": "574",
+"pais": "ESP"
+},
+"KF Drita": {
+"id": "1322",
+"pais": "ESP"
+},
+"Neman Grodno": {
+"id": "2359",
+"pais": "ESP"
+},
+"US Sassuolo": {
+"id": "3503",
+"pais": "ITA"
+},
+"Sampdoria": {
+"id": "2848",
+"pais": "ITA"
+},
+"Genoa CFC": {
+"id": "1609",
+"pais": "ITA"
+},
+"Torino FC": {
+"id": "3334",
+"pais": "ITA"
+},
+"Udinese Calcio": {
+"id": "3431",
+"pais": "ITA"
+},
+"Cagliari Calcio": {
+"id": "538",
+"pais": "ITA"
+},
+"Hellas Verona": {
+"id": "1743",
+"pais": "ITA"
+},
+"Spezia Calcio": {
+"id": "3092",
+"pais": "ITA"
+},
+"Empoli FC": {
+"id": "867",
+"pais": "ITA"
+},
+"Benevento Calcio": {
+"id": "387",
+"pais": "ITA"
+},
+"US Lecce": {
+"id": "3494",
+"pais": "ITA"
+},
+"Parma Calcio 1913": {
+"id": "2572",
+"pais": "ITA"
+},
+"Venezia FC": {
+"id": "3545",
+"pais": "ITA"
+},
+"Brescia Calcio": {
+"id": "465",
+"pais": "ITA"
+},
+"SSC Bari": {
+"id": "3143",
+"pais": "ITA"
+},
+"FC Crotone": {
+"id": "986",
+"pais": "ITA"
+},
+"US Salernitana 1919": {
+"id": "3502",
+"pais": "ITA"
+},
+"AC Monza": {
+"id": "68",
+"pais": "ITA"
+},
+"Chievo Verona": {
+"id": "647",
+"pais": "ITA"
+},
+"Calcio Catania": {
+"id": "539",
+"pais": "ITA"
+},
+"US Alessandria 1912": {
+"id": "3480",
+"pais": "ITA"
+},
+"AS Cittadella": {
+"id": "260",
+"pais": "ITA"
+},
+"SPAL 2013 Ferrara": {
+"id": "3069",
+"pais": "ITA"
+},
+"US Arezzo": {
+"id": "57",
+"pais": "ITA"
+},
+"US Cremonese": {
+"id": "3488",
+"pais": "ITA"
+},
+"Trapani Calcio": {
+"id": "3354",
+"pais": "ITA"
+},
+"Frosinone Calcio": {
+"id": "1559",
+"pais": "ITA"
+},
+"Mantova 1911": {
+"id": "65",
+"pais": "ITA"
+},
+"Pisa SC": {
+"id": "3863",
+"pais": "ITA"
+},
+"Pordenone Calcio": {
+"id": "2642",
+"pais": "ITA"
+},
+"Reggina 1914": {
+"id": "2756",
+"pais": "ITA"
+},
+"AC Perugia Calcio": {
+"id": "70",
+"pais": "ITA"
+},
+"Novara Calcio": {
+"id": "2453",
+"pais": "ITA"
+},
+"Ascoli Calcio": {
+"id": "277",
+"pais": "ITA"
+},
+"Sambenedettese": {
+"id": "2845",
+"pais": "ITA"
+},
+"Piacenza Calcio": {
+"id": "2614",
+"pais": "ITA"
+},
+"L.R. Vicenza": {
+"id": "3593",
+"pais": "ITA"
+},
+"US Triestina": {
+"id": "3505",
+"pais": "ITA"
+},
+"Calcio Padova": {
+"id": "541",
+"pais": "ITA"
+},
+"Casertana FC": {
+"id": "559",
+"pais": "ITA"
+},
+"Aurora Pro Patria": {
+"id": "324",
+"pais": "ITA"
+},
+"Ternana Calcio": {
+"id": "3310",
+"pais": "ITA"
+},
+"Cosenza Calcio": {
+"id": "683",
+"pais": "ITA"
+},
+"Pro Vercelli": {
+"id": "2658",
+"pais": "ITA"
+},
+"Ravenna Calcio": {
+"id": "2720",
+"pais": "ITA"
+},
+"Carpi FC": {
+"id": "552",
+"pais": "ITA"
+},
+"AC Reggiana 1919": {
+"id": "73",
+"pais": "ITA"
+},
+"UC AlbinoLeffe": {
+"id": "3417",
+"pais": "ITA"
+},
+"Cavese": {
+"id": "563",
+"pais": "ITA"
+},
+"Juve Stabia": {
+"id": "1922",
+"pais": "ITA"
+},
+"Delfino Pescara": {
+"id": "2594",
+"pais": "ITA"
+},
+"Potenza": {
+"id": "2652",
+"pais": "ITA"
+},
+"Virtus Entella": {
+"id": "3618",
+"pais": "ITA"
+},
+"US Catanzaro": {
+"id": "3485",
+"pais": "ITA"
+},
+"AS Livorno": {
+"id": "263",
+"pais": "ITA"
+},
+"CSKA Sofia": {
+"id": "714",
+"pais": "ITA"
+},
+"CFR Cluj": {
+"id": "628",
+"pais": "ITA"
+},
+"Rio Ave FC": {
+"id": "2773",
+"pais": "ITA"
+},
+"US Avellino": {
+"id": "3482",
+"pais": "ITA"
+},
+"Como 1907": {
+"id": "670",
+"pais": "ITA"
+},
+"Trabzonspor": {
+"id": "3350",
+"pais": "ITA"
+},
+"Palermo FC": {
+"id": "3499",
+"pais": "ITA"
+},
+"FC Südtirol": {
+"id": "1174",
+"pais": "ITA"
+},
+"Modena FC": {
+"id": "2304",
+"pais": "ITA"
+},
+"Cesena FC": {
+"id": "60",
+"pais": "ITA"
+},
+"Foggia Calcio": {
+"id": "1536",
+"pais": "ITA"
+},
+"FeralpiSalò": {
+"id": "1254",
+"pais": "ITA"
+},
+"Calcio Lecco 1912": {
+"id": "540",
+"pais": "ITA"
+},
+"Raków Czestochowa": {
+"id": "2704",
+"pais": "ITA"
+},
+"FK Cukaricki": {
+"id": "1314",
+"pais": "ITA"
+},
+"Carrarese Calcio": {
+"id": "554",
+"pais": "ITA"
+},
+"APOEL Nikosia": {
+"id": "222",
+"pais": "ITA"
+},
+"The New Saints": {
+"id": "3316",
+"pais": "ITA"
+},
+"Puskás Akadémia": {
+"id": "2669",
+"pais": "ITA"
+},
+"SK Brann": {
+"id": "3002",
+"pais": "ITA"
+},
+"FC Lausanne-Sport": {
+"id": "1070",
+"pais": "ITA"
+},
+"Polissya Zhytomyr": {
+"id": "2630",
+"pais": "ITA"
+},
+"Montpellier HSC": {
+"id": "2312",
+"pais": "FRA"
+},
+"Stade de Reims": {
+"id": "3164",
+"pais": "FRA"
+},
+"AS Saint-Étienne": {
+"id": "271",
+"pais": "FRA"
+},
+"FC Metz": {
+"id": "1093",
+"pais": "FRA"
+},
+"Girondins Bordeaux": {
+"id": "1628",
+"pais": "FRA"
+},
+"Angers SCO": {
+"id": "199",
+"pais": "FRA"
+},
+"FC Lorient": {
+"id": "1079",
+"pais": "FRA"
+},
+"Clermont Foot 63": {
+"id": "657",
+"pais": "FRA"
+},
+"ES Troyes AC": {
+"id": "3844",
+"pais": "FRA"
+},
+"Nîmes Olympique": {
+"id": "2373",
+"pais": "FRA"
+},
+"SC Bastia": {
+"id": "2869",
+"pais": "FRA"
+},
+"Paris FC": {
+"id": "2570",
+"pais": "FRA"
+},
+"AJ Auxerre": {
+"id": "143",
+"pais": "FRA"
+},
+"Grenoble Foot 38": {
+"id": "1665",
+"pais": "FRA"
+},
+"Dijon FCO": {
+"id": "752",
+"pais": "FRA"
+},
+"EA Guingamp": {
+"id": "821",
+"pais": "FRA"
+},
+"FC Sochaux": {
+"id": "1163",
+"pais": "FRA"
+},
+"Amiens SC": {
+"id": "186",
+"pais": "FRA"
+},
+"AC Ajaccio": {
+"id": "55",
+"pais": "FRA"
+},
+"Havre AC": {
+"id": "1735",
+"pais": "FRA"
+},
+"AS Nancy Lorraine": {
+"id": "267",
+"pais": "FRA"
+},
+"Pau FC": {
+"id": "2584",
+"pais": "FRA"
+},
+"Rodez AF": {
+"id": "2785",
+"pais": "FRA"
+},
+"FC Rouen 1899": {
+"id": "1143",
+"pais": "FRA"
+},
+"Valenciennes FC": {
+"id": "3517",
+"pais": "FRA"
+},
+"SM Caen": {
+"id": "3053",
+"pais": "FRA"
+},
+"FC Villefranche Beaujolais": {
+"id": "1212",
+"pais": "FRA"
+},
+"USL Dunkerque": {
+"id": "3507",
+"pais": "FRA"
+},
+"Le Mans FC": {
+"id": "2112",
+"pais": "FRA"
+},
+"FC Chambly": {
+"id": "979",
+"pais": "FRA"
+},
+"Red Star FC": {
+"id": "2752",
+"pais": "FRA"
+},
+"US Quevilly-Rouen": {
+"id": "3500",
+"pais": "FRA"
+},
+"Chamois Niortais": {
+"id": "632",
+"pais": "FRA"
+},
+"US Orléans": {
+"id": "3498",
+"pais": "FRA"
+},
+"Stade Briochin": {
+"id": "3163",
+"pais": "FRA"
+},
+"US Boulogne": {
+"id": "3484",
+"pais": "FRA"
+},
+"US Concarneau": {
+"id": "3487",
+"pais": "FRA"
+},
+"FC Bourg-Péronnas": {
+"id": "971",
+"pais": "FRA"
+},
+"AS Beauvais": {
+"id": "256",
+"pais": "FRA"
+},
+"Vendée Les Herbiers": {
+"id": "3542",
+"pais": "FRA"
+},
+"FC Annecy": {
+"id": "948",
+"pais": "FRA"
+},
+"FC Sète": {
+"id": "1158",
+"pais": "FRA"
+},
+"LB Châteauroux": {
+"id": "2111",
+"pais": "FRA"
+},
+"Stade Lavallois": {
+"id": "3168",
+"pais": "FRA"
+},
+"Tours FC": {
+"id": "3345",
+"pais": "FRA"
+},
+"US Avranches": {
+"id": "3483",
+"pais": "FRA"
+},
+"AS Béziers": {
+"id": "257",
+"pais": "FRA"
+},
+"Olympique Alès": {
+"id": "2505",
+"pais": "FRA"
+},
+"Aviron Bayonnais": {
+"id": "332",
+"pais": "FRA"
+},
+"SC Toulon": {
+"id": "2908",
+"pais": "FRA"
+},
+"Lyon - La Duchère": {
+"id": "2204",
+"pais": "FRA"
+},
+"SO Cholet": {
+"id": "3054",
+"pais": "FRA"
+},
+"SAS Épinal": {
+"id": "2862",
+"pais": "FRA"
+},
+"Fréjus-St. Raphaël FC": {
+"id": "1555",
+"pais": "FRA"
+},
+"Gazélec FC Ajaccio": {
+"id": "1616",
+"pais": "FRA"
+},
+"CS Sedan": {
+"id": "705",
+"pais": "FRA"
+},
+"FC Borgo": {
+"id": "969",
+"pais": "FRA"
+},
+"FC Montceau": {
+"id": "3797",
+"pais": "FRA"
+},
+"ASM Belfort": {
+"id": "285",
+"pais": "FRA"
+},
+"Le Puy-en-Velay FC": {
+"id": "2114",
+"pais": "FRA"
+},
+"US Créteil-Lusitanos": {
+"id": "3489",
+"pais": "FRA"
+},
+"Entente SSG": {
+"id": "877",
+"pais": "FRA"
+},
+"AS Cannes": {
+"id": "258",
+"pais": "FRA"
+},
+"ES Wasquehal": {
+"id": "891",
+"pais": "FRA"
+},
+"Libourne St.-Seurin": {
+"id": "2141",
+"pais": "FRA"
+},
+"Vannes OC": {
+"id": "3523",
+"pais": "FRA"
+},
+"Stade Poitevin": {
+"id": "3170",
+"pais": "FRA"
+},
+"FC Mulhouse": {
+"id": "1099",
+"pais": "FRA"
+},
+"Vendée Luçon": {
+"id": "3543",
+"pais": "FRA"
+},
+"AC Cambrai": {
+"id": "3748",
+"pais": "FRA"
+},
+"Brøndby IF": {
+"id": "475",
+"pais": "FRA"
+},
+"FC Martigues": {
+"id": "1087",
+"pais": "FRA"
+},
+"Stade Plabennec": {
+"id": "3169",
+"pais": "FRA"
+},
+"FC Versailles": {
+"id": "1204",
+"pais": "FRA"
+},
+"Hyères FC": {
+"id": "1803",
+"pais": "FRA"
+},
+"Olympique Saint-Quentin": {
+"id": "3814",
+"pais": "FRA"
+},
+"Paris 13 Atletico": {
+"id": "2569",
+"pais": "FRA"
+},
+"US Colomiers": {
+"id": "3486",
+"pais": "FRA"
+},
+"Racing Club de France": {
+"id": "2687",
+"pais": "FRA"
+},
+"Évian Thonon Gaillard": {
+"id": "911",
+"pais": "FRA"
+},
+"Calais RUFC": {
+"id": "3766",
+"pais": "FRA"
+},
+"Marignane Gignac": {
+"id": "2239",
+"pais": "FRA"
+},
+"GOAL FC": {
+"id": "1642",
+"pais": "FRA"
+},
+"Louhans-Cuiseaux": {
+"id": "2190",
+"pais": "FRA"
+},
+"KÍ Klaksvík": {
+"id": "2018",
+"pais": "FRA"
+},
+"SC Aubagne Air Bel": {
+"id": "323",
+"pais": "FRA"
+},
+"VFC La Roche": {
+"id": "3564",
+"pais": "FRA"
+},
+"FC Istres": {
+"id": "1048",
+"pais": "FRA"
+},
+"JA Drancy": {
+"id": "1884",
+"pais": "FRA"
+},
+"FC Gueugnon": {
+"id": "1027",
+"pais": "FRA"
+},
+"FC Fleury 91": {
+"id": "1013",
+"pais": "FRA"
+},
+"US Forbach": {
+"id": "3849",
+"pais": "FRA"
+},
+"SC Abbeville": {
+"id": "3828",
+"pais": "FRA"
+},
+"Breiðablik": {
+"id": "462",
+"pais": "FRA"
+},
+"CD Santa Clara": {
+"id": "594",
+"pais": "PRT"
+},
+"FC Famalicão": {
+"id": "1010",
+"pais": "PRT"
+},
+"Moreirense FC": {
+"id": "2316",
+"pais": "PRT"
+},
+"Boavista": {
+"id": "427",
+"pais": "PRT"
+},
+"Estrela Amadora": {
+"id": "895",
+"pais": "PRT"
+},
+"B-SAD": {
+"id": "481",
+"pais": "PRT"
+},
+"GD Estoril": {
+"id": "1602",
+"pais": "PRT"
+},
+"Gil Vicente": {
+"id": "1622",
+"pais": "PRT"
+},
+"FC Arouca": {
+"id": "951",
+"pais": "PRT"
+},
+"Portimonense SC": {
+"id": "2649",
+"pais": "PRT"
+},
+"CS Marítimo": {
+"id": "699",
+"pais": "PRT"
+},
+"FC Vizela": {
+"id": "1213",
+"pais": "PRT"
+},
+"CD Tondela": {
+"id": "597",
+"pais": "PRT"
+},
+"SC Farense": {
+"id": "3107",
+"pais": "PRT"
+},
+"Vitória Setúbal": {
+"id": "3624",
+"pais": "PRT"
+},
+"Académica Coimbra": {
+"id": "79",
+"pais": "PRT"
+},
+"GD Chaves": {
+"id": "1601",
+"pais": "PRT"
+},
+"CD Feirense": {
+"id": "580",
+"pais": "PRT"
+},
+"CD Nacional": {
+"id": "590",
+"pais": "PRT"
+},
+"União Torreense": {
+"id": "3464",
+"pais": "PRT"
+},
+"Caldas SC": {
+"id": "542",
+"pais": "PRT"
+},
+"FC Alverca": {
+"id": "941",
+"pais": "PRT"
+},
+"SC Salgueiros": {
+"id": "2902",
+"pais": "PRT"
+},
+"FC Felgueiras 1932": {
+"id": "1011",
+"pais": "PRT"
+},
+"SC Espinho": {
+"id": "2881",
+"pais": "PRT"
+},
+"Lusitano GC": {
+"id": "2199",
+"pais": "PRT"
+},
+"SL Benfica B": {
+"id": "3034",
+"pais": "PRT"
+},
+"CD Aves": {
+"id": "568",
+"pais": "PRT"
+},
+"R.D. Águeda": {
+"id": "2681",
+"pais": "PRT"
+},
+"FC Penafiel": {
+"id": "1121",
+"pais": "PRT"
+},
+"Leça FC": {
+"id": "2117",
+"pais": "PRT"
+},
+"AD Sanjoanense": {
+"id": "94",
+"pais": "PRT"
+},
+"Amora FC": {
+"id": "189",
+"pais": "PRT"
+},
+"Académico de Viseu": {
+"id": "80",
+"pais": "PRT"
+},
+"Leixões SC": {
+"id": "2129",
+"pais": "PRT"
+},
+"FC Porto B": {
+"id": "1127",
+"pais": "PRT"
+},
+"União da Madeira": {
+"id": "3461",
+"pais": "PRT"
+},
+"Sporting Covilhã": {
+"id": "3104",
+"pais": "PRT"
+},
+"União Leiria": {
+"id": "3462",
+"pais": "PRT"
+},
+"SC Beira-Mar": {
+"id": "2870",
+"pais": "PRT"
+},
+"AD Fafe": {
+"id": "92",
+"pais": "PRT"
+},
+"Varzim SC": {
+"id": "3528",
+"pais": "PRT"
+},
+"CD Cova Piedade": {
+"id": "575",
+"pais": "PRT"
+},
+"CD Mafra": {
+"id": "587",
+"pais": "PRT"
+},
+"Casa Pia AC": {
+"id": "558",
+"pais": "PRT"
+},
+"UD Oliveirense": {
+"id": "3427",
+"pais": "PRT"
+},
+"AVS": {
+"id": "3430",
+"pais": "PRT"
+},
+"Gondomar SC": {
+"id": "1643",
+"pais": "PRT"
+},
+"Real SC": {
+"id": "2745",
+"pais": "PRT"
+},
+"CD Trofense": {
+"id": "598",
+"pais": "PRT"
+},
+"Oriental de Lisboa": {
+"id": "2522",
+"pais": "PRT"
+},
+"Standard Liège": {
+"id": "3180",
+"pais": "PRT"
+},
+"Borac Banja Luka": {
+"id": "443",
+"pais": "PRT"
+},
+"Os Belenenses": {
+"id": "2524",
+"pais": "PRT"
+},
+"União Tomar": {
+"id": "3463",
+"pais": "PRT"
+},
+"União Coimbra": {
+"id": "3460",
+"pais": "PRT"
+},
+"SC Olhanense": {
+"id": "2898",
+"pais": "PRT"
+},
+"Larne FC": {
+"id": "2105",
+"pais": "PRT"
+},
+"KF Shkupi": {
+"id": "1998",
+"pais": "PRT"
+},
+"FC Tirsense": {
+"id": "1185",
+"pais": "PRT"
+},
+"Riga FC": {
+"id": "1446",
+"pais": "PRT"
+},
+"O Elvas": {
+"id": "2460",
+"pais": "PRT"
+},
+"Atlético CP": {
+"id": "312",
+"pais": "PRT"
+},
+"Vilaverdense FC": {
+"id": "3613",
+"pais": "PRT"
+},
+"CD Fátima": {
+"id": "579",
+"pais": "PRT"
+},
+"Floriana FC": {
+"id": "1532",
+"pais": "PRT"
+},
+"Maccabi Petach-Tikva": {
+"id": "2214",
+"pais": "PRT"
+},
+"Naval 1° de Maio": {
+"id": "2349",
+"pais": "PRT"
+},
+"Sporting CP B": {
+"id": "3106",
+"pais": "PRT"
+},
+"LFC Lourosa": {
+"id": "2139",
+"pais": "PRT"
+},
+"Lincoln Red Imps": {
+"id": "2152",
+"pais": "PRT"
+},
+"NK Varaždin": {
+"id": "2428",
+"pais": "PRT"
+},
+"FC Groningen": {
+"id": "1025",
+"pais": "NLD"
+},
+"Sparta Rotterdam": {
+"id": "3072",
+"pais": "NLD"
+},
+"SC Cambuur": {
+"id": "2873",
+"pais": "NLD"
+},
+"Heracles Almelo": {
+"id": "1749",
+"pais": "NLD"
+},
+"sc Heerenveen": {
+"id": "2891",
+"pais": "NLD"
+},
+"PEC Zwolle": {
+"id": "2585",
+"pais": "NLD"
+},
+"Willem II": {
+"id": "3685",
+"pais": "NLD"
+},
+"Fortuna Sittard": {
+"id": "1549",
+"pais": "NLD"
+},
+"FC Emmen": {
+"id": "1005",
+"pais": "NLD"
+},
+"NAC Breda": {
+"id": "2342",
+"pais": "NLD"
+},
+"De Graafschap": {
+"id": "734",
+"pais": "NLD"
+},
+"NEC": {
+"id": "2356",
+"pais": "NLD"
+},
+"RKC Waalwijk": {
+"id": "2776",
+"pais": "NLD"
+},
+"VVV-Venlo": {
+"id": "3650",
+"pais": "NLD"
+},
+"ADO Den Haag": {
+"id": "102",
+"pais": "NLD"
+},
+"FC Volendam": {
+"id": "1215",
+"pais": "NLD"
+},
+"Almere City FC": {
+"id": "173",
+"pais": "NLD"
+},
+"Amsterdamsche FC": {
+"id": "190",
+"pais": "NLD"
+},
+"SBV Excelsior": {
+"id": "2865",
+"pais": "NLD"
+},
+"Roda JC Kerkrade": {
+"id": "2783",
+"pais": "NLD"
+},
+"VV Katwijk": {
+"id": "3643",
+"pais": "NLD"
+},
+"Jong Ajax": {
+"id": "1912",
+"pais": "NLD"
+},
+"Jong PSV": {
+"id": "1918",
+"pais": "NLD"
+},
+"MVV": {
+"id": "2339",
+"pais": "NLD"
+},
+"Telstar": {
+"id": "3308",
+"pais": "NLD"
+},
+"TOP Oss": {
+"id": "3331",
+"pais": "NLD"
+},
+"FC Den Bosch": {
+"id": "989",
+"pais": "NLD"
+},
+"IJsselmeervogels": {
+"id": "1834",
+"pais": "NLD"
+},
+"Kozakken Boys": {
+"id": "2050",
+"pais": "NLD"
+},
+"HHC Hardenberg": {
+"id": "1760",
+"pais": "NLD"
+},
+"FC Eindhoven": {
+"id": "1002",
+"pais": "NLD"
+},
+"Rijnsburgse Boys": {
+"id": "2770",
+"pais": "NLD"
+},
+"Helmond Sport": {
+"id": "1745",
+"pais": "NLD"
+},
+"Jong AZ": {
+"id": "338",
+"pais": "NLD"
+},
+"SV Spakenburg": {
+"id": "3247",
+"pais": "NLD"
+},
+"Koninklijke HFC": {
+"id": "2042",
+"pais": "NLD"
+},
+"Jong FC Utrecht": {
+"id": "1199",
+"pais": "NLD"
+},
+"Excelsior Maassluis": {
+"id": "913",
+"pais": "NLD"
+},
+"Jong Sparta Rotterdam": {
+"id": "3073",
+"pais": "NLD"
+},
+"De Treffers": {
+"id": "735",
+"pais": "NLD"
+},
+"FC Dordrecht": {
+"id": "795",
+"pais": "NLD"
+},
+"GVVV": {
+"id": "1680",
+"pais": "NLD"
+},
+"SVV Scheveningen": {
+"id": "3269",
+"pais": "NLD"
+},
+"Quick Boys": {
+"id": "2679",
+"pais": "NLD"
+},
+"VV Noordwijk": {
+"id": "3645",
+"pais": "NLD"
+},
+"TEC VV": {
+"id": "3305",
+"pais": "NLD"
+},
+"ASWH Ido-Ambacht": {
+"id": "300",
+"pais": "NLD"
+},
+"BVV Barendrecht": {
+"id": "528",
+"pais": "NLD"
+},
+"Jong FC Volendam": {
+"id": "1915",
+"pais": "NLD"
+},
+"CSKA Moskva": {
+"id": "713",
+"pais": "NLD"
+},
+"Progrès Niedercorn": {
+"id": "2659",
+"pais": "NLD"
+},
+"VV UNA": {
+"id": "3648",
+"pais": "NLD"
+},
+"FC Lisse": {
+"id": "1076",
+"pais": "NLD"
+},
+"FK Jablonec": {
+"id": "1340",
+"pais": "NLD"
+},
+"FC Luzern": {
+"id": "1083",
+"pais": "NLD"
+},
+"OFC Oostzaan": {
+"id": "2466",
+"pais": "NLD"
+},
+"SK Dnipro-1": {
+"id": "3005",
+"pais": "NLD"
+},
+"FC Vaduz": {
+"id": "1200",
+"pais": "NLD"
+},
+"Apollon Limassol": {
+"id": "225",
+"pais": "NLD"
+},
+"Dundee United": {
+"id": "810",
+"pais": "NLD"
+},
+"FK Tuzla City": {
+"id": "1495",
+"pais": "NLD"
+},
+"Jong Almere City FC": {
+"id": "1913",
+"pais": "NLD"
+},
+"VV Sint Bavo": {
+"id": "3647",
+"pais": "NLD"
+},
+"ACV Assen": {
+"id": "87",
+"pais": "NLD"
+},
+"ADO 20": {
+"id": "101",
+"pais": "NLD"
+},
+"FC Santa Coloma": {
+"id": "1148",
+"pais": "NLD"
+},
+"Hammarby IF": {
+"id": "1699",
+"pais": "NLD"
+},
+"RKAV Volendam": {
+"id": "2774",
+"pais": "NLD"
+},
+"Vojvodina": {
+"id": "3629",
+"pais": "NLD"
+},
+"RBC Roosendaal": {
+"id": "2727",
+"pais": "NLD"
+},
+"HSV Hoek": {
+"id": "1794",
+"pais": "NLD"
+},
+"Ilves Tampere": {
+"id": "1845",
+"pais": "NLD"
+},
+"St. Johnstone FC": {
+"id": "3156",
+"pais": "SCO"
+},
+"Livingston FC": {
+"id": "2158",
+"pais": "SCO"
+},
+"St. Mirren FC": {
+"id": "3159",
+"pais": "SCO"
+},
+"Motherwell FC": {
+"id": "2320",
+"pais": "SCO"
+},
+"Kilmarnock FC": {
+"id": "2024",
+"pais": "SCO"
+},
+"Ross County FC": {
+"id": "2791",
+"pais": "SCO"
+},
+"Dundee FC": {
+"id": "809",
+"pais": "SCO"
+},
+"Inverness CT": {
+"id": "1860",
+"pais": "SCO"
+},
+"Hamilton Academical": {
+"id": "1698",
+"pais": "SCO"
+},
+"Raith Rovers": {
+"id": "2701",
+"pais": "SCO"
+},
+"Dunfermline Athletic": {
+"id": "811",
+"pais": "SCO"
+},
+"Partick Thistle": {
+"id": "2576",
+"pais": "SCO"
+},
+"Greenock Morton FC": {
+"id": "1662",
+"pais": "SCO"
+},
+"Ayr United": {
+"id": "336",
+"pais": "SCO"
+},
+"Queen Of The South": {
+"id": "2675",
+"pais": "SCO"
+},
+"Arbroath FC": {
+"id": "232",
+"pais": "SCO"
+},
+"Falkirk FC": {
+"id": "924",
+"pais": "SCO"
+},
+"Alloa Athletic": {
+"id": "172",
+"pais": "SCO"
+},
+"Airdrieonians FC": {
+"id": "140",
+"pais": "SCO"
+},
+"Montrose FC": {
+"id": "2313",
+"pais": "SCO"
+},
+"Cove Rangers": {
+"id": "684",
+"pais": "SCO"
+},
+"East Fife FC": {
+"id": "822",
+"pais": "SCO"
+},
+"Clyde FC": {
+"id": "662",
+"pais": "SCO"
+},
+"Dumbarton FC": {
+"id": "804",
+"pais": "SCO"
+},
+"Peterhead FC": {
+"id": "2596",
+"pais": "SCO"
+},
+"Queen&#039;s Park FC": {
+"id": "2676",
+"pais": "SCO"
+},
+"Edinburgh City": {
+"id": "832",
+"pais": "SCO"
+},
+"Stranraer FC": {
+"id": "3193",
+"pais": "SCO"
+},
+"Forfar Athletic": {
+"id": "1541",
+"pais": "SCO"
+},
+"Elgin City": {
+"id": "863",
+"pais": "SCO"
+},
+"Stirling Albion FC": {
+"id": "3190",
+"pais": "SCO"
+},
+"Annan Athletic": {
+"id": "204",
+"pais": "SCO"
+},
+"Stenhousemuir FC": {
+"id": "3187",
+"pais": "SCO"
+},
+"Cowdenbeath FC": {
+"id": "686",
+"pais": "SCO"
+},
+"Albion Rovers": {
+"id": "160",
+"pais": "SCO"
+},
+"Brechin City FC": {
+"id": "460",
+"pais": "SCO"
+},
+"Berwick Rangers": {
+"id": "393",
+"pais": "SCO"
+},
+"FK Sarajevo": {
+"id": "1453",
+"pais": "SCO"
+},
+"Viking FK": {
+"id": "3605",
+"pais": "SCO"
+},
+"Coleraine FC": {
+"id": "667",
+"pais": "SCO"
+},
+"NSÍ Runavík": {
+"id": "2455",
+"pais": "SCO"
+},
+"Glentoran FC": {
+"id": "1637",
+"pais": "SCO"
+},
+"KR Reykjavík": {
+"id": "2053",
+"pais": "SCO"
+},
+"Kelty Hearts": {
+"id": "1967",
+"pais": "SCO"
+},
+"FC Alashkert": {
+"id": "939",
+"pais": "SCO"
+},
+"Bonnyrigg Rose Athletic": {
+"id": "440",
+"pais": "SCO"
+},
+"Sligo Rovers": {
+"id": "3044",
+"pais": "SCO"
+},
+"The Spartans FC": {
+"id": "3317",
+"pais": "SCO"
+},
+"Inter Club d’Escaldes": {
+"id": "1854",
+"pais": "SCO"
+},
+"Clydebank FC": {
+"id": "663",
+"pais": "SCO"
+},
+"Cercle Brugge": {
+"id": "614",
+"pais": "SCO"
+},
+"Dinamo Minsk": {
+"id": "760",
+"pais": "SCO"
+},
+"Tromsø IL": {
+"id": "3360",
+"pais": "SCO"
+},
+"Valur Reykjavík": {
+"id": "3521",
+"pais": "SCO"
+},
+"East Kilbride FC": {
+"id": "823",
+"pais": "SCO"
+},
+"East Stirlingshire FC": {
+"id": "824",
+"pais": "SCO"
+},
+"UNA Strassen": {
+"id": "3457",
+"pais": "SCO"
+},
+"KV Mechelen": {
+"id": "2090",
+"pais": "BEL"
+},
+"Sporting Charleroi": {
+"id": "3102",
+"pais": "BEL"
+},
+"KV Oostende": {
+"id": "2091",
+"pais": "BEL"
+},
+"SV Zulte Waregem": {
+"id": "3263",
+"pais": "BEL"
+},
+"KAS Eupen": {
+"id": "1952",
+"pais": "BEL"
+},
+"Sint-Truidense VV": {
+"id": "2985",
+"pais": "BEL"
+},
+"KV Kortrijk": {
+"id": "2089",
+"pais": "BEL"
+},
+"K Beerschot VA": {
+"id": "1925",
+"pais": "BEL"
+},
+"Royal Excel Mouscron": {
+"id": "914",
+"pais": "BEL"
+},
+"Oud-Heverlee Leuven": {
+"id": "2535",
+"pais": "BEL"
+},
+"KSK Tongeren": {
+"id": "2078",
+"pais": "BEL"
+},
+"Excelsior Virton": {
+"id": "915",
+"pais": "BEL"
+},
+"KVC Westerlo": {
+"id": "2094",
+"pais": "BEL"
+},
+"RFC Seraing": {
+"id": "2762",
+"pais": "BEL"
+},
+"RAAL La Louvière": {
+"id": "2683",
+"pais": "BEL"
+},
+"SK Beveren": {
+"id": "3653",
+"pais": "BEL"
+},
+"Lommel SK": {
+"id": "2183",
+"pais": "BEL"
+},
+"KFC Dessel Sport": {
+"id": "2008",
+"pais": "BEL"
+},
+"KSV Roeselare": {
+"id": "2081",
+"pais": "BEL"
+},
+"KMSK Deinze": {
+"id": "3003",
+"pais": "BEL"
+},
+"Sporting Lokeren": {
+"id": "3111",
+"pais": "BEL"
+},
+"KSK Ronse": {
+"id": "2077",
+"pais": "BEL"
+},
+"RWDM Brussels": {
+"id": "2828",
+"pais": "BEL"
+},
+"Eendracht Aalst": {
+"id": "834",
+"pais": "BEL"
+},
+"Olympic Charleroi": {
+"id": "2682",
+"pais": "BEL"
+},
+"Rupel Boom FC": {
+"id": "2826",
+"pais": "BEL"
+},
+"K Lierse SK": {
+"id": "1927",
+"pais": "BEL"
+},
+"RFC Liège": {
+"id": "2761",
+"pais": "BEL"
+},
+"Club NXT": {
+"id": "661",
+"pais": "BEL"
+},
+"Standaard Wetteren": {
+"id": "3179",
+"pais": "BEL"
+},
+"KSK Heist": {
+"id": "2076",
+"pais": "BEL"
+},
+"Bala Town": {
+"id": "351",
+"pais": "BEL"
+},
+"FCV Dender EH": {
+"id": "1251",
+"pais": "BEL"
+},
+"KVK Tienen": {
+"id": "2096",
+"pais": "BEL"
+},
+"FC Flora": {
+"id": "1014",
+"pais": "BEL"
+},
+"Anorthosis Famagusta": {
+"id": "205",
+"pais": "BEL"
+},
+"KF Laçi": {
+"id": "1991",
+"pais": "BEL"
+},
+"Vålerenga IF": {
+"id": "3518",
+"pais": "BEL"
+},
+"RSCA Futures": {
+"id": "2813",
+"pais": "BEL"
+},
+"Standard Liège II": {
+"id": "3181",
+"pais": "BEL"
+},
+"Jong Genk": {
+"id": "1916",
+"pais": "BEL"
+},
+"Patro Eisden MM": {
+"id": "2583",
+"pais": "BEL"
+},
+"KRC Mechelen": {
+"id": "2057",
+"pais": "BEL"
+},
+"KSV Oudenaarde": {
+"id": "2080",
+"pais": "BEL"
+},
+"Lillestrøm SK": {
+"id": "2146",
+"pais": "BEL"
+},
+"Paide Linnameeskond": {
+"id": "2546",
+"pais": "BEL"
+},
+"RAEC Mons": {
+"id": "2700",
+"pais": "BEL"
+},
+"KRC Harelbeke": {
+"id": "2056",
+"pais": "BEL"
+},
+"Royal Francs Borains": {
+"id": "2808",
+"pais": "BEL"
+},
+"Hoogstraten VV": {
+"id": "1786",
+"pais": "BEL"
+},
+"FC Lugano": {
+"id": "1080",
+"pais": "BEL"
+},
+"Adana Demirspor": {
+"id": "96",
+"pais": "BEL"
+},
+"Pogon Szczecin": {
+"id": "2626",
+"pais": "BEL"
+},
+"KA Akureyri": {
+"id": "1930",
+"pais": "BEL"
+},
+"Aarhus GF": {
+"id": "48",
+"pais": "BEL"
+},
+"MŠK Žilina": {
+"id": "2329",
+"pais": "BEL"
+},
+"RSC Lokeren": {
+"id": "2074",
+"pais": "BEL"
+},
+"Víkingur Reykjavík": {
+"id": "3608",
+"pais": "BEL"
+},
+"Wisla Kraków": {
+"id": "3686",
+"pais": "BEL"
+},
+"Víkingur": {
+"id": "3606",
+"pais": "BEL"
+},
+"Jong KAA Gent": {
+"id": "1917",
+"pais": "BEL"
+},
+"Aris Saloniki": {
+"id": "238",
+"pais": "GRC"
+},
+"Asteras Tripolis": {
+"id": "291",
+"pais": "GRC"
+},
+"PAS Giannina": {
+"id": "2580",
+"pais": "GRC"
+},
+"Atromitos": {
+"id": "319",
+"pais": "GRC"
+},
+"Lamia": {
+"id": "2102",
+"pais": "GRC"
+},
+"Volos NFC": {
+"id": "3634",
+"pais": "GRC"
+},
+"Panionios GSS": {
+"id": "2561",
+"pais": "GRC"
+},
+"Xanthi FC": {
+"id": "3704",
+"pais": "GRC"
+},
+"Apollon Smyrnis": {
+"id": "226",
+"pais": "GRC"
+},
+"OFI Heraklion": {
+"id": "2468",
+"pais": "GRC"
+},
+"Levadiakos": {
+"id": "2133",
+"pais": "GRC"
+},
+"AE Lárissa": {
+"id": "107",
+"pais": "GRC"
+},
+"Panetolikos": {
+"id": "2559",
+"pais": "GRC"
+},
+"PAE Chania": {
+"id": "2542",
+"pais": "GRC"
+},
+"Ergotelis": {
+"id": "882",
+"pais": "GRC"
+},
+"Ionikos Nikea": {
+"id": "1861",
+"pais": "GRC"
+},
+"PS Kalamata": {
+"id": "2664",
+"pais": "GRC"
+},
+"Panachaiki GE": {
+"id": "2552",
+"pais": "GRC"
+},
+"Platanias Chanion": {
+"id": "2621",
+"pais": "GRC"
+},
+"AO Aigaleo": {
+"id": "209",
+"pais": "GRC"
+},
+"Olympiakos Volou": {
+"id": "2501",
+"pais": "GRC"
+},
+"Veria FC": {
+"id": "3547",
+"pais": "GRC"
+},
+"AO Trikala": {
+"id": "220",
+"pais": "GRC"
+},
+"Apollon Lárissa": {
+"id": "224",
+"pais": "GRC"
+},
+"Doxa Dramas FC": {
+"id": "793",
+"pais": "GRC"
+},
+"AE Karaiskakis": {
+"id": "104",
+"pais": "GRC"
+},
+"Diagoras FC": {
+"id": "750",
+"pais": "GRC"
+},
+"AO Kavala": {
+"id": "215",
+"pais": "GRC"
+},
+"OFI Ierapetra": {
+"id": "2469",
+"pais": "GRC"
+},
+"Panserraikos": {
+"id": "2562",
+"pais": "GRC"
+},
+"AO Kerkyra": {
+"id": "216",
+"pais": "GRC"
+},
+"Apollon Kalamarias": {
+"id": "223",
+"pais": "GRC"
+},
+"Kolos Kovalivka": {
+"id": "2037",
+"pais": "GRC"
+},
+"AEP Iraklis FC": {
+"id": "116",
+"pais": "GRC"
+},
+"Niki Volou FC": {
+"id": "2371",
+"pais": "GRC"
+},
+"GS Kallithea": {
+"id": "1673",
+"pais": "GRC"
+},
+"AO Proodeftiki": {
+"id": "217",
+"pais": "GRC"
+},
+"Olympiakos Piraeus II": {
+"id": "2500",
+"pais": "GRC"
+},
+"Anagennisi Karditsa": {
+"id": "195",
+"pais": "GRC"
+},
+"AEK Athen II": {
+"id": "112",
+"pais": "GRC"
+},
+"AO Egaleo": {
+"id": "211",
+"pais": "GRC"
+},
+"PAOK Saloniki II": {
+"id": "2566",
+"pais": "GRC"
+},
+"AE Kifisias": {
+"id": "105",
+"pais": "GRC"
+},
+"Ethnikos Piraeus": {
+"id": "904",
+"pais": "GRC"
+},
+"Almopos Arideas": {
+"id": "174",
+"pais": "GRC"
+},
+"AO Episkopi": {
+"id": "212",
+"pais": "GRC"
+},
+"Irodotos": {
+"id": "1867",
+"pais": "GRC"
+},
+"Asteras Vlachioti": {
+"id": "293",
+"pais": "GRC"
+},
+"Thesprotos": {
+"id": "3319",
+"pais": "GRC"
+},
+"Pierikos Katerini": {
+"id": "2616",
+"pais": "GRC"
+},
+"Panathinaikos II": {
+"id": "2555",
+"pais": "GRC"
+},
+"GS Ilioupolis": {
+"id": "1672",
+"pais": "GRC"
+},
+"APS Zakynthos": {
+"id": "229",
+"pais": "GRC"
+},
+"AS Rhodos": {
+"id": "268",
+"pais": "GRC"
+},
+"Bohemian FC": {
+"id": "432",
+"pais": "GRC"
+},
+"Velež Mostar": {
+"id": "3540",
+"pais": "GRC"
+},
+"Neftçi PFK": {
+"id": "2357",
+"pais": "GRC"
+},
+"Makedonikos FC": {
+"id": "2222",
+"pais": "GRC"
+},
+"Panelefsiniakos Elefsinas": {
+"id": "2558",
+"pais": "GRC"
+},
+"Iraklis Larissa": {
+"id": "1865",
+"pais": "GRC"
+},
+"PAO Rouf": {
+"id": "2564",
+"pais": "GRC"
+},
+"FK Gomel": {
+"id": "1329",
+"pais": "GRC"
+},
+"Panthrakikos": {
+"id": "2563",
+"pais": "GRC"
+},
+"Acharnaikos FC": {
+"id": "83",
+"pais": "GRC"
+},
+"Kozani FC": {
+"id": "2051",
+"pais": "GRC"
+},
+"Kampaniakos FC": {
+"id": "1937",
+"pais": "GRC"
+},
+"AO Giouchtas": {
+"id": "213",
+"pais": "GRC"
+},
+"AO Tilikratis": {
+"id": "218",
+"pais": "GRC"
+},
+"Aiolikos Mytilinis": {
+"id": "138",
+"pais": "GRC"
+},
+"Beitar Jerusalem": {
+"id": "381",
+"pais": "GRC"
+},
+"FC Ararat-Armenia": {
+"id": "950",
+"pais": "GRC"
+},
+"PAS Korinthos": {
+"id": "2581",
+"pais": "GRC"
+},
+"FAS Naoussa": {
+"id": "928",
+"pais": "GRC"
+},
+"AE Ermionida FC": {
+"id": "103",
+"pais": "GRC"
+},
+"Asteras Tripolis II": {
+"id": "292",
+"pais": "GRC"
+},
+"Panargiakos FC": {
+"id": "2553",
+"pais": "GRC"
+},
+"Ethnikos Neou Keramidiou": {
+"id": "903",
+"pais": "GRC"
+},
+"Botev Plovdiv": {
+"id": "452",
+"pais": "GRC"
+},
+"GS Marko": {
+"id": "1674",
+"pais": "GRC"
+},
+"Ellas Syrou": {
+"id": "864",
+"pais": "GRC"
+},
+"Nestos Chrysoupoli FC": {
+"id": "2362",
+"pais": "GRC"
+},
+"Araz-Naxçivan PFK": {
+"id": "231",
+"pais": "GRC"
+},
+"Alanyaspor": {
+"id": "156",
+"pais": "TUR"
+},
+"Hatayspor": {
+"id": "1731",
+"pais": "TUR"
+},
+"Fatih Karagümrük": {
+"id": "929",
+"pais": "TUR"
+},
+"Gaziantep FK": {
+"id": "1596",
+"pais": "TUR"
+},
+"Konyaspor": {
+"id": "2043",
+"pais": "TUR"
+},
+"Antalyaspor": {
+"id": "206",
+"pais": "TUR"
+},
+"Kasimpasa SK": {
+"id": "1953",
+"pais": "TUR"
+},
+"Göztepe": {
+"id": "1652",
+"pais": "TUR"
+},
+"Yeni Malatyaspor": {
+"id": "3709",
+"pais": "TUR"
+},
+"Çaykur Rizespor": {
+"id": "564",
+"pais": "TUR"
+},
+"Kayserispor": {
+"id": "1959",
+"pais": "TUR"
+},
+"Altay Izmir": {
+"id": "177",
+"pais": "TUR"
+},
+"Erzurumspor FK": {
+"id": "888",
+"pais": "TUR"
+},
+"Giresunspor": {
+"id": "1626",
+"pais": "TUR"
+},
+"Keçiörengücü": {
+"id": "1963",
+"pais": "TUR"
+},
+"MKE Ankaragücü": {
+"id": "2293",
+"pais": "TUR"
+},
+"Istanbulspor AS": {
+"id": "1878",
+"pais": "TUR"
+},
+"Altinordu FK": {
+"id": "178",
+"pais": "TUR"
+},
+"Gençlerbirligi": {
+"id": "1607",
+"pais": "TUR"
+},
+"Yozgatspor": {
+"id": "3714",
+"pais": "TUR"
+},
+"Ümraniyespor": {
+"id": "3453",
+"pais": "TUR"
+},
+"Denizlispor": {
+"id": "740",
+"pais": "TUR"
+},
+"Bursaspor": {
+"id": "523",
+"pais": "TUR"
+},
+"Ankara Demirspor": {
+"id": "200",
+"pais": "TUR"
+},
+"Boluspor": {
+"id": "438",
+"pais": "TUR"
+},
+"Eyüpspor": {
+"id": "919",
+"pais": "TUR"
+},
+"Sanliurfaspor": {
+"id": "2857",
+"pais": "TUR"
+},
+"Bandirmaspor": {
+"id": "360",
+"pais": "TUR"
+},
+"Hacettepe": {
+"id": "1685",
+"pais": "TUR"
+},
+"Akhisar Belediyespor": {
+"id": "148",
+"pais": "TUR"
+},
+"Tuzlaspor": {
+"id": "3413",
+"pais": "TUR"
+},
+"Menemen Belediyespor": {
+"id": "2253",
+"pais": "TUR"
+},
+"Balikesirspor": {
+"id": "352",
+"pais": "TUR"
+},
+"Fethiyespor": {
+"id": "1258",
+"pais": "TUR"
+},
+"Ankaraspor": {
+"id": "203",
+"pais": "TUR"
+},
+"Karsiyaka SK": {
+"id": "1950",
+"pais": "TUR"
+},
+"Elazigspor": {
+"id": "859",
+"pais": "TUR"
+},
+"Adanaspor": {
+"id": "98",
+"pais": "TUR"
+},
+"Afjet Afyonspor": {
+"id": "127",
+"pais": "TUR"
+},
+"Kocaelispor": {
+"id": "2030",
+"pais": "TUR"
+},
+"Sakaryaspor": {
+"id": "2837",
+"pais": "TUR"
+},
+"Kahramanmarasspor": {
+"id": "1932",
+"pais": "TUR"
+},
+"Usakspor": {
+"id": "3506",
+"pais": "TUR"
+},
+"Eskisehirspor": {
+"id": "893",
+"pais": "TUR"
+},
+"Karabükspor": {
+"id": "1943",
+"pais": "TUR"
+},
+"Sariyer SK": {
+"id": "2859",
+"pais": "TUR"
+},
+"Manisa FK": {
+"id": "2231",
+"pais": "TUR"
+},
+"Orduspor 1967": {
+"id": "2519",
+"pais": "TUR"
+},
+"Dinamo Batumi": {
+"id": "755",
+"pais": "TUR"
+},
+"Pendikspor": {
+"id": "2589",
+"pais": "TUR"
+},
+"Bodrum FK": {
+"id": "431",
+"pais": "TUR"
+},
+"KF Ballkani": {
+"id": "1975",
+"pais": "TUR"
+},
+"Maccabi Netanya": {
+"id": "2213",
+"pais": "TUR"
+},
+"BATE Borisov": {
+"id": "372",
+"pais": "TUR"
+},
+"Çorum FK": {
+"id": "681",
+"pais": "TUR"
+},
+"Spartak Trnava": {
+"id": "3084",
+"pais": "TUR"
+},
+"FC Nordsjælland": {
+"id": "1108",
+"pais": "TUR"
+},
+"NK Maribor": {
+"id": "2406",
+"pais": "TUR"
+},
+"NK Osijek": {
+"id": "2413",
+"pais": "TUR"
+},
+"KF Tiranë": {
+"id": "2002",
+"pais": "TUR"
+},
+"FK Žalgiris": {
+"id": "1517",
+"pais": "TUR"
+},
+"FC Zimbru": {
+"id": "1237",
+"pais": "TUR"
+},
+"Igdir FK": {
+"id": "1830",
+"pais": "TUR"
+},
+"Amed SFK": {
+"id": "183",
+"pais": "TUR"
+},
+"Erokspor": {
+"id": "884",
+"pais": "TUR"
+},
+"St Patrick&#039;s Athletic": {
+"id": "3152",
+"pais": "TUR"
+},
+"FC Iberia 1999": {
+"id": "1042",
+"pais": "TUR"
+},
+"SP La Fiorita": {
+"id": "3065",
+"pais": "TUR"
+},
+"MFK Ružomberok": {
+"id": "2270",
+"pais": "TUR"
+},
+"Vanspor FK": {
+"id": "3525",
+"pais": "TUR"
+},
+"Serik Belediyespor": {
+"id": "2942",
+"pais": "TUR"
+},
+"Hamrun Spartans": {
+"id": "1701",
+"pais": "TUR"
+},
+"Cherno More Varna": {
+"id": "640",
+"pais": "TUR"
+},
+"Baník Ostrava": {
+"id": "364",
+"pais": "CZE"
+},
+"Bohemians Praha 1905": {
+"id": "434",
+"pais": "CZE"
+},
+"FK Pardubice": {
+"id": "1430",
+"pais": "CZE"
+},
+"Dynamo Ceské Budejovice": {
+"id": "816",
+"pais": "CZE"
+},
+"FC Hradec Králové": {
+"id": "1041",
+"pais": "CZE"
+},
+"MFK Karviná": {
+"id": "2269",
+"pais": "CZE"
+},
+"FK Teplice": {
+"id": "1479",
+"pais": "CZE"
+},
+"FC Zbrojovka Brno": {
+"id": "1235",
+"pais": "CZE"
+},
+"FC Zlín": {
+"id": "1238",
+"pais": "CZE"
+},
+"FK Príbram": {
+"id": "1438",
+"pais": "CZE"
+},
+"SFC Opava": {
+"id": "2947",
+"pais": "CZE"
+},
+"SK Artis Brno": {
+"id": "3011",
+"pais": "CZE"
+},
+"FK Motorlet Praha": {
+"id": "3013",
+"pais": "CZE"
+},
+"FK Dukla Praha": {
+"id": "1323",
+"pais": "CZE"
+},
+"Vysocina Jihlava": {
+"id": "3651",
+"pais": "CZE"
+},
+"Viktoria Žižkov": {
+"id": "3612",
+"pais": "CZE"
+},
+"FK Ústí nad Labem": {
+"id": "1500",
+"pais": "CZE"
+},
+"FC Sellier & Bellot Vlašim": {
+"id": "1156",
+"pais": "CZE"
+},
+"1. HFK Olomouc": {
+"id": "34",
+"pais": "CZE"
+},
+"1. SK Prostejov": {
+"id": "39",
+"pais": "CZE"
+},
+"FK Trinec": {
+"id": "1490",
+"pais": "CZE"
+},
+"FC Táborsko": {
+"id": "1178",
+"pais": "CZE"
+},
+"FK Varnsdorf": {
+"id": "1502",
+"pais": "CZE"
+},
+"FK Baník Sokolov": {
+"id": "1289",
+"pais": "CZE"
+},
+"MFK Chrudim": {
+"id": "2267",
+"pais": "CZE"
+},
+"FK Frýdek-Místek": {
+"id": "1326",
+"pais": "CZE"
+},
+"FK Blansko": {
+"id": "1295",
+"pais": "CZE"
+},
+"FC Hlucín": {
+"id": "1037",
+"pais": "CZE"
+},
+"FK Loko Praha": {
+"id": "1375",
+"pais": "CZE"
+},
+"MFK Vítkovice": {
+"id": "2272",
+"pais": "CZE"
+},
+"FK Kolín": {
+"id": "1356",
+"pais": "CZE"
+},
+"Slavoj Vyšehrad": {
+"id": "3042",
+"pais": "CZE"
+},
+"SønderjyskE": {
+"id": "3058",
+"pais": "CZE"
+},
+"FC DAC 1904": {
+"id": "987",
+"pais": "CZE"
+},
+"FK Riteriai": {
+"id": "1447",
+"pais": "CZE"
+},
+"AC Sparta Praha B": {
+"id": "77",
+"pais": "CZE"
+},
+"MFK Vyškov": {
+"id": "2273",
+"pais": "CZE"
+},
+"1. SC Znojmo": {
+"id": "36",
+"pais": "CZE"
+},
+"Dinamo Brest": {
+"id": "756",
+"pais": "CZE"
+},
+"Sigma Olomouc B": {
+"id": "2978",
+"pais": "CZE"
+},
+"Slavia Praha B": {
+"id": "3039",
+"pais": "CZE"
+},
+"FK Cáslav": {
+"id": "1305",
+"pais": "CZE"
+},
+"AIK Solna": {
+"id": "137",
+"pais": "CZE"
+},
+"St. Josephs FC": {
+"id": "3157",
+"pais": "CZE"
+},
+"SK Kladno": {
+"id": "3010",
+"pais": "CZE"
+},
+"Hanácká Slávia Kromeríž": {
+"id": "1702",
+"pais": "CZE"
+},
+"Tobyl Kostanay": {
+"id": "3329",
+"pais": "CZE"
+},
+"Gzira United": {
+"id": "1684",
+"pais": "CZE"
+},
+"Baník Ostrava B": {
+"id": "365",
+"pais": "CZE"
+},
+"Paksi SE": {
+"id": "2548",
+"pais": "CZE"
+},
+"FC Urartu": {
+"id": "1197",
+"pais": "CZE"
+},
+"FK TransINVEST": {
+"id": "1488",
+"pais": "CZE"
+},
+"FK Aktobe": {
+"id": "1269",
+"pais": "CZE"
+},
+"TSV Hartberg": {
+"id": "3387",
+"pais": "AUT"
+},
+"WSG Tirol": {
+"id": "3700",
+"pais": "AUT"
+},
+"SCR Altach": {
+"id": "2925",
+"pais": "AUT"
+},
+"SV Mattersburg": {
+"id": "3234",
+"pais": "AUT"
+},
+"SV Ried": {
+"id": "3239",
+"pais": "AUT"
+},
+"SK Austria Klagenfurt": {
+"id": "2996",
+"pais": "AUT"
+},
+"SV Grödig": {
+"id": "3226",
+"pais": "AUT"
+},
+"FC Liefering": {
+"id": "1074",
+"pais": "AUT"
+},
+"Schwarz-Weiß Bregenz": {
+"id": "2922",
+"pais": "AUT"
+},
+"FC Admira Wacker": {
+"id": "938",
+"pais": "AUT"
+},
+"SKN St. Pölten": {
+"id": "3025",
+"pais": "AUT"
+},
+"FC Wacker Innsbruck": {
+"id": "1221",
+"pais": "AUT"
+},
+"FC Blau Weiß Linz": {
+"id": "968",
+"pais": "AUT"
+},
+"1. Wiener Neustädter SC": {
+"id": "41",
+"pais": "AUT"
+},
+"SV Lafnitz": {
+"id": "3229",
+"pais": "AUT"
+},
+"Grazer AK": {
+"id": "1660",
+"pais": "AUT"
+},
+"Wiener Sport-Club": {
+"id": "3682",
+"pais": "AUT"
+},
+"SV Wörgl": {
+"id": "3262",
+"pais": "AUT"
+},
+"Austria Wien II": {
+"id": "328",
+"pais": "AUT"
+},
+"SC Neusiedl/See 1919": {
+"id": "2897",
+"pais": "AUT"
+},
+"First Vienna FC": {
+"id": "1264",
+"pais": "AUT"
+},
+"Floridsdorfer AC": {
+"id": "1533",
+"pais": "AUT"
+},
+"FC Juniors OÖ": {
+"id": "1050",
+"pais": "AUT"
+},
+"SC/ESV Parndorf": {
+"id": "2920",
+"pais": "AUT"
+},
+"Austria Lustenau": {
+"id": "325",
+"pais": "AUT"
+},
+"FC Dornbirn": {
+"id": "997",
+"pais": "AUT"
+},
+"SKU Amstetten": {
+"id": "3032",
+"pais": "AUT"
+},
+"Kapfenberger SV 1919": {
+"id": "1940",
+"pais": "AUT"
+},
+"Rapid Wien (A)": {
+"id": "2715",
+"pais": "AUT"
+},
+"Vorwärts Steyr": {
+"id": "3638",
+"pais": "AUT"
+},
+"SAK Klagenfurt": {
+"id": "2836",
+"pais": "AUT"
+},
+"SV Horn": {
+"id": "3228",
+"pais": "AUT"
+},
+"FC Kufstein": {
+"id": "1064",
+"pais": "AUT"
+},
+"Piast Gliwice": {
+"id": "2615",
+"pais": "AUT"
+},
+"Lokomotiva Zagreb": {
+"id": "2178",
+"pais": "AUT"
+},
+"SV Spittal/Drau": {
+"id": "3249",
+"pais": "AUT"
+},
+"FC Stadlau": {
+"id": "1170",
+"pais": "AUT"
+},
+"Austria Salzburg": {
+"id": "326",
+"pais": "AUT"
+},
+"DSV Leoben": {
+"id": "800",
+"pais": "AUT"
+},
+"Sturm Graz (A)": {
+"id": "3199",
+"pais": "AUT"
+},
+"Lechia Gdansk": {
+"id": "2119",
+"pais": "AUT"
+},
+"Kremser SC": {
+"id": "2058",
+"pais": "AUT"
+},
+"SV Stripfing/Weiden": {
+"id": "3253",
+"pais": "AUT"
+},
+"Favoritner AC": {
+"id": "930",
+"pais": "AUT"
+},
+"Debreceni VSC": {
+"id": "737",
+"pais": "AUT"
+},
+"SK Bischofshofen": {
+"id": "2999",
+"pais": "AUT"
+},
+"SV Oberwart": {
+"id": "3237",
+"pais": "AUT"
+},
+"ASK Voitsberg": {
+"id": "283",
+"pais": "AUT"
+},
+"FC Hertha Wels": {
+"id": "1035",
+"pais": "AUT"
+},
+"Gyori ETO FC": {
+"id": "1683",
+"pais": "AUT"
+},
+"FK Decic Tuzi": {
+"id": "1316",
+"pais": "AUT"
+},
+"FC Sion": {
+"id": "1162",
+"pais": "CHE"
+},
+"FC Thun Berner Oberland": {
+"id": "1181",
+"pais": "CHE"
+},
+"Grasshopper Club Zürich": {
+"id": "1658",
+"pais": "CHE"
+},
+"Stade Lausanne-Ouchy": {
+"id": "3167",
+"pais": "CHE"
+},
+"FC Aarau": {
+"id": "936",
+"pais": "CHE"
+},
+"FC Schaffhausen": {
+"id": "1151",
+"pais": "CHE"
+},
+"FC Winterthur": {
+"id": "1230",
+"pais": "CHE"
+},
+"SC Kriens": {
+"id": "2893",
+"pais": "CHE"
+},
+"Neuchâtel Xamax FCS": {
+"id": "2364",
+"pais": "CHE"
+},
+"Yverdon Sport FC": {
+"id": "3716",
+"pais": "CHE"
+},
+"FC Wil 1900": {
+"id": "1228",
+"pais": "CHE"
+},
+"FC Chiasso": {
+"id": "980",
+"pais": "CHE"
+},
+"FC Rapperswil-Jona": {
+"id": "1135",
+"pais": "CHE"
+},
+"FC Concordia Basel": {
+"id": "983",
+"pais": "CHE"
+},
+"AC Bellinzona": {
+"id": "59",
+"pais": "CHE"
+},
+"FC Basel 1893 II": {
+"id": "3924",
+"pais": "CHE"
+},
+"Etoile Carouge FC": {
+"id": "905",
+"pais": "CHE"
+},
+"SC Cham": {
+"id": "2874",
+"pais": "CHE"
+},
+"FC Stade Nyonnais": {
+"id": "1169",
+"pais": "CHE"
+},
+"FC Bavois": {
+"id": "3925",
+"pais": "CHE"
+},
+"FC Black Stars Basel": {
+"id": "3926",
+"pais": "CHE"
+},
+"SC Brühl": {
+"id": "2872",
+"pais": "CHE"
+},
+"FC Breitenrain Bern": {
+"id": "3927",
+"pais": "CHE"
+},
+"FC Zürich II": {
+"id": "3939",
+"pais": "CHE"
+},
+"FC Wohlen": {
+"id": "1231",
+"pais": "CHE"
+},
+"FC Sion II": {
+"id": "3936",
+"pais": "CHE"
+},
+"FC Meyrin": {
+"id": "1094",
+"pais": "CHE"
+},
+"FC Echallens": {
+"id": "3888",
+"pais": "CHE"
+},
+"SC YF/Juventus Zürich": {
+"id": "2918",
+"pais": "CHE"
+},
+"FC Tuggen": {
+"id": "3914",
+"pais": "CHE"
+},
+"FC Schötz": {
+"id": "3959",
+"pais": "CHE"
+},
+"FC Solothurn": {
+"id": "3911",
+"pais": "CHE"
+},
+"FC Köniz": {
+"id": "3929",
+"pais": "CHE"
+},
+"FC Gambarogno-Contone": {
+"id": "3891",
+"pais": "CHE"
+},
+"FC Monthey": {
+"id": "3901",
+"pais": "CHE"
+},
+"FC Bulle": {
+"id": "974",
+"pais": "CHE"
+},
+"FC Balzers": {
+"id": "3945",
+"pais": "CHE"
+},
+"FC Münsingen": {
+"id": "3934",
+"pais": "CHE"
+},
+"FC Red Star Zürich": {
+"id": "3908",
+"pais": "CHE"
+},
+"FC Muri": {
+"id": "3956",
+"pais": "CHE"
+},
+"FC Laufen": {
+"id": "3895",
+"pais": "CHE"
+},
+"FC Seefeld Zürich": {
+"id": "3961",
+"pais": "CHE"
+},
+"Vevey-Sports": {
+"id": "1205",
+"pais": "CHE"
+},
+"FC Freienbach": {
+"id": "3949",
+"pais": "CHE"
+},
+"Signal FC Bernex-Confignon": {
+"id": "3975",
+"pais": "CHE"
+},
+"FC Sursee": {
+"id": "3912",
+"pais": "CHE"
+},
+"Hibernians FC": {
+"id": "1762",
+"pais": "CHE"
+},
+"FC Biel/Bienne": {
+"id": "966",
+"pais": "CHE"
+},
+"FC Baden": {
+"id": "957",
+"pais": "CHE"
+},
+"FC Porrentruy": {
+"id": "3905",
+"pais": "CHE"
+},
+"BSC Young Boys II": {
+"id": "3922",
+"pais": "CHE"
+},
+"SR Delémont": {
+"id": "3135",
+"pais": "CHE"
+},
+"USV Eschen/Mauren": {
+"id": "3982",
+"pais": "CHE"
+},
+"FC Châtel-Saint-Denis": {
+"id": "3886",
+"pais": "CHE"
+},
+"FC La Chaux-de-Fonds": {
+"id": "1067",
+"pais": "CHE"
+},
+"CS Chênois": {
+"id": "695",
+"pais": "CHE"
+},
+"FC Widnau": {
+"id": "3966",
+"pais": "CHE"
+},
+"SC Buochs": {
+"id": "3918",
+"pais": "CHE"
+},
+"FC Rorschach-Goldach": {
+"id": "3957",
+"pais": "CHE"
+},
+"Újpest FC": {
+"id": "3441",
+"pais": "CHE"
+},
+"FK Partizani": {
+"id": "1431",
+"pais": "CHE"
+},
+"FC Luzern II": {
+"id": "3933",
+"pais": "CHE"
+},
+"FC St. Gallen II": {
+"id": "3937",
+"pais": "CHE"
+},
+"FC Ibach": {
+"id": "3893",
+"pais": "CHE"
+},
+"FC Kreuzlingen": {
+"id": "3930",
+"pais": "CHE"
+},
+"Pyunik FC": {
+"id": "2672",
+"pais": "CHE"
+},
+"Linfield FC": {
+"id": "2153",
+"pais": "CHE"
+},
+"FK Liepaja": {
+"id": "1373",
+"pais": "CHE"
+},
+"Crusaders FC": {
+"id": "692",
+"pais": "CHE"
+},
+"FC Koper": {
+"id": "1059",
+"pais": "CHE"
+},
+"FC Paradiso": {
+"id": "3935",
+"pais": "CHE"
+},
+"FC Lugano II": {
+"id": "3932",
+"pais": "CHE"
+},
+"Servette FC U21": {
+"id": "3940",
+"pais": "CHE"
+},
+"FC Mendrisio": {
+"id": "3900",
+"pais": "CHE"
+},
+"SV Schaffhausen": {
+"id": "3920",
+"pais": "CHE"
+},
+"SV Höngg": {
+"id": "3977",
+"pais": "CHE"
+},
+"FC Savièse": {
+"id": "3958",
+"pais": "CHE"
+},
+"FC Malcantone": {
+"id": "1084",
+"pais": "CHE"
+},
+"FC Grand-Saconnex": {
+"id": "3928",
+"pais": "CHE"
+},
+"Zug 94": {
+"id": "3983",
+"pais": "CHE"
+},
+"FC Langenthal": {
+"id": "3894",
+"pais": "CHE"
+},
+"Slask Wroclaw": {
+"id": "3036",
+"pais": "CHE"
+},
+"FC Altstätten": {
+"id": "3881",
+"pais": "CHE"
+},
+"FC Lausanne-Sport [U21]": {
+"id": "3931",
+"pais": "CHE"
+},
+"Stade Payerne": {
+"id": "3976",
+"pais": "CHE"
+},
+"FC La Tour/Le Pâquier": {
+"id": "3955",
+"pais": "CHE"
+},
+"Vardar Skopje": {
+"id": "3527",
+"pais": "CHE"
+},
+"Dungannon Swifts": {
+"id": "812",
+"pais": "CHE"
+},
+"HNK Gorica": {
+"id": "1771",
+"pais": "HRV"
+},
+"Slaven Belupo": {
+"id": "3037",
+"pais": "HRV"
+},
+"HNK Šibenik": {
+"id": "1776",
+"pais": "HRV"
+},
+"NK Istra 1961": {
+"id": "2395",
+"pais": "HRV"
+},
+"NK Zadar": {
+"id": "2432",
+"pais": "HRV"
+},
+"RNK Split": {
+"id": "2780",
+"pais": "HRV"
+},
+"HNK Cibalia": {
+"id": "1769",
+"pais": "HRV"
+},
+"NK Karlovac": {
+"id": "2398",
+"pais": "HRV"
+},
+"NK Zagreb": {
+"id": "2434",
+"pais": "HRV"
+},
+"NK Rudeš": {
+"id": "2420",
+"pais": "HRV"
+},
+"NK Inter Zaprešic": {
+"id": "2394",
+"pais": "HRV"
+},
+"HNK Orijent Rijeka": {
+"id": "1773",
+"pais": "HRV"
+},
+"NK Belišce": {
+"id": "2379",
+"pais": "HRV"
+},
+"FK Renova": {
+"id": "1444",
+"pais": "HRV"
+},
+"Hrvatski Dragovoljac": {
+"id": "1789",
+"pais": "HRV"
+},
+"NK Marsonia": {
+"id": "2407",
+"pais": "HRV"
+},
+"NK Medimurje": {
+"id": "2408",
+"pais": "HRV"
+},
+"NK Dubrava": {
+"id": "2391",
+"pais": "HRV"
+},
+"FK Kyzylzhar": {
+"id": "1369",
+"pais": "HRV"
+},
+"NK Vukovar 91": {
+"id": "2431",
+"pais": "HRV"
+},
+"B36 Tórshavn": {
+"id": "345",
+"pais": "HRV"
+},
+"Zalaegerszegi TE": {
+"id": "3720",
+"pais": "HRV"
+},
+"KF Dukagjini": {
+"id": "1980",
+"pais": "HRV"
+},
+"Zira FK": {
+"id": "3734",
+"pais": "HRV"
+},
+"HB Tórshavn": {
+"id": "1738",
+"pais": "HRV"
+},
+"FCI Levadia": {
+"id": "1244",
+"pais": "HRV"
+},
+"FC Corvinul Hunedoara": {
+"id": "682",
+"pais": "HRV"
+},
+"NK Neretva": {
+"id": "2412",
+"pais": "HRV"
+},
+"FC Dinamo City": {
+"id": "994",
+"pais": "HRV"
+},
+"FK Trepca": {
+"id": "1489",
+"pais": "SRB"
+},
+"Radnicki Niš": {
+"id": "2695",
+"pais": "SRB"
+},
+"Mladost Lucani": {
+"id": "2302",
+"pais": "SRB"
+},
+"FK Napredak": {
+"id": "1406",
+"pais": "SRB"
+},
+"Radnik Surdulica": {
+"id": "2698",
+"pais": "SRB"
+},
+"FK Voždovac": {
+"id": "1514",
+"pais": "SRB"
+},
+"Spartak Subotica": {
+"id": "3083",
+"pais": "SRB"
+},
+"Proleter Novi Sad": {
+"id": "2662",
+"pais": "SRB"
+},
+"FK Metalac": {
+"id": "1390",
+"pais": "SRB"
+},
+"FK Javor": {
+"id": "1343",
+"pais": "SRB"
+},
+"FK Novi Pazar": {
+"id": "1412",
+"pais": "SRB"
+},
+"FK Rad Beograd": {
+"id": "1440",
+"pais": "SRB"
+},
+"FK Zlatibor": {
+"id": "1525",
+"pais": "SRB"
+},
+"OFK Beograd": {
+"id": "2473",
+"pais": "SRB"
+},
+"FK Indija": {
+"id": "1337",
+"pais": "SRB"
+},
+"FK Radnicki 1923": {
+"id": "1442",
+"pais": "SRB"
+},
+"Dinamo Vranje": {
+"id": "768",
+"pais": "SRB"
+},
+"FK Smederevo": {
+"id": "1465",
+"pais": "SRB"
+},
+"Macva Šabac": {
+"id": "1380",
+"pais": "SRB"
+},
+"OFK Backa": {
+"id": "2470",
+"pais": "SRB"
+},
+"FC Sfîntul Gheorghe": {
+"id": "1159",
+"pais": "SRB"
+},
+"Europa FC": {
+"id": "907",
+"pais": "SRB"
+},
+"FK Kolubara": {
+"id": "1357",
+"pais": "SRB"
+},
+"FK Zemun": {
+"id": "1520",
+"pais": "SRB"
+},
+"FK Jagodina": {
+"id": "1341",
+"pais": "SRB"
+},
+"Borac Cacak": {
+"id": "444",
+"pais": "SRB"
+},
+"FK Loznica": {
+"id": "1377",
+"pais": "SRB"
+},
+"Radnicki Beograd": {
+"id": "2693",
+"pais": "SRB"
+},
+"FK Sochi": {
+"id": "1468",
+"pais": "SRB"
+},
+"Sumgayit FK": {
+"id": "3204",
+"pais": "SRB"
+},
+"FK Panevežys": {
+"id": "1429",
+"pais": "SRB"
+},
+"Mladost GAT": {
+"id": "2301",
+"pais": "SRB"
+},
+"RFCU Luxemburg": {
+"id": "3094",
+"pais": "SRB"
+},
+"Železnicar Pancevo": {
+"id": "3725",
+"pais": "SRB"
+},
+"IMT Beograd": {
+"id": "1848",
+"pais": "SRB"
+},
+"FK Sloboda Užice": {
+"id": "1462",
+"pais": "SRB"
+},
+"Sabah FK": {
+"id": "2831",
+"pais": "SRB"
+},
+"Tekstilac Odžaci": {
+"id": "3306",
+"pais": "SRB"
+},
+"FK Jedinstvo Ub": {
+"id": "1344",
+"pais": "SRB"
+},
+"FK Mornar": {
+"id": "1402",
+"pais": "SRB"
+},
+"FK Oleksandriya": {
+"id": "2608",
+"pais": "SRB"
+},
+"Vorskla Poltava": {
+"id": "3637",
+"pais": "UKR"
+},
+"NK Veres": {
+"id": "1505",
+"pais": "UKR"
+},
+"Rukh Lviv": {
+"id": "2824",
+"pais": "UKR"
+},
+"FK Mariupol": {
+"id": "1384",
+"pais": "UKR"
+},
+"Inhulets Petrove": {
+"id": "1849",
+"pais": "UKR"
+},
+"Karpaty Lviv": {
+"id": "1949",
+"pais": "UKR"
+},
+"Olimpik Donetsk": {
+"id": "2492",
+"pais": "UKR"
+},
+"FK Lviv": {
+"id": "1378",
+"pais": "UKR"
+},
+"FC Mynai": {
+"id": "1100",
+"pais": "UKR"
+},
+"FK Bukovina": {
+"id": "1304",
+"pais": "UKR"
+},
+"FK Kremin": {
+"id": "1362",
+"pais": "UKR"
+},
+"Niva Ternopil": {
+"id": "2376",
+"pais": "UKR"
+},
+"Metalist Kharkiv": {
+"id": "2257",
+"pais": "UKR"
+},
+"Chernomorets Odessa": {
+"id": "643",
+"pais": "UKR"
+},
+"Volyn Lutsk": {
+"id": "3635",
+"pais": "UKR"
+},
+"FC Kharkiv": {
+"id": "1053",
+"pais": "UKR"
+},
+"Shakter Karaganda": {
+"id": "2959",
+"pais": "UKR"
+},
+"Metalurg Zaporizhya": {
+"id": "2264",
+"pais": "UKR"
+},
+"FC LNZ Cherkasy": {
+"id": "1077",
+"pais": "UKR"
+},
+"FK Obolon": {
+"id": "1415",
+"pais": "UKR"
+},
+"Dila Gori": {
+"id": "753",
+"pais": "UKR"
+},
+"Livyi Bereh": {
+"id": "2159",
+"pais": "UKR"
+},
+"Epitsentr Kamianets-Podilskyi": {
+"id": "880",
+"pais": "UKR"
+},
+"FC Kudrivka": {
+"id": "1063",
+"pais": "UKR"
+},
+"SK Poltava": {
+"id": "3015",
+"pais": "UKR"
+},
+"Kristiansund BK": {
+"id": "2059",
+"pais": "NOR"
+},
+"FK Haugesund": {
+"id": "1336",
+"pais": "NOR"
+},
+"Odds BK": {
+"id": "2461",
+"pais": "NOR"
+},
+"Stabæk IF": {
+"id": "3161",
+"pais": "NOR"
+},
+"Sarpsborg 08": {
+"id": "2860",
+"pais": "NOR"
+},
+"Strømsgodset IF": {
+"id": "3197",
+"pais": "NOR"
+},
+"Sandefjord Fotball": {
+"id": "2854",
+"pais": "NOR"
+},
+"Mjøndalen IF": {
+"id": "2292",
+"pais": "NOR"
+},
+"IK Start": {
+"id": "1839",
+"pais": "NOR"
+},
+"Sogndal IL": {
+"id": "3055",
+"pais": "NOR"
+},
+"Aalesunds FK": {
+"id": "46",
+"pais": "NOR"
+},
+"Hamarkameratene": {
+"id": "1694",
+"pais": "NOR"
+},
+"Nest-Sotra": {
+"id": "2363",
+"pais": "NOR"
+},
+"Ranheim IL": {
+"id": "2709",
+"pais": "NOR"
+},
+"Åsane Fotball": {
+"id": "276",
+"pais": "NOR"
+},
+"Bryne FK": {
+"id": "480",
+"pais": "NOR"
+},
+"KFUM Oslo": {
+"id": "2014",
+"pais": "NOR"
+},
+"Raufoss IL": {
+"id": "2718",
+"pais": "NOR"
+},
+"Sandnes Ulf": {
+"id": "2855",
+"pais": "NOR"
+},
+"Strømmen IF": {
+"id": "3196",
+"pais": "NOR"
+},
+"Ullensaker/Kisa IL": {
+"id": "3444",
+"pais": "NOR"
+},
+"FK Jerv": {
+"id": "1346",
+"pais": "NOR"
+},
+"Kongsvinger IL": {
+"id": "2040",
+"pais": "NOR"
+},
+"Asker SK": {
+"id": "284",
+"pais": "NOR"
+},
+"Notodden FK": {
+"id": "2450",
+"pais": "NOR"
+},
+"Grorud IL": {
+"id": "1670",
+"pais": "NOR"
+},
+"IL Stjørdals-Blink": {
+"id": "1842",
+"pais": "NOR"
+},
+"Skeid Fotball": {
+"id": "3021",
+"pais": "NOR"
+},
+"Tromsdalen UIL": {
+"id": "3359",
+"pais": "NOR"
+},
+"Øygarden FK": {
+"id": "2538",
+"pais": "NOR"
+},
+"FK Ventspils": {
+"id": "1504",
+"pais": "NOR"
+},
+"Kauno Žalgiris": {
+"id": "1957",
+"pais": "NOR"
+},
+"Lyn Oslo": {
+"id": "2201",
+"pais": "NOR"
+},
+"FK Ørn-Horten": {
+"id": "1423",
+"pais": "NOR"
+},
+"SK Vard": {
+"id": "3017",
+"pais": "NOR"
+},
+"Strindheim IL": {
+"id": "3194",
+"pais": "NOR"
+},
+"Eik Tønsberg": {
+"id": "841",
+"pais": "NOR"
+},
+"Frigg Oslo FK": {
+"id": "1558",
+"pais": "NOR"
+},
+"IL Hødd": {
+"id": "1841",
+"pais": "NOR"
+},
+"SK Gjøvik-Lyn": {
+"id": "3008",
+"pais": "NOR"
+},
+"Alta IF": {
+"id": "176",
+"pais": "NOR"
+},
+"Pors Grenland": {
+"id": "2644",
+"pais": "NOR"
+},
+"Hønefoss BK": {
+"id": "1785",
+"pais": "NOR"
+},
+"Follo FK": {
+"id": "1538",
+"pais": "NOR"
+},
+"Moss FK": {
+"id": "2317",
+"pais": "NOR"
+},
+"Levanger FK": {
+"id": "2134",
+"pais": "NOR"
+},
+"Os TF": {
+"id": "2525",
+"pais": "NOR"
+},
+"FK Arendal": {
+"id": "1275",
+"pais": "NOR"
+},
+"FK Mandalskameratene": {
+"id": "1383",
+"pais": "NOR"
+},
+"Florø SK": {
+"id": "1534",
+"pais": "NOR"
+},
+"Elverum Fotball": {
+"id": "865",
+"pais": "NOR"
+},
+"Nybergsund IL-Trysil": {
+"id": "2457",
+"pais": "NOR"
+},
+"FC Prishtina": {
+"id": "1128",
+"pais": "NOR"
+},
+"NK Domžale": {
+"id": "2388",
+"pais": "NOR"
+},
+"FH Hafnarfjörður": {
+"id": "1261",
+"pais": "NOR"
+},
+"Bærum SK": {
+"id": "348",
+"pais": "NOR"
+},
+"FK Mjølner": {
+"id": "1393",
+"pais": "NOR"
+},
+"Kisvárda FC": {
+"id": "2028",
+"pais": "NOR"
+},
+"SJK Seinäjoki": {
+"id": "2992",
+"pais": "NOR"
+},
+"Sarpsborg FK": {
+"id": "2861",
+"pais": "NOR"
+},
+"Egersunds IK": {
+"id": "836",
+"pais": "NOR"
+},
+"Sepsi OSK": {
+"id": "2939",
+"pais": "NOR"
+},
+"IL Varegg": {
+"id": "1843",
+"pais": "NOR"
+},
+"Kvik Trondheim": {
+"id": "2095",
+"pais": "NOR"
+},
+"Banga Gargždai": {
+"id": "361",
+"pais": "NOR"
+},
+"Aalborg BK": {
+"id": "45",
+"pais": "DNK"
+},
+"Odense BK": {
+"id": "2462",
+"pais": "DNK"
+},
+"Vejle BK": {
+"id": "3537",
+"pais": "DNK"
+},
+"AC Horsens": {
+"id": "61",
+"pais": "DNK"
+},
+"Lyngby BK": {
+"id": "2202",
+"pais": "DNK"
+},
+"Esbjerg fB": {
+"id": "892",
+"pais": "DNK"
+},
+"FC Helsingør": {
+"id": "1032",
+"pais": "DNK"
+},
+"KFUMs BK København": {
+"id": "2015",
+"pais": "DNK"
+},
+"FC Fredericia": {
+"id": "1016",
+"pais": "DNK"
+},
+"Skovshoved IF": {
+"id": "3029",
+"pais": "DNK"
+},
+"Slagelse B&I": {
+"id": "3035",
+"pais": "DNK"
+},
+"Hvidovre IF": {
+"id": "1801",
+"pais": "DNK"
+},
+"Holbæk B&I": {
+"id": "1779",
+"pais": "DNK"
+},
+"Hobro IK": {
+"id": "1777",
+"pais": "DNK"
+},
+"Fremad Amager": {
+"id": "942",
+"pais": "DNK"
+},
+"Vendsyssel FF": {
+"id": "3544",
+"pais": "DNK"
+},
+"VSK Aarhus": {
+"id": "3641",
+"pais": "DNK"
+},
+"Kolding IF": {
+"id": "2033",
+"pais": "DNK"
+},
+"BK Frem København": {
+"id": "414",
+"pais": "DNK"
+},
+"B.93 København": {
+"id": "343",
+"pais": "DNK"
+},
+"Brønshøj BK": {
+"id": "477",
+"pais": "DNK"
+},
+"HB Køge": {
+"id": "1737",
+"pais": "DNK"
+},
+"Nykøbing FC": {
+"id": "2459",
+"pais": "DNK"
+},
+"FC Roskilde": {
+"id": "1142",
+"pais": "DNK"
+},
+"Aarhus Fremad": {
+"id": "47",
+"pais": "DNK"
+},
+"AB Gladsaxe": {
+"id": "50",
+"pais": "DNK"
+},
+"Skive IK": {
+"id": "3024",
+"pais": "DNK"
+},
+"Næstved BK": {
+"id": "2343",
+"pais": "DNK"
+},
+"Hellerup IK": {
+"id": "1744",
+"pais": "DNK"
+},
+"Thisted FC": {
+"id": "3321",
+"pais": "DNK"
+},
+"Brabrand IF": {
+"id": "454",
+"pais": "DNK"
+},
+"Jammerbugt FC": {
+"id": "423",
+"pais": "DNK"
+},
+"BK Marienlyst": {
+"id": "416",
+"pais": "DNK"
+},
+"IFK Göteborg": {
+"id": "1822",
+"pais": "DNK"
+},
+"FC Honka": {
+"id": "1038",
+"pais": "DNK"
+},
+"B 1913 Odense": {
+"id": "342",
+"pais": "DNK"
+},
+"Vanløse IF": {
+"id": "3522",
+"pais": "DNK"
+},
+"Torpedo-BelAZ Zhodino": {
+"id": "3341",
+"pais": "DNK"
+},
+"AIA Tranbjerg": {
+"id": "134",
+"pais": "DNK"
+},
+"Frederikshavn FI": {
+"id": "1552",
+"pais": "DNK"
+},
+"B 1909 Odense": {
+"id": "341",
+"pais": "DNK"
+},
+"Kastrup BK": {
+"id": "1955",
+"pais": "DNK"
+},
+"Hillerød Fodbold": {
+"id": "1765",
+"pais": "DNK"
+},
+"FK Suduva": {
+"id": "1472",
+"pais": "DNK"
+},
+"KF Llapi": {
+"id": "1993",
+"pais": "DNK"
+},
+"FCB Magpies": {
+"id": "1242",
+"pais": "DNK"
+},
+"UE Santa Coloma": {
+"id": "3439",
+"pais": "DNK"
+},
+"Middelfart Boldklub": {
+"id": "2276",
+"pais": "DNK"
+},
+"KS Cracovia": {
+"id": "2065",
+"pais": "POL"
+},
+"Zaglebie Lubin": {
+"id": "3717",
+"pais": "POL"
+},
+"Górnik Zabrze": {
+"id": "1649",
+"pais": "POL"
+},
+"Radomiak Radom": {
+"id": "2699",
+"pais": "POL"
+},
+"Wisla Plock": {
+"id": "3687",
+"pais": "POL"
+},
+"Warta Poznan": {
+"id": "3663",
+"pais": "POL"
+},
+"FKS Stal Mielec": {
+"id": "1527",
+"pais": "POL"
+},
+"Arka Gdynia": {
+"id": "239",
+"pais": "POL"
+},
+"GKS Tychy 71": {
+"id": "1633",
+"pais": "POL"
+},
+"Bruk-Bet Termalica Nieciecza": {
+"id": "478",
+"pais": "POL"
+},
+"Stal Rzeszow": {
+"id": "3176",
+"pais": "POL"
+},
+"Podbeskidzie Bielsko-Biala": {
+"id": "2623",
+"pais": "POL"
+},
+"Miedz Legnica": {
+"id": "2278",
+"pais": "POL"
+},
+"Górnik Leczna": {
+"id": "1645",
+"pais": "POL"
+},
+"LKS Lódz": {
+"id": "2161",
+"pais": "POL"
+},
+"Sandecja Nowy Sacz": {
+"id": "2853",
+"pais": "POL"
+},
+"Odra Opole": {
+"id": "2464",
+"pais": "POL"
+},
+"Korona Kielce": {
+"id": "2046",
+"pais": "POL"
+},
+"GKS Katowice": {
+"id": "1632",
+"pais": "POL"
+},
+"Chrobry Glogów": {
+"id": "654",
+"pais": "POL"
+},
+"Widzew Lódz": {
+"id": "3679",
+"pais": "POL"
+},
+"GKS Jastrzebie": {
+"id": "1631",
+"pais": "POL"
+},
+"Zaglebie Sosnowiec": {
+"id": "3718",
+"pais": "POL"
+},
+"Stal Stalowa Wola": {
+"id": "3177",
+"pais": "POL"
+},
+"Puszcza Niepolomice": {
+"id": "2670",
+"pais": "POL"
+},
+"OKS Stomil Olsztyn": {
+"id": "2482",
+"pais": "POL"
+},
+"Bytovia Bytów": {
+"id": "529",
+"pais": "POL"
+},
+"Pogon Siedlce": {
+"id": "2625",
+"pais": "POL"
+},
+"Ruch Chorzów": {
+"id": "2817",
+"pais": "POL"
+},
+"KSZO Ostrowiec": {
+"id": "2083",
+"pais": "POL"
+},
+"Chojniczanka Chojnice": {
+"id": "652",
+"pais": "POL"
+},
+"Olimpia Grudziadz": {
+"id": "2486",
+"pais": "POL"
+},
+"KS ROW 1964 Rybnik": {
+"id": "2071",
+"pais": "POL"
+},
+"Resovia Rzeszów": {
+"id": "2760",
+"pais": "POL"
+},
+"Wigry Suwalki": {
+"id": "3684",
+"pais": "POL"
+},
+"Garbarnia Krakow": {
+"id": "1593",
+"pais": "POL"
+},
+"Górnik Polkowice": {
+"id": "1646",
+"pais": "POL"
+},
+"GKS Belchatów": {
+"id": "1630",
+"pais": "POL"
+},
+"Znicz Pruszków": {
+"id": "3737",
+"pais": "POL"
+},
+"Olimpia Elblag": {
+"id": "2485",
+"pais": "POL"
+},
+"Valmiera FC": {
+"id": "3520",
+"pais": "POL"
+},
+"Hutnik Kraków": {
+"id": "1799",
+"pais": "POL"
+},
+"Motor Lublin": {
+"id": "2321",
+"pais": "POL"
+},
+"Skra Czestochowa": {
+"id": "3031",
+"pais": "POL"
+},
+"Rubin Kazan": {
+"id": "2816",
+"pais": "POL"
+},
+"FC Ararat": {
+"id": "949",
+"pais": "POL"
+},
+"Baltyk Gdynia": {
+"id": "358",
+"pais": "POL"
+},
+"RKS Radomsko": {
+"id": "2777",
+"pais": "POL"
+},
+"Zawisza Bydgoszcz": {
+"id": "3722",
+"pais": "POL"
+},
+"F91 Dudelange": {
+"id": "920",
+"pais": "POL"
+},
+"FK AP Brera Strumica": {
+"id": "1274",
+"pais": "POL"
+},
+"Polonia Warszawa": {
+"id": "2638",
+"pais": "POL"
+},
+"Siarka Tarnobrzeg": {
+"id": "2974",
+"pais": "POL"
+},
+"Wisla Pulawy": {
+"id": "3688",
+"pais": "POL"
+},
+"Polonia Bytom": {
+"id": "2637",
+"pais": "POL"
+},
+"FK Ordabasy": {
+"id": "1421",
+"pais": "POL"
+},
+"Kotwica Kolobrzeg": {
+"id": "2049",
+"pais": "POL"
+},
+"MKS Kluczbork": {
+"id": "2295",
+"pais": "POL"
+},
+"Caernarfon Town": {
+"id": "536",
+"pais": "POL"
+},
+"Wieczysta Kraków": {
+"id": "3680",
+"pais": "POL"
+},
+"Flota Swinoujscie": {
+"id": "1535",
+"pais": "POL"
+},
+"Pogon Grodzisk Mazowiecki": {
+"id": "2624",
+"pais": "POL"
+},
+"Arda Kardzhali": {
+"id": "233",
+"pais": "POL"
+},
+"Mezokövesdi SE": {
+"id": "2266",
+"pais": "HUN"
+},
+"Budapest Honvéd": {
+"id": "516",
+"pais": "HUN"
+},
+"MTK": {
+"id": "2334",
+"pais": "HUN"
+},
+"Szombathelyi Haladás": {
+"id": "3281",
+"pais": "HUN"
+},
+"Pécsi MFC": {
+"id": "2586",
+"pais": "HUN"
+},
+"Diósgyöri VTK": {
+"id": "775",
+"pais": "HUN"
+},
+"Balmazújvárosi FC": {
+"id": "356",
+"pais": "HUN"
+},
+"Budapesti Vasas": {
+"id": "517",
+"pais": "HUN"
+},
+"Budapesti VSC": {
+"id": "518",
+"pais": "HUN"
+},
+"Kecskeméti TE": {
+"id": "1964",
+"pais": "HUN"
+},
+"Békéscsaba 1912 Elore SE": {
+"id": "383",
+"pais": "HUN"
+},
+"Nyíregyháza Spartacus": {
+"id": "2458",
+"pais": "HUN"
+},
+"Gyirmót FC": {
+"id": "1682",
+"pais": "HUN"
+},
+"Dunaújváros PASE": {
+"id": "807",
+"pais": "HUN"
+},
+"Dorogi FC": {
+"id": "790",
+"pais": "HUN"
+},
+"Tiszakécske": {
+"id": "3328",
+"pais": "HUN"
+},
+"BFC Siófok": {
+"id": "405",
+"pais": "HUN"
+},
+"III. Kerületi TVE": {
+"id": "1833",
+"pais": "HUN"
+},
+"Szolnoki MÁV": {
+"id": "3280",
+"pais": "HUN"
+},
+"Salgotarjan BTC": {
+"id": "2839",
+"pais": "HUN"
+},
+"Budafoki MTE": {
+"id": "515",
+"pais": "HUN"
+},
+"Lombard Pápa TFC": {
+"id": "2182",
+"pais": "HUN"
+},
+"Kaposvári RFC": {
+"id": "1941",
+"pais": "HUN"
+},
+"Vác FC": {
+"id": "3514",
+"pais": "HUN"
+},
+"Egri FC": {
+"id": "840",
+"pais": "HUN"
+},
+"Tatabánya FC": {
+"id": "3296",
+"pais": "HUN"
+},
+"Inter Turku": {
+"id": "1856",
+"pais": "HUN"
+},
+"Gabala FK": {
+"id": "1585",
+"pais": "HUN"
+},
+"Veszprém FC": {
+"id": "3548",
+"pais": "HUN"
+},
+"Kazincbarcikai SC": {
+"id": "1961",
+"pais": "HUN"
+},
+"FC Ashdod": {
+"id": "1863",
+"pais": "ISR"
+},
+"Hapoel Hadera": {
+"id": "1711",
+"pais": "ISR"
+},
+"Ironi Kiryat Shmona": {
+"id": "1868",
+"pais": "ISR"
+},
+"Hapoel Tel Aviv": {
+"id": "1725",
+"pais": "ISR"
+},
+"Hapoel Haifa": {
+"id": "1712",
+"pais": "ISR"
+},
+"Bnei Yehuda Tel Aviv": {
+"id": "426",
+"pais": "ISR"
+},
+"Bnei Sachnin FC": {
+"id": "425",
+"pais": "ISR"
+},
+"Sektzia Nes Tziona": {
+"id": "2936",
+"pais": "ISR"
+},
+"Beitar Tel Aviv Bat Yam": {
+"id": "382",
+"pais": "ISR"
+},
+"Hapoel Kfar Saba": {
+"id": "1715",
+"pais": "ISR"
+},
+"Hapoel Ramat Gan": {
+"id": "1721",
+"pais": "ISR"
+},
+"Hapoel Nir Ramat HaSharon": {
+"id": "1717",
+"pais": "ISR"
+},
+"Hapoel Acre FC": {
+"id": "1707",
+"pais": "ISR"
+},
+"Hapoel Rishon LeZion": {
+"id": "1723",
+"pais": "ISR"
+},
+"Hapoel Raanana": {
+"id": "1720",
+"pais": "ISR"
+},
+"Hapoel Ashkelon": {
+"id": "1708",
+"pais": "ISR"
+},
+"Hapoel Jerusalem": {
+"id": "1714",
+"pais": "ISR"
+},
+"Hapoel Bnei Lod": {
+"id": "3870",
+"pais": "ISR"
+},
+"FK Rostov": {
+"id": "1448",
+"pais": "ISR"
+},
+"Željeznicar Sarajevo": {
+"id": "3726",
+"pais": "ISR"
+},
+"Hapoel Petach-Tikva": {
+"id": "1719",
+"pais": "ISR"
+},
+"Hapoel Nof HaGalil": {
+"id": "1718",
+"pais": "ISR"
+},
+"Maccabi Ahi Nazareth": {
+"id": "2207",
+"pais": "ISR"
+},
+"Maccabi Shaarayim": {
+"id": "3874",
+"pais": "ISR"
+},
+"Maccabi Kabilio Jaffa": {
+"id": "2211",
+"pais": "ISR"
+},
+"Dinamo Tbilisi": {
+"id": "767",
+"pais": "ISR"
+},
+"FK Sutjeska": {
+"id": "1473",
+"pais": "ISR"
+},
+"Maccabi Bnei Raina": {
+"id": "2208",
+"pais": "ISR"
+},
+"Maccabi Yavne": {
+"id": "3875",
+"pais": "ISR"
+},
+"Ironi Tiberias": {
+"id": "1869",
+"pais": "ISR"
+},
+"Maccabi Herzliya": {
+"id": "2210",
+"pais": "ISR"
+},
+"Hapoel Beit She an": {
+"id": "1710",
+"pais": "ISR"
+},
+"Maccabi Kiryat Gat": {
+"id": "2212",
+"pais": "ISR"
+},
+"AEL Limassol": {
+"id": "115",
+"pais": "CYP"
+},
+"Olympiakos Nikosia": {
+"id": "2498",
+"pais": "CYP"
+},
+"Ethnikos Achna": {
+"id": "899",
+"pais": "CYP"
+},
+"Doxa Katokopias": {
+"id": "794",
+"pais": "CYP"
+},
+"Nea Salamina": {
+"id": "2354",
+"pais": "CYP"
+},
+"Enosis Neon Paralimni": {
+"id": "875",
+"pais": "CYP"
+},
+"Alki Oroklini": {
+"id": "168",
+"pais": "CYP"
+},
+"Ermis Aradippou": {
+"id": "883",
+"pais": "CYP"
+},
+"Othellos Athienou": {
+"id": "2532",
+"pais": "CYP"
+},
+"Dighenis Morphou": {
+"id": "751",
+"pais": "CYP"
+},
+"Karmiotissa Polemidion": {
+"id": "1948",
+"pais": "CYP"
+},
+"AO Agia Napa": {
+"id": "208",
+"pais": "CYP"
+},
+"Onisilos Sotiras": {
+"id": "2513",
+"pais": "CYP"
+},
+"ENTHOI Lakatamia": {
+"id": "878",
+"pais": "CYP"
+},
+"Kaysar Kyzylorda": {
+"id": "1958",
+"pais": "CYP"
+},
+"KF Gjilani": {
+"id": "1988",
+"pais": "CYP"
+},
+"PAEEK": {
+"id": "2544",
+"pais": "CYP"
+},
+"KF Vllaznia": {
+"id": "1511",
+"pais": "CYP"
+},
+"Akritas Chlorakas": {
+"id": "151",
+"pais": "CYP"
+},
+"AE Zakakiou": {
+"id": "109",
+"pais": "CYP"
+},
+"Omonia Aradippou": {
+"id": "2510",
+"pais": "CYP"
+},
+"Chalkanoras Idaliou": {
+"id": "630",
+"pais": "CYP"
+},
+"Omonia 29is Maiou": {
+"id": "2509",
+"pais": "CYP"
+},
+"Anagennisi Derynias": {
+"id": "192",
+"pais": "CYP"
+},
+"CSKA 1948 Sofia": {
+"id": "712",
+"pais": "CYP"
+},
+"Torpedo Kutaisi": {
+"id": "3335",
+"pais": "CYP"
+},
+"Krasava Ypsonas": {
+"id": "2054",
+"pais": "CYP"
+},
+"IFK Norrköping": {
+"id": "1827",
+"pais": "SWE"
+},
+"Mjällby AIF": {
+"id": "2291",
+"pais": "SWE"
+},
+"Degerfors IF": {
+"id": "738",
+"pais": "SWE"
+},
+"Halmstads BK": {
+"id": "1693",
+"pais": "SWE"
+},
+"Kalmar FF": {
+"id": "1934",
+"pais": "SWE"
+},
+"IK Sirius": {
+"id": "1838",
+"pais": "SWE"
+},
+"Örebro SK": {
+"id": "2520",
+"pais": "SWE"
+},
+"Östersunds FK": {
+"id": "2528",
+"pais": "SWE"
+},
+"Varbergs BoIS": {
+"id": "3526",
+"pais": "SWE"
+},
+"Helsingborgs IF": {
+"id": "1746",
+"pais": "SWE"
+},
+"Jönköpings Södra IF": {
+"id": "1919",
+"pais": "SWE"
+},
+"GIF Sundsvall": {
+"id": "1621",
+"pais": "SWE"
+},
+"Västerås SK": {
+"id": "3530",
+"pais": "SWE"
+},
+"Östers IF": {
+"id": "2527",
+"pais": "SWE"
+},
+"AFC Eskilstuna": {
+"id": "121",
+"pais": "SWE"
+},
+"Falkenbergs FF": {
+"id": "923",
+"pais": "SWE"
+},
+"Trelleborgs FF": {
+"id": "3357",
+"pais": "SWE"
+},
+"Norrby IF": {
+"id": "2444",
+"pais": "SWE"
+},
+"Sandvikens IF": {
+"id": "2856",
+"pais": "SWE"
+},
+"IFK Värnamo": {
+"id": "1829",
+"pais": "SWE"
+},
+"Landskrona BoIS": {
+"id": "2103",
+"pais": "SWE"
+},
+"IF Brommapojkarna": {
+"id": "1808",
+"pais": "SWE"
+},
+"GAIS Göteborg": {
+"id": "1586",
+"pais": "SWE"
+},
+"Örgryte IS": {
+"id": "2521",
+"pais": "SWE"
+},
+"IK Brage": {
+"id": "1835",
+"pais": "SWE"
+},
+"Akropolis IF": {
+"id": "153",
+"pais": "SWE"
+},
+"Dalkurd FF": {
+"id": "726",
+"pais": "SWE"
+},
+"Västra Frölunda": {
+"id": "3531",
+"pais": "SWE"
+},
+"IFK Luleå": {
+"id": "1824",
+"pais": "SWE"
+},
+"IK Frej": {
+"id": "1836",
+"pais": "SWE"
+},
+"FC Trollhättan": {
+"id": "1187",
+"pais": "SWE"
+},
+"IS Halmia": {
+"id": "1872",
+"pais": "SWE"
+},
+"Umeå FC": {
+"id": "3445",
+"pais": "SWE"
+},
+"Bodens BK": {
+"id": "429",
+"pais": "SWE"
+},
+"Vasalunds IF": {
+"id": "3529",
+"pais": "SWE"
+},
+"Ljungskile SK": {
+"id": "2160",
+"pais": "SWE"
+},
+"Syrianska FC": {
+"id": "3275",
+"pais": "SWE"
+},
+"Utsiktens BK": {
+"id": "3511",
+"pais": "SWE"
+},
+"Qviding FIF": {
+"id": "2680",
+"pais": "SWE"
+},
+"Husqvarna FF": {
+"id": "1798",
+"pais": "SWE"
+},
+"Motala AIF": {
+"id": "2319",
+"pais": "SWE"
+},
+"IK Oddevold": {
+"id": "1837",
+"pais": "SWE"
+},
+"Skövde AIK": {
+"id": "3028",
+"pais": "SWE"
+},
+"IF Sylvia": {
+"id": "1818",
+"pais": "SWE"
+},
+"Ängelholms FF": {
+"id": "197",
+"pais": "SWE"
+},
+"FC Milsami": {
+"id": "1096",
+"pais": "SWE"
+},
+"Gefle IF": {
+"id": "1604",
+"pais": "SWE"
+},
+"Enköpings SK FK": {
+"id": "874",
+"pais": "SWE"
+},
+"Nordic United FC": {
+"id": "2442",
+"pais": "SWE"
+}
+}

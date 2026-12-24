@@ -1,0 +1,517 @@
+{
+ "1. FC Kaiserslautern": {
+  "elofootball": "1. FC Kaiserslautern",
+  "id": "9",
+  "match": "exato"
+ },
+ "1. FC Köln": {
+  "elofootball": "1. FC Köln",
+  "id": "12",
+  "match": "exato"
+ },
+ "1. FC Nürnberg": {
+  "elofootball": "1. FC Nürnberg",
+  "id": "20",
+  "match": "exato"
+ },
+ "1. FC Saarbrücken": {
+  "elofootball": "1. FC Saarbrücken",
+  "id": "25",
+  "match": "exato"
+ },
+ "1. FC Union Berlin": {
+  "elofootball": "1. FC Union Berlin",
+  "id": "29",
+  "match": "exato"
+ },
+ "AC Milan": {
+  "elofootball": "AC Milan",
+  "id": "67",
+  "match": "exato"
+ },
+ "ACF Fiorentina": {
+  "elofootball": "ACF Fiorentina",
+  "id": "82",
+  "match": "exato"
+ },
+ "AFC Bournemouth": {
+  "elofootball": "AFC Bournemouth",
+  "id": "120",
+  "match": "exato"
+ },
+ "AS Monaco": {
+  "elofootball": "AS Monaco",
+  "id": "264",
+  "match": "exato"
+ },
+ "AS Roma": {
+  "elofootball": "AS Roma",
+  "id": "270",
+  "match": "exato"
+ },
+ "Arminia Bielefeld": {
+  "elofootball": "Arminia Bielefeld",
+  "id": "242",
+  "match": "exato"
+ },
+ "Arsenal FC": {
+  "elofootball": "Arsenal FC",
+  "id": "248",
+  "match": "exato"
+ },
+ "Aston Villa": {
+  "elofootball": "Aston Villa",
+  "id": "294",
+  "match": "exato"
+ },
+ "Atalanta": {
+  "elofootball": "Atalanta",
+  "id": "301",
+  "match": "exato"
+ },
+ "Athletic Bilbao": {
+  "elofootball": "Athletic Club",
+  "id": "304",
+  "match": "aprox"
+ },
+ "Atlético Madrid": {
+  "elofootball": "Atlético Madrid",
+  "id": "313",
+  "match": "exato"
+ },
+ "Bayer Leverkusen": {
+  "elofootball": "Bayer Leverkusen",
+  "id": "375",
+  "match": "exato"
+ },
+ "Bayern München": {
+  "elofootball": "Bayern München",
+  "id": "378",
+  "match": "exato"
+ },
+ "Blackburn Rovers": {
+  "elofootball": "Blackburn Rovers",
+  "id": "418",
+  "match": "exato"
+ },
+ "Bologna FC": {
+  "elofootball": "Bologna FC",
+  "id": "436",
+  "match": "exato"
+ },
+ "Bor. Mönchengladbach": {
+  "elofootball": "Bor. Mönchengladbach",
+  "id": "441",
+  "match": "exato"
+ },
+ "Borussia Dortmund": {
+  "elofootball": "Borussia Dortmund",
+  "id": "446",
+  "match": "exato"
+ },
+ "Brighton & Hove Albion": {
+  "elofootball": "Brighton & Hove Albion",
+  "id": "466",
+  "match": "exato"
+ },
+ "Burnley FC": {
+  "elofootball": "Burnley FC",
+  "id": "522",
+  "match": "exato"
+ },
+ "CA Osasuna": {
+  "elofootball": "CA Osasuna",
+  "id": "533",
+  "match": "exato"
+ },
+ "CD Leganés": {
+  "elofootball": "CD Leganés",
+  "id": "583",
+  "match": "exato"
+ },
+ "Chelsea FC": {
+  "elofootball": "Chelsea FC",
+  "id": "635",
+  "match": "exato"
+ },
+ "Coventry City": {
+  "elofootball": "Coventry City",
+  "id": "685",
+  "match": "exato"
+ },
+ "Crystal Palace": {
+  "elofootball": "Crystal Palace",
+  "id": "694",
+  "match": "exato"
+ },
+ "Cádiz CF": {
+  "elofootball": "Cádiz CF",
+  "id": "535",
+  "match": "exato"
+ },
+ "Eintracht Frankfurt": {
+  "elofootball": "Eintracht Frankfurt",
+  "id": "848",
+  "match": "exato"
+ },
+ "Empoli FC": {
+  "elofootball": "Empoli FC",
+  "id": "867",
+  "match": "exato"
+ },
+ "Everton FC": {
+  "elofootball": "Everton FC",
+  "id": "910",
+  "match": "exato"
+ },
+ "FC Augsburg": {
+  "elofootball": "FC Augsburg",
+  "id": "955",
+  "match": "exato"
+ },
+ "FC Barcelona": {
+  "elofootball": "FC Barcelona",
+  "id": "960",
+  "match": "exato"
+ },
+ "FC Internazionale Milano": {
+  "elofootball": null,
+  "id": null,
+  "match": "nenhum"
+ },
+ "FC Nantes": {
+  "elofootball": "FC Nantes",
+  "id": "1102",
+  "match": "exato"
+ },
+ "FC St. Pauli": {
+  "elofootball": "FC St. Pauli",
+  "id": "1167",
+  "match": "exato"
+ },
+ "Feyenoord": {
+  "elofootball": "Feyenoord",
+  "id": "1259",
+  "match": "exato"
+ },
+ "Fortuna Düsseldorf": {
+  "elofootball": "Fortuna Düsseldorf",
+  "id": "1546",
+  "match": "exato"
+ },
+ "Frosinone Calcio": {
+  "elofootball": "Frosinone Calcio",
+  "id": "1559",
+  "match": "exato"
+ },
+ "Fulham FC": {
+  "elofootball": "Fulham FC",
+  "id": "1577",
+  "match": "exato"
+ },
+ "Getafe CF": {
+  "elofootball": "Getafe CF",
+  "id": "660",
+  "match": "exato"
+ },
+ "Girona FC": {
+  "elofootball": "Girona FC",
+  "id": "1627",
+  "match": "exato"
+ },
+ "Granada CF": {
+  "elofootball": "Granada CF",
+  "id": "1654",
+  "match": "exato"
+ },
+ "Grimsby Town": {
+  "elofootball": "Grimsby Town",
+  "id": "1667",
+  "match": "exato"
+ },
+ "Hamburger SV": {
+  "elofootball": "Hamburger SV",
+  "id": "1696",
+  "match": "exato"
+ },
+ "Hannover 96": {
+  "elofootball": "Hannover 96",
+  "id": "1703",
+  "match": "exato"
+ },
+ "Hertha BSC": {
+  "elofootball": "Hertha BSC",
+  "id": "1754",
+  "match": "exato"
+ },
+ "Holstein Kiel": {
+  "elofootball": "Holstein Kiel",
+  "id": "1781",
+  "match": "exato"
+ },
+ "Inter": {
+  "elofootball": "Inter",
+  "id": "1852",
+  "match": "exato"
+ },
+ "Jahn Regensburg": {
+  "elofootball": "Jahn Regensburg",
+  "id": "1887",
+  "match": "exato"
+ },
+ "Juventus": {
+  "elofootball": "Juventus",
+  "id": "1923",
+  "match": "exato"
+ },
+ "Karlsruher SC": {
+  "elofootball": "Karlsruher SC",
+  "id": "1946",
+  "match": "exato"
+ },
+ "Lazio": {
+  "elofootball": "Lazio Roma",
+  "id": "2110",
+  "match": "aprox"
+ },
+ "Lazio Roma": {
+  "elofootball": "Lazio Roma",
+  "id": "2110",
+  "match": "exato"
+ },
+ "Leicester City": {
+  "elofootball": "Leicester City",
+  "id": "2124",
+  "match": "exato"
+ },
+ "Levante UD": {
+  "elofootball": "Levante UD",
+  "id": "2135",
+  "match": "exato"
+ },
+ "Liverpool FC": {
+  "elofootball": "Liverpool FC",
+  "id": "2157",
+  "match": "exato"
+ },
+ "Manchester City": {
+  "elofootball": "Manchester City",
+  "id": "2228",
+  "match": "exato"
+ },
+ "Manchester United": {
+  "elofootball": "Manchester United",
+  "id": "2229",
+  "match": "exato"
+ },
+ "Middlesbrough FC": {
+  "elofootball": "Middlesbrough FC",
+  "id": "2277",
+  "match": "exato"
+ },
+ "Newcastle United": {
+  "elofootball": "Newcastle United",
+  "id": "2366",
+  "match": "exato"
+ },
+ "Nottingham Forest": {
+  "elofootball": "Nottingham Forest",
+  "id": "2451",
+  "match": "exato"
+ },
+ "OGC Nice": {
+  "elofootball": "OGC Nice",
+  "id": "2478",
+  "match": "exato"
+ },
+ "Olympiakos Piraeus": {
+  "elofootball": "Olympiakos Piraeus",
+  "id": "2499",
+  "match": "exato"
+ },
+ "Olympique Lyonnais": {
+  "elofootball": "Olympique Lyonnais",
+  "id": "2506",
+  "match": "exato"
+ },
+ "Paris SG": {
+  "elofootball": "Paris FC",
+  "id": "2570",
+  "match": "aprox"
+ },
+ "Paris Saint-Germain FC": {
+  "elofootball": "Paris Saint-Germain",
+  "id": "2571",
+  "match": "exato"
+ },
+ "Preston North End": {
+  "elofootball": "Preston North End",
+  "id": "2654",
+  "match": "exato"
+ },
+ "RB Leipzig": {
+  "elofootball": "RB Leipzig",
+  "id": "2723",
+  "match": "exato"
+ },
+ "RC Celta": {
+  "elofootball": "RC Celta",
+  "id": "2729",
+  "match": "exato"
+ },
+ "RC Lens": {
+  "elofootball": "RC Lens",
+  "id": "2731",
+  "match": "exato"
+ },
+ "RCD Mallorca": {
+  "elofootball": "RCD Mallorca",
+  "id": "2733",
+  "match": "exato"
+ },
+ "Rangers FC": {
+  "elofootball": "Rangers FC",
+  "id": "2708",
+  "match": "exato"
+ },
+ "Rayo Vallecano": {
+  "elofootball": "Rayo Vallecano",
+  "id": "2722",
+  "match": "exato"
+ },
+ "Real Betis": {
+  "elofootball": "Real Betis",
+  "id": "2739",
+  "match": "exato"
+ },
+ "Real Madrid": {
+  "elofootball": "Real Madrid",
+  "id": "2741",
+  "match": "exato"
+ },
+ "Real Madrid CF": {
+  "elofootball": "Real Madrid",
+  "id": "2741",
+  "match": "exato"
+ },
+ "Real Sociedad": {
+  "elofootball": "Real Sociedad",
+  "id": "2746",
+  "match": "exato"
+ },
+ "Rot-Weiss Essen": {
+  "elofootball": "Rot-Weiss Essen",
+  "id": "2798",
+  "match": "exato"
+ },
+ "SC Freiburg": {
+  "elofootball": "SC Freiburg",
+  "id": "2885",
+  "match": "exato"
+ },
+ "SPAL 2013 Ferrara": {
+  "elofootball": "SPAL 2013 Ferrara",
+  "id": "3069",
+  "match": "exato"
+ },
+ "SSC Napoli": {
+  "elofootball": "SSC Napoli",
+  "id": "3144",
+  "match": "exato"
+ },
+ "Sassuolo Calcio": {
+  "elofootball": "US Sassuolo",
+  "id": "3503",
+  "match": "exato"
+ },
+ "Sevilla FC": {
+  "elofootball": "Sevilla FC",
+  "id": "2946",
+  "match": "exato"
+ },
+ "Sheffield United": {
+  "elofootball": "Sheffield United",
+  "id": "2964",
+  "match": "exato"
+ },
+ "Southampton FC": {
+  "elofootball": "Southampton FC",
+  "id": "3061",
+  "match": "exato"
+ },
+ "Spezia Calcio": {
+  "elofootball": "Spezia Calcio",
+  "id": "3092",
+  "match": "exato"
+ },
+ "Stade de Reims": {
+  "elofootball": "Stade de Reims",
+  "id": "3164",
+  "match": "exato"
+ },
+ "Torino FC": {
+  "elofootball": "Torino FC",
+  "id": "3334",
+  "match": "exato"
+ },
+ "Tottenham Hotspur": {
+  "elofootball": "Tottenham Hotspur",
+  "id": "3343",
+  "match": "exato"
+ },
+ "Toulouse FC": {
+  "elofootball": "Toulouse FC",
+  "id": "3344",
+  "match": "exato"
+ },
+ "UD Almería": {
+  "elofootball": "UD Almería",
+  "id": "3420",
+  "match": "exato"
+ },
+ "US Cremonese": {
+  "elofootball": "US Cremonese",
+  "id": "3488",
+  "match": "exato"
+ },
+ "Valencia CF": {
+  "elofootball": "Valencia CF",
+  "id": "3516",
+  "match": "exato"
+ },
+ "VfB Stuttgart": {
+  "elofootball": "VfB Stuttgart",
+  "id": "3560",
+  "match": "exato"
+ },
+ "VfL Bochum": {
+  "elofootball": "VfL Bochum",
+  "id": "3567",
+  "match": "exato"
+ },
+ "VfL Wolfsburg": {
+  "elofootball": "VfL Wolfsburg",
+  "id": "3579",
+  "match": "exato"
+ },
+ "Villarreal CF": {
+  "elofootball": "Villarreal CF",
+  "id": "3615",
+  "match": "exato"
+ },
+ "Werder Bremen": {
+  "elofootball": "Werder Bremen",
+  "id": "3670",
+  "match": "exato"
+ },
+ "West Ham United": {
+  "elofootball": "West Ham United",
+  "id": "3673",
+  "match": "exato"
+ },
+ "Wolverhampton Wanderers": {
+  "elofootball": "Wolverhampton Wanderers",
+  "id": "3693",
+  "match": "exato"
+ }
+}
