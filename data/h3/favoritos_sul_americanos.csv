@@ -1,0 +1,14 @@
+competicao,temporada,time1,time2,favorito,p_fav,mercado,odd_fav,odd_azarao,casa,fonte,status
+Libertadores,2021,Palmeiras,Flamengo,Flamengo,0.637,quem levanta a taça,1.45,2.54,KTO,trivela.com.br (guia de apostas pré-final),ok
+Libertadores,2022,Flamengo,Athletico-PR,Flamengo,0.770,quem levanta a taça (probabilidade publicada),,,Betfair,bnldata.com.br 28/10/2022,ok
+Libertadores,2023,Fluminense,Boca Juniors,Fluminense,0.645,quem levanta a taça,1.44,2.62,Bet365,depor.com (cuotas final),ok
+Libertadores,2024,Atlético-MG,Botafogo,Botafogo,0.635,1X2 sem empate,2.14,3.73,Pinnacle,trivela.com.br,ok
+Libertadores,2025,Palmeiras,Flamengo,,,1X2 sem empate,2.70,2.80,BetMGM,opovo.com.br (odds de 14/11/2025),sem favorito (diferença < 5 p.p.)
+Libertadores,2026,Palmeiras,Estudiantes,Palmeiras,0.662,1X2 sem empate,2.08,4.08,1xBet,prensafutbol.cl (odds de 27/11/2026),ok
+Sul-Americana,2021,Athletico-PR,Red Bull Bragantino,,,1X2 sem empate,2.66,2.71,KTO,lance.com.br,sem favorito (diferença < 5 p.p.)
+Sul-Americana,2022,São Paulo,Independiente del Valle,São Paulo,0.730,1X2 sem empate,1.85,5.00,agregador OddsChecker (casa não nomeada),oddschecker.com 30/09/2022,revisar: casa não nomeada
+Sul-Americana,2023,LDU Quito,Fortaleza,Fortaleza,0.706,1X2 sem empate,2.00,4.80,agregador Football Whispers (casa não nomeada),footballwhispers.com,revisar: casa não nomeada (Betano só publica Fortaleza 1.95)
+Sul-Americana,2024,Racing,Cruzeiro,Racing,0.540,quem levanta a taça (probabilidade publicada),,,Betfair,flashscore/soccerway (Betfair 54% x 46%),ok
+Sul-Americana,2025,Lanús,Atlético-MG,Atlético-MG,0.571,1X2 sem empate,2.40,3.20,BetMGM,opovo.com.br (odds de 14/11/2025),ok
+Sul-Americana,2026,Atlético-MG,Boca Juniors,Boca Juniors,,1X2,2.05–2.45,,não nomeada,sopacultural.com,sem odds completas: sai do teste salvo nova fonte
+Copa do Brasil,2026,Grêmio,Palmeiras,Palmeiras,,1X2,1.57,,não nomeada,oddslot.com,sem odds completas: sai do teste salvo nova fonte
