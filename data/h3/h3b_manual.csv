@@ -1,0 +1,27 @@
+competicao,temporada,fase,data,hora_local,fuso,time1,time2,placar,vencedor,estadio,lat,lon,neutro,mandante_se_nao_neutro,fonte
+Copa da Alemanha,2025-26,Quartas,2026-02-03,20:45,Europe/Berlin,Bayer Leverkusen,FC St. Pauli,3-0,Bayer Leverkusen,BayArena,51.0383,7.0022,False,Bayer Leverkusen,bundesliga.com (calendário e placar)
+Copa da Alemanha,2025-26,Quartas,2026-02-04,20:45,Europe/Berlin,Holstein Kiel,VfB Stuttgart,0-3,VfB Stuttgart,Holstein-Stadion,54.3490,10.1239,False,Holstein Kiel,bundesliga.com; dfb.de
+Copa da Alemanha,2025-26,Quartas,2026-02-10,20:45,Europe/Berlin,Hertha BSC,SC Freiburg,1-1 (4-5 pên.),SC Freiburg,Olympiastadion Berlin,52.5147,13.2395,False,Hertha BSC,dfb.de (FAQ quartas)
+Copa da Alemanha,2025-26,Quartas,2026-02-11,20:45,Europe/Berlin,Bayern München,RB Leipzig,2-0,Bayern München,Allianz Arena,48.2188,11.6247,False,Bayern München,dfb.de (FAQ quartas)
+Copa da Alemanha,2025-26,Semifinal,2026-04-22,20:45,Europe/Berlin,Bayer Leverkusen,Bayern München,0-2,Bayern München,BayArena,51.0383,7.0022,False,Bayer Leverkusen,dfb.de (FAQ semis)
+Copa da Alemanha,2025-26,Semifinal,2026-04-23,20:45,Europe/Berlin,VfB Stuttgart,SC Freiburg,2-1 (prorr.),VfB Stuttgart,MHP Arena,48.7922,9.2320,False,VfB Stuttgart,dfb.de (FAQ semis)
+Copa da Inglaterra,2025-26,Quartas,2026-04-04,12:45,Europe/London,Manchester City,Liverpool FC,4-0,Manchester City,Etihad Stadium,53.4831,-2.2004,False,Manchester City,thefa.com (programação das quartas); thescore.com
+Copa da Inglaterra,2025-26,Quartas,2026-04-04,17:15,Europe/London,Chelsea FC,Port Vale,7-0,Chelsea FC,Stamford Bridge,51.4817,-0.1910,False,Chelsea FC,thefa.com; supersport.com
+Copa da Inglaterra,2025-26,Quartas,2026-04-04,20:00,Europe/London,Southampton FC,Arsenal FC,2-1,Southampton FC,St Mary's Stadium,50.9058,-1.3911,False,Southampton FC,thefa.com; thescore.com
+Copa da Inglaterra,2025-26,Quartas,2026-04-05,16:30,Europe/London,West Ham United,Leeds United,empate (Leeds nos pênaltis),Leeds United,London Stadium,51.5387,-0.0166,False,West Ham United,thefa.com (relato do jogo)
+Copa da Inglaterra,2025-26,Semifinal,2026-04-25,17:15,Europe/London,Manchester City,Southampton FC,2-1,Manchester City,Wembley,51.5560,-0.2795,True,,wembleystadium.com; espn.com
+Copa da Inglaterra,2025-26,Semifinal,2026-04-26,15:00,Europe/London,Chelsea FC,Leeds United,1-0,Chelsea FC,Wembley,51.5560,-0.2795,True,,thefa.com (árbitros das semis); wembleystadium.com
+Copa da Espanha,2025-26,Quartas,2026-02-03,21:00,Europe/Madrid,Albacete,FC Barcelona,1-2,FC Barcelona,Carlos Belmonte,38.9894,-1.8549,False,Albacete,rfef.es (horários das quartas); espn
+Copa da Espanha,2025-26,Quartas,2026-02-04,21:00,Europe/Madrid,Deportivo Alavés,Real Sociedad,2-3,Real Sociedad,Mendizorroza,42.8372,-2.6880,False,Deportivo Alavés,rfef.es; espn
+Copa da Espanha,2025-26,Quartas,2026-02-04,21:00,Europe/Madrid,Valencia CF,Athletic Bilbao,1-2,Athletic Bilbao,Mestalla,39.4746,-0.3583,False,Valencia CF,rfef.es; espn
+Copa da Espanha,2025-26,Quartas,2026-02-05,21:00,Europe/Madrid,Real Betis,Atlético Madrid,0-5,Atlético Madrid,La Cartuja (casa provisória do Betis),37.4166,-6.0059,False,Real Betis,rfef.es; espn
+Copa da Itália,2025-26,Quartas,2026-02-04,21:00,Europe/Rome,Inter,Torino FC,2-1,Inter,U-Power Stadium (Monza; San Siro ocupado pelos Jogos de Inverno),45.5822,9.3081,False,Inter,lapresse.it; espn
+Copa da Itália,2025-26,Quartas,2026-02-05,21:00,Europe/Rome,Atalanta,Juventus,3-0,Atalanta,New Balance Arena (Bérgamo),45.7089,9.6808,False,Atalanta,lapresse.it; sport.sky.it
+Copa da Itália,2025-26,Quartas,2026-02-10,21:00,Europe/Rome,SSC Napoli,Como 1907,1-1 (6-7 pên.),Como 1907,Stadio Diego Armando Maradona,40.8280,14.1931,False,SSC Napoli,fantamaster.it; sport.sky.it
+Copa da Itália,2025-26,Quartas,2026-02-11,21:00,Europe/Rome,Bologna FC,Lazio Roma,1-1 (1-4 pên.),Lazio Roma,Stadio Renato Dall'Ara,44.4922,11.3098,False,Bologna FC,sport.sky.it
+Copa da França,2020-21,Quartas,2021-04-20,18:45,Europe/Paris,Rumilly-Vallières,Toulouse FC,2-0,Rumilly-Vallières,Parc des Sports (Annecy),45.9070,6.1240,False,Rumilly-Vallières,fbref.com (página de 2020-21)
+Copa da França,2020-21,Quartas,2021-04-20,21:00,Europe/Paris,Canet Roussillon,Montpellier HSC,1-2,Montpellier HSC,Stade Gilbert Brutus (Perpignan),42.7140,2.8735,False,Canet Roussillon,fbref.com (página de 2020-21)
+Copa da França,2020-21,Quartas,2021-04-21,18:45,Europe/Paris,Paris Saint-Germain FC,Angers SCO,5-0,Paris Saint-Germain FC,Parc des Princes,48.8414,2.2530,False,Paris Saint-Germain FC,fbref.com (página de 2020-21)
+Copa da França,2020-21,Quartas,2021-04-21,21:10,Europe/Paris,Olympique Lyonnais,AS Monaco,0-2,AS Monaco,Matmut Stadium de Gerland,45.7238,4.8322,False,Olympique Lyonnais,fbref.com (página de 2020-21)
+Copa da França,2020-21,Semifinal,2021-05-12,21:00,Europe/Paris,Montpellier HSC,Paris Saint-Germain FC,2-2 (5-6 pên.),Paris Saint-Germain FC,Stade de la Mosson,43.6220,3.8120,False,Montpellier HSC,fbref.com (página de 2020-21)
+Copa da França,2020-21,Semifinal,2021-05-13,21:15,Europe/Paris,Rumilly-Vallières,AS Monaco,1-5,AS Monaco,Parc des Sports (Annecy),45.9070,6.1240,False,Rumilly-Vallières,fbref.com (página de 2020-21)
