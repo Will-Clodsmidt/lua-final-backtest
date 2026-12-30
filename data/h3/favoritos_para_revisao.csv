@@ -1,0 +1,293 @@
+hipotese,competicao,temporada,fase,data,time1,time2,favorito,p_fav,fonte_favorito,situacao,vencedor,favorito_venceu
+H3a,Champions League,2020-21,Final,2021-05-29,Manchester City,Chelsea FC,Manchester City,0.703,Elo elofootball,ok,Chelsea FC,não
+H3a,Champions League,2021-22,Final,2022-05-28,Liverpool FC,Real Madrid,Liverpool FC,0.644,Elo elofootball,ok,Real Madrid,não
+H3a,Champions League,2022-23,Final,2023-06-10,Manchester City,Inter,Manchester City,0.716,Elo elofootball,ok,Manchester City,sim
+H3a,Champions League,2023-24,Final,2024-06-01,Borussia Dortmund,Real Madrid CF,Real Madrid CF,0.716,Elo elofootball,ok,Real Madrid CF,sim
+H3a,Champions League,2024-25,Final,2025-05-31,Paris Saint-Germain FC,FC Internazionale Milano,Paris Saint-Germain FC,0.529,Elo elofootball,sem favorito (|Δ|<25),Paris Saint-Germain FC,
+H3a,Champions League,2025-26,Final,2026-05-30,Paris Saint-Germain FC,Arsenal FC,Arsenal FC,0.546,Elo elofootball,ok,Paris Saint-Germain FC,não
+H3a,Conference League,2021-22,Final,2022-05-25,AS Roma,Feyenoord,AS Roma,0.569,Elo elofootball,ok,AS Roma,sim
+H3a,Conference League,2022-23,Final,2023-06-07,ACF Fiorentina,West Ham United,West Ham United,0.51,Elo elofootball,sem favorito (|Δ|<25),West Ham United,
+H3a,Conference League,2023-24,Final,2024-05-29,Olympiakos Piraeus,ACF Fiorentina,ACF Fiorentina,0.513,Elo elofootball,sem favorito (|Δ|<25),Olympiakos Piraeus,
+H3a,Conference League,2024-25,Final,2025-05-28,Real Betis,Chelsea FC,Chelsea FC,0.651,Elo elofootball,ok,Chelsea FC,sim
+H3a,Conference League,2025-26,Final,2026-05-27,Crystal Palace,Rayo Vallecano,Crystal Palace,0.569,Elo elofootball,ok,Crystal Palace,sim
+H3a,Copa da Alemanha,2020-21,Final,2021-05-13,RB Leipzig,Borussia Dortmund,Borussia Dortmund,0.514,Elo elofootball,sem favorito (|Δ|<25),Borussia Dortmund,
+H3a,Copa da Alemanha,2021-22,Final,2022-05-21,SC Freiburg,RB Leipzig,RB Leipzig,0.655,Elo elofootball,ok,RB Leipzig,sim
+H3a,Copa da Alemanha,2022-23,Final,2023-06-03,RB Leipzig,Eintracht Frankfurt,RB Leipzig,0.733,Elo elofootball,ok,RB Leipzig,sim
+H3a,Copa da Alemanha,2023-24,Final,2024-05-25,1. FC Kaiserslautern,Bayer Leverkusen,Bayer Leverkusen,0.956,Elo elofootball,ok,Bayer Leverkusen,sim
+H3a,Copa da Alemanha,2024-25,Final,2025-05-24,Arminia Bielefeld,VfB Stuttgart,VfB Stuttgart,0.867,Elo elofootball,ok,VfB Stuttgart,sim
+H3a,Copa da Alemanha,2025-26,Final,2026-05-23,Bayern München,VfB Stuttgart,Bayern München,0.856,Elo elofootball,ok,Bayern München,sim
+H3a,Copa da Espanha,2019-20,Final,2021-04-03,Real Sociedad,Athletic Bilbao,Real Sociedad,0.522,Elo elofootball,sem favorito (|Δ|<25),Real Sociedad,
+H3a,Copa da Espanha,2020-21,Final,2021-04-17,FC Barcelona,Athletic Bilbao,FC Barcelona,0.785,Elo elofootball,ok,FC Barcelona,sim
+H3a,Copa da Espanha,2021-22,Final,2022-04-23,Real Betis,Valencia CF,Real Betis,0.617,Elo elofootball,ok,Real Betis,sim
+H3a,Copa da Espanha,2022-23,Final,2023-05-06,Real Madrid,CA Osasuna,Real Madrid,0.866,Elo elofootball,ok,Real Madrid,sim
+H3a,Copa da Espanha,2023-24,Final,2024-04-06,Athletic Bilbao,RCD Mallorca,Athletic Bilbao,0.729,Elo elofootball,ok,Athletic Bilbao,sim
+H3a,Copa da Espanha,2024-25,Final,2025-04-26,FC Barcelona,Real Madrid,FC Barcelona,0.59,Elo elofootball,ok,FC Barcelona,sim
+H3a,Copa da Espanha,2025-26,Final,2026-04-18,Atlético Madrid,Real Sociedad,Atlético Madrid,0.709,Elo elofootball,ok,Real Sociedad,não
+H3a,Copa da França,2020-21,Final,2021-05-19,AS Monaco,Paris SG,Paris SG,0.745,Elo elofootball,ok,Paris SG,sim
+H3a,Copa da França,2021-22,Final,2022-05-07,OGC Nice,FC Nantes,OGC Nice,0.571,Elo elofootball,ok,FC Nantes,não
+H3a,Copa da França,2022-23,Final,2023-04-29,FC Nantes,Toulouse FC,Toulouse FC,0.513,Elo elofootball,sem favorito (|Δ|<25),Toulouse FC,
+H3a,Copa da França,2023-24,Final,2024-05-25,Olympique Lyonnais,Paris SG,Paris SG,0.759,Elo elofootball,ok,Paris SG,sim
+H3a,Copa da França,2024-25,Final,2025-05-24,Paris SG,Stade de Reims,Paris SG,0.936,Elo elofootball,ok,Paris SG,sim
+H3a,Copa da França,2025-26,Final,2026-05-22,RC Lens,OGC Nice,RC Lens,0.77,Elo elofootball,ok,RC Lens,sim
+H3a,Copa da Inglaterra,2020-21,Final,2021-05-15,Chelsea FC,Leicester City,Chelsea FC,0.68,Elo elofootball,ok,Leicester City,não
+H3a,Copa da Inglaterra,2021-22,Final,2022-05-14,Chelsea FC,Liverpool FC,Liverpool FC,0.705,Elo elofootball,ok,Liverpool FC,sim
+H3a,Copa da Inglaterra,2022-23,Final,2023-06-03,Manchester City,Manchester United,Manchester City,0.776,Elo elofootball,ok,Manchester City,sim
+H3a,Copa da Inglaterra,2023-24,Final,2024-05-25,Manchester City,Manchester United,Manchester City,0.872,Elo elofootball,ok,Manchester United,não
+H3a,Copa da Inglaterra,2024-25,Final,2025-05-17,Crystal Palace,Manchester City,Manchester City,0.647,Elo elofootball,ok,Crystal Palace,não
+H3a,Copa da Inglaterra,2025-26,Final,2026-05-16,Chelsea FC,Manchester City,Manchester City,0.762,Elo elofootball,ok,Manchester City,sim
+H3a,Copa da Itália,2020-21,Final,2021-05-19,Atalanta,Juventus,Juventus,0.506,Elo elofootball,sem favorito (|Δ|<25),Juventus,
+H3a,Copa da Itália,2021-22,Final,2022-05-11,Juventus,Inter,Inter,0.598,Elo elofootball,ok,Inter,sim
+H3a,Copa da Itália,2022-23,Final,2023-05-24,ACF Fiorentina,Inter,Inter,0.767,Elo elofootball,ok,Inter,sim
+H3a,Copa da Itália,2023-24,Final,2024-05-15,Atalanta,Juventus,Atalanta,0.602,Elo elofootball,ok,Juventus,não
+H3a,Copa da Itália,2024-25,Final,2025-05-14,AC Milan,Bologna FC,AC Milan,0.567,Elo elofootball,ok,Bologna FC,não
+H3a,Copa da Itália,2025-26,Final,2026-05-13,Lazio,Inter,Inter,0.69,Elo elofootball,ok,Inter,sim
+H3a,Copa do Brasil,2026,Final,2026-12-06,Grêmio,Palmeiras,Palmeiras,0.793,odds agregador SportyTrader (casa não nomeada) (1X2 sem empate),ok,Palmeiras,sim
+H3a,Copa do Mundo,2010,Final,2010-07-11,Netherlands,Spain,Spain,0.513,Elo eloratings.net,sem favorito (|Δ|<25),Spain,
+H3a,Copa do Mundo,2014,Final,2014-07-13,Germany,Argentina,Germany,0.665,Elo eloratings.net,ok,Germany,sim
+H3a,Copa do Mundo,2018,Final,2018-07-15,France,Croatia,France,0.673,Elo eloratings.net,ok,France,sim
+H3a,Copa do Mundo,2022,Final,2022-12-18,Argentina,France,Argentina,0.606,Elo eloratings.net,ok,Argentina,sim
+H3a,Copa do Mundo,2026,Final,2026-07-19,Spain,Argentina,Spain,0.546,Elo eloratings.net,ok,Spain,sim
+H3a,Europa League,2020-21,Final,2021-05-26,Villarreal CF,Manchester United,Manchester United,0.595,Elo elofootball,ok,Villarreal CF,não
+H3a,Europa League,2021-22,Final,2022-05-18,Eintracht Frankfurt,Rangers FC,Eintracht Frankfurt,0.512,Elo elofootball,sem favorito (|Δ|<25),Eintracht Frankfurt,
+H3a,Europa League,2022-23,Final,2023-05-31,Sevilla FC,AS Roma,Sevilla FC,0.519,Elo elofootball,sem favorito (|Δ|<25),Sevilla FC,
+H3a,Europa League,2023-24,Final,2024-05-22,Atalanta,Bayer Leverkusen,Bayer Leverkusen,0.658,Elo elofootball,ok,Atalanta,não
+H3a,Europa League,2024-25,Final,2025-05-21,Tottenham Hotspur,Manchester United,Manchester United,0.54,Elo elofootball,ok,Tottenham Hotspur,não
+H3a,Europa League,2025-26,Final,2026-05-20,SC Freiburg,Aston Villa,Aston Villa,0.699,Elo elofootball,ok,Aston Villa,sim
+H3a,Libertadores,2021,Final,2021-11-27,Palmeiras,Flamengo,Flamengo,0.637,odds KTO (quem levanta a taça),ok,Palmeiras,não
+H3a,Libertadores,2022,Final,2022-10-29,Flamengo,Athletico-PR,Flamengo,0.77,odds Betfair (quem levanta a taça (probabilidade publicada)),ok,Flamengo,sim
+H3a,Libertadores,2023,Final,2023-11-04,Fluminense,Boca Juniors,Fluminense,0.645,odds Bet365 (quem levanta a taça),ok,Fluminense,sim
+H3a,Libertadores,2024,Final,2024-11-30,Atlético-MG,Botafogo,Botafogo,0.635,odds Pinnacle (1X2 sem empate),ok,Botafogo,sim
+H3a,Libertadores,2025,Final,2025-11-29,Palmeiras,Flamengo,,,odds BetMGM (1X2 sem empate),sem favorito (diferença < 5 p.p.),Flamengo,
+H3a,Libertadores,2026,Final,2026-11-28,Palmeiras,Estudiantes,Palmeiras,0.662,odds 1xBet (1X2 sem empate),ok,Palmeiras,sim
+H3a,Sul-Americana,2021,Final,2021-11-20,Athletico-PR,Red Bull Bragantino,,,odds KTO (1X2 sem empate),sem favorito (diferença < 5 p.p.),Athletico-PR,
+H3a,Sul-Americana,2022,Final,2022-10-01,São Paulo,Independiente del Valle,São Paulo,0.73,odds agregador OddsChecker (casa não nomeada) (1X2 sem empate),ok,Independiente del Valle,não
+H3a,Sul-Americana,2023,Final,2023-10-28,LDU Quito,Fortaleza,Fortaleza,0.706,odds agregador Football Whispers (casa não nomeada) (1X2 sem empate),ok,LDU Quito,não
+H3a,Sul-Americana,2024,Final,2024-11-23,Racing,Cruzeiro,Racing,0.54,odds Betfair (quem levanta a taça (probabilidade publicada)),ok,Racing,sim
+H3a,Sul-Americana,2025,Final,2025-11-22,Lanús,Atlético-MG,Atlético-MG,0.571,odds BetMGM (1X2 sem empate),ok,Lanús,não
+H3a,Sul-Americana,2026,Final,2026-11-21,Atlético-MG,Boca Juniors,Boca Juniors,0.589,odds bet365 (quem levanta a taça),ok,Boca Juniors,sim
+H3b,Copa da Alemanha,2020-21,Quartas,2021-03-02,Bor. Mönchengladbach,Borussia Dortmund,Borussia Dortmund,0.534,Elo elofootball,sem favorito (|Δ|<25),Borussia Dortmund,
+H3b,Copa da Alemanha,2020-21,Quartas,2021-03-03,RB Leipzig,VfL Wolfsburg,RB Leipzig,0.706,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2020-21,Quartas,2021-03-03,Rot-Weiss Essen,Holstein Kiel,Holstein Kiel,0.765,Elo elofootball,ok,Holstein Kiel,sim
+H3b,Copa da Alemanha,2020-21,Quartas,2021-04-07,Jahn Regensburg,Werder Bremen,Werder Bremen,0.763,Elo elofootball,ok,Werder Bremen,sim
+H3b,Copa da Alemanha,2020-21,Semifinal,2021-04-30,Werder Bremen,RB Leipzig,RB Leipzig,0.767,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2020-21,Semifinal,2021-05-01,Borussia Dortmund,Holstein Kiel,Borussia Dortmund,0.921,Elo elofootball,ok,Borussia Dortmund,sim
+H3b,Copa da Alemanha,2021-22,Quartas,2022-03-01,1. FC Union Berlin,FC St. Pauli,1. FC Union Berlin,0.825,Elo elofootball,ok,1. FC Union Berlin,sim
+H3b,Copa da Alemanha,2021-22,Quartas,2022-03-02,Hannover 96,RB Leipzig,RB Leipzig,0.874,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2021-22,Quartas,2022-03-02,VfL Bochum,SC Freiburg,SC Freiburg,0.584,Elo elofootball,ok,SC Freiburg,sim
+H3b,Copa da Alemanha,2021-22,Quartas,2022-03-02,Hamburger SV,Karlsruher SC,Hamburger SV,0.708,Elo elofootball,ok,Hamburger SV,sim
+H3b,Copa da Alemanha,2021-22,Semifinal,2022-04-19,Hamburger SV,SC Freiburg,SC Freiburg,0.729,Elo elofootball,ok,SC Freiburg,sim
+H3b,Copa da Alemanha,2021-22,Semifinal,2022-04-20,RB Leipzig,1. FC Union Berlin,RB Leipzig,0.812,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2022-23,Quartas,2023-04-04,Bayern München,SC Freiburg,Bayern München,0.907,Elo elofootball,ok,SC Freiburg,não
+H3b,Copa da Alemanha,2022-23,Quartas,2023-04-04,Eintracht Frankfurt,1. FC Union Berlin,Eintracht Frankfurt,0.52,Elo elofootball,sem favorito (|Δ|<25),Eintracht Frankfurt,
+H3b,Copa da Alemanha,2022-23,Quartas,2023-04-05,RB Leipzig,Borussia Dortmund,RB Leipzig,0.564,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2022-23,Quartas,2023-04-05,1. FC Nürnberg,VfB Stuttgart,VfB Stuttgart,0.678,Elo elofootball,ok,VfB Stuttgart,sim
+H3b,Copa da Alemanha,2022-23,Semifinal,2023-05-02,SC Freiburg,RB Leipzig,SC Freiburg,0.506,Elo elofootball,sem favorito (|Δ|<25),RB Leipzig,
+H3b,Copa da Alemanha,2022-23,Semifinal,2023-05-03,VfB Stuttgart,Eintracht Frankfurt,Eintracht Frankfurt,0.581,Elo elofootball,ok,Eintracht Frankfurt,sim
+H3b,Copa da Alemanha,2023-24,Quartas,2024-01-30,FC St. Pauli,Fortuna Düsseldorf,FC St. Pauli,0.665,Elo elofootball,ok,Fortuna Düsseldorf,não
+H3b,Copa da Alemanha,2023-24,Quartas,2024-01-31,Hertha BSC,1. FC Kaiserslautern,Hertha BSC,0.758,Elo elofootball,ok,1. FC Kaiserslautern,não
+H3b,Copa da Alemanha,2023-24,Quartas,2024-02-06,Bayer Leverkusen,VfB Stuttgart,Bayer Leverkusen,0.772,Elo elofootball,ok,Bayer Leverkusen,sim
+H3b,Copa da Alemanha,2023-24,Quartas,2024-03-12,1. FC Saarbrücken,Bor. Mönchengladbach,Bor. Mönchengladbach,0.782,Elo elofootball,ok,1. FC Saarbrücken,não
+H3b,Copa da Alemanha,2023-24,Semifinal,2024-04-02,1. FC Saarbrücken,1. FC Kaiserslautern,1. FC Saarbrücken,0.578,Elo elofootball,ok,1. FC Kaiserslautern,não
+H3b,Copa da Alemanha,2023-24,Semifinal,2024-04-03,Bayer Leverkusen,Fortuna Düsseldorf,Bayer Leverkusen,0.932,Elo elofootball,ok,Bayer Leverkusen,sim
+H3b,Copa da Alemanha,2024-25,Quartas,2025-02-04,VfB Stuttgart,FC Augsburg,VfB Stuttgart,0.762,Elo elofootball,ok,VfB Stuttgart,sim
+H3b,Copa da Alemanha,2024-25,Quartas,2025-02-05,Bayer Leverkusen,1. FC Köln,Bayer Leverkusen,0.937,Elo elofootball,ok,Bayer Leverkusen,sim
+H3b,Copa da Alemanha,2024-25,Quartas,2025-02-25,Arminia Bielefeld,Werder Bremen,Werder Bremen,0.797,Elo elofootball,ok,Arminia Bielefeld,não
+H3b,Copa da Alemanha,2024-25,Quartas,2025-02-26,RB Leipzig,VfL Wolfsburg,RB Leipzig,0.675,Elo elofootball,ok,RB Leipzig,sim
+H3b,Copa da Alemanha,2024-25,Semifinal,2025-04-01,Arminia Bielefeld,Bayer Leverkusen,Bayer Leverkusen,0.946,Elo elofootball,ok,Arminia Bielefeld,não
+H3b,Copa da Alemanha,2024-25,Semifinal,2025-04-02,VfB Stuttgart,RB Leipzig,VfB Stuttgart,0.539,Elo elofootball,ok,VfB Stuttgart,sim
+H3b,Copa da Alemanha,2025-26,Quartas,2026-02-03,Bayer Leverkusen,FC St. Pauli,Bayer Leverkusen,0.905,Elo elofootball,ok,Bayer Leverkusen,sim
+H3b,Copa da Alemanha,2025-26,Quartas,2026-02-04,Holstein Kiel,VfB Stuttgart,VfB Stuttgart,0.826,Elo elofootball,ok,VfB Stuttgart,sim
+H3b,Copa da Alemanha,2025-26,Quartas,2026-02-10,Hertha BSC,SC Freiburg,SC Freiburg,0.719,Elo elofootball,ok,SC Freiburg,sim
+H3b,Copa da Alemanha,2025-26,Quartas,2026-02-11,Bayern München,RB Leipzig,Bayern München,0.888,Elo elofootball,ok,Bayern München,sim
+H3b,Copa da Alemanha,2025-26,Semifinal,2026-04-22,Bayer Leverkusen,Bayern München,Bayern München,0.768,Elo elofootball,ok,Bayern München,sim
+H3b,Copa da Alemanha,2025-26,Semifinal,2026-04-23,VfB Stuttgart,SC Freiburg,VfB Stuttgart,0.625,Elo elofootball,ok,VfB Stuttgart,sim
+H3b,Copa da Espanha,2020-21,Quartas,2021-02-02,UD Almería,Sevilla FC,Sevilla FC,0.797,Elo elofootball,ok,Sevilla FC,sim
+H3b,Copa da Espanha,2020-21,Quartas,2021-02-03,Granada CF,FC Barcelona,FC Barcelona,0.725,Elo elofootball,ok,FC Barcelona,sim
+H3b,Copa da Espanha,2020-21,Quartas,2021-02-03,Levante UD,Villarreal CF,Villarreal CF,0.557,Elo elofootball,ok,Levante UD,não
+H3b,Copa da Espanha,2020-21,Quartas,2021-02-04,Real Betis,Athletic Bilbao,Real Betis,0.566,Elo elofootball,ok,Athletic Bilbao,não
+H3b,Copa da Espanha,2021-22,Quartas,2022-02-02,Valencia CF,Cádiz CF,Valencia CF,0.776,Elo elofootball,ok,Valencia CF,sim
+H3b,Copa da Espanha,2021-22,Quartas,2022-02-02,Rayo Vallecano,RCD Mallorca,Rayo Vallecano,0.669,Elo elofootball,ok,Rayo Vallecano,sim
+H3b,Copa da Espanha,2021-22,Quartas,2022-02-03,Real Sociedad,Real Betis,Real Sociedad,0.559,Elo elofootball,ok,Real Betis,não
+H3b,Copa da Espanha,2021-22,Quartas,2022-02-03,Athletic Bilbao,Real Madrid,Real Madrid,0.751,Elo elofootball,ok,Athletic Bilbao,não
+H3b,Copa da Espanha,2022-23,Quartas,2023-01-25,CA Osasuna,Sevilla FC,CA Osasuna,0.534,Elo elofootball,sem favorito (|Δ|<25),CA Osasuna,
+H3b,Copa da Espanha,2022-23,Quartas,2023-01-25,FC Barcelona,Real Sociedad,FC Barcelona,0.748,Elo elofootball,ok,FC Barcelona,sim
+H3b,Copa da Espanha,2022-23,Quartas,2023-01-26,Valencia CF,Athletic Bilbao,Valencia CF,0.524,Elo elofootball,sem favorito (|Δ|<25),Athletic Bilbao,
+H3b,Copa da Espanha,2022-23,Quartas,2023-01-26,Real Madrid,Atlético Madrid,Real Madrid,0.812,Elo elofootball,ok,Real Madrid,sim
+H3b,Copa da Espanha,2023-24,Quartas,2024-01-23,RC Celta,Real Sociedad,Real Sociedad,0.729,Elo elofootball,ok,Real Sociedad,sim
+H3b,Copa da Espanha,2023-24,Quartas,2024-01-24,Athletic Bilbao,FC Barcelona,FC Barcelona,0.537,Elo elofootball,ok,Athletic Bilbao,não
+H3b,Copa da Espanha,2023-24,Quartas,2024-01-24,RCD Mallorca,Girona FC,Girona FC,0.644,Elo elofootball,ok,RCD Mallorca,não
+H3b,Copa da Espanha,2023-24,Quartas,2024-01-25,Atlético Madrid,Sevilla FC,Atlético Madrid,0.858,Elo elofootball,ok,Atlético Madrid,sim
+H3b,Copa da Espanha,2024-25,Quartas,2025-02-04,Atlético Madrid,Getafe CF,Atlético Madrid,0.874,Elo elofootball,ok,Atlético Madrid,sim
+H3b,Copa da Espanha,2024-25,Quartas,2025-02-05,CD Leganés,Real Madrid,Real Madrid,0.885,Elo elofootball,ok,Real Madrid,sim
+H3b,Copa da Espanha,2024-25,Quartas,2025-02-06,Real Sociedad,CA Osasuna,Real Sociedad,0.64,Elo elofootball,ok,Real Sociedad,sim
+H3b,Copa da Espanha,2024-25,Quartas,2025-02-06,Valencia CF,FC Barcelona,FC Barcelona,0.837,Elo elofootball,ok,FC Barcelona,sim
+H3b,Copa da Espanha,2025-26,Quartas,2026-02-03,Albacete,FC Barcelona,FC Barcelona,0.949,Elo elofootball,ok,FC Barcelona,sim
+H3b,Copa da Espanha,2025-26,Quartas,2026-02-04,Deportivo Alavés,Real Sociedad,Deportivo Alavés,0.516,Elo elofootball,sem favorito (|Δ|<25),Real Sociedad,
+H3b,Copa da Espanha,2025-26,Quartas,2026-02-04,Valencia CF,Athletic Bilbao,Valencia CF,0.553,Elo elofootball,ok,Athletic Bilbao,não
+H3b,Copa da Espanha,2025-26,Quartas,2026-02-05,Real Betis,Atlético Madrid,Atlético Madrid,0.574,Elo elofootball,ok,Atlético Madrid,sim
+H3b,Copa da França,2020-21,Quartas,2021-04-20,Rumilly-Vallières,Toulouse FC,,,Elo elofootball,sem Elo (clube amador): decidir,Rumilly-Vallières,
+H3b,Copa da França,2020-21,Quartas,2021-04-20,Canet Roussillon,Montpellier HSC,,,Elo elofootball,sem Elo (clube amador): decidir,Montpellier HSC,
+H3b,Copa da França,2020-21,Quartas,2021-04-21,Paris Saint-Germain FC,Angers SCO,Paris Saint-Germain FC,0.948,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2020-21,Quartas,2021-04-21,Olympique Lyonnais,AS Monaco,Olympique Lyonnais,0.675,Elo elofootball,ok,AS Monaco,não
+H3b,Copa da França,2020-21,Semifinal,2021-05-12,Montpellier HSC,Paris Saint-Germain FC,Paris Saint-Germain FC,0.827,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2020-21,Semifinal,2021-05-13,Rumilly-Vallières,AS Monaco,,,Elo elofootball,sem Elo (clube amador): decidir,AS Monaco,
+H3b,Copa da França,2021-22,Quartas,2022-02-08,AS Monaco,Amiens SC,AS Monaco,0.92,Elo elofootball,ok,AS Monaco,sim
+H3b,Copa da França,2021-22,Quartas,2022-02-09,Bergerac Périgord FC,FC Versailles 78,,,Elo elofootball,sem Elo (clube amador): decidir,FC Versailles 78,
+H3b,Copa da França,2021-22,Quartas,2022-02-09,OGC Nice,Olympique de Marseille,OGC Nice,0.534,Elo elofootball,sem favorito (|Δ|<25),OGC Nice,
+H3b,Copa da França,2021-22,Quartas,2022-02-10,FC Nantes,SC Bastia,FC Nantes,0.815,Elo elofootball,ok,FC Nantes,sim
+H3b,Copa da França,2021-22,Semifinal,2022-03-01,OGC Nice,FC Versailles 78,,,Elo elofootball,sem Elo (clube amador): decidir,OGC Nice,
+H3b,Copa da França,2021-22,Semifinal,2022-03-02,FC Nantes,AS Monaco,AS Monaco,0.569,Elo elofootball,ok,FC Nantes,não
+H3b,Copa da França,2022-23,Quartas,2023-02-28,Olympique Lyonnais,Grenoble Foot 38,Olympique Lyonnais,0.892,Elo elofootball,ok,Olympique Lyonnais,sim
+H3b,Copa da França,2022-23,Quartas,2023-03-01,FC Nantes,RC Lens,RC Lens,0.599,Elo elofootball,ok,FC Nantes,não
+H3b,Copa da França,2022-23,Quartas,2023-03-01,Toulouse FC,Rodez AF,Toulouse FC,0.891,Elo elofootball,ok,Toulouse FC,sim
+H3b,Copa da França,2022-23,Quartas,2023-03-01,Olympique de Marseille,FC Annecy,Olympique de Marseille,0.945,Elo elofootball,ok,FC Annecy,não
+H3b,Copa da França,2022-23,Semifinal,2023-04-05,FC Nantes,Olympique Lyonnais,Olympique Lyonnais,0.583,Elo elofootball,ok,FC Nantes,não
+H3b,Copa da França,2022-23,Semifinal,2023-04-06,FC Annecy,Toulouse FC,Toulouse FC,0.741,Elo elofootball,ok,Toulouse FC,sim
+H3b,Copa da França,2023-24,Quartas,2024-02-27,Olympique Lyonnais,RC Strasbourg,Olympique Lyonnais,0.684,Elo elofootball,ok,Olympique Lyonnais,sim
+H3b,Copa da França,2023-24,Quartas,2024-02-28,FC Rouen,Valenciennes FC,FC Rouen,0.689,Elo elofootball,ok,Valenciennes FC,não
+H3b,Copa da França,2023-24,Quartas,2024-02-29,Le Puy Foot 43,Stade Rennais,,,Elo elofootball,sem Elo (clube amador): decidir,Stade Rennais,
+H3b,Copa da França,2023-24,Quartas,2024-03-13,Paris Saint-Germain FC,OGC Nice,Paris Saint-Germain FC,0.867,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2023-24,Semifinal,2024-04-02,Olympique Lyonnais,Valenciennes FC,Olympique Lyonnais,0.943,Elo elofootball,ok,Olympique Lyonnais,sim
+H3b,Copa da França,2023-24,Semifinal,2024-04-03,Paris Saint-Germain FC,Stade Rennais,Paris Saint-Germain FC,0.833,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2024-25,Quartas,2025-02-25,Angers SCO,Stade de Reims,Angers SCO,0.576,Elo elofootball,ok,Stade de Reims,não
+H3b,Copa da França,2024-25,Quartas,2025-02-25,AS Cannes,EA Guingamp,EA Guingamp,0.542,Elo elofootball,ok,AS Cannes,não
+H3b,Copa da França,2024-25,Quartas,2025-02-26,Stade Brestois 29,USL Dunkerque,Stade Brestois 29,0.863,Elo elofootball,ok,USL Dunkerque,não
+H3b,Copa da França,2024-25,Quartas,2025-02-26,Stade Briochin,Paris Saint-Germain FC,Paris Saint-Germain FC,0.986,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2024-25,Semifinal,2025-04-01,USL Dunkerque,Paris Saint-Germain FC,Paris Saint-Germain FC,0.962,Elo elofootball,ok,Paris Saint-Germain FC,sim
+H3b,Copa da França,2024-25,Semifinal,2025-04-02,AS Cannes,Stade de Reims,Stade de Reims,0.679,Elo elofootball,ok,Stade de Reims,sim
+H3b,Copa da França,2025-26,Quartas,2026-03-03,RC Strasbourg,Stade de Reims,RC Strasbourg,0.841,Elo elofootball,ok,RC Strasbourg,sim
+H3b,Copa da França,2025-26,Quartas,2026-03-04,FC Lorient,OGC Nice,FC Lorient,0.667,Elo elofootball,ok,OGC Nice,não
+H3b,Copa da França,2025-26,Quartas,2026-03-04,Olympique de Marseille,Toulouse FC,Olympique de Marseille,0.753,Elo elofootball,ok,Toulouse FC,não
+H3b,Copa da França,2025-26,Quartas,2026-03-05,Olympique Lyonnais,RC Lens,Olympique Lyonnais,0.628,Elo elofootball,ok,RC Lens,não
+H3b,Copa da França,2025-26,Semifinal,2026-04-21,RC Lens,Toulouse FC,RC Lens,0.783,Elo elofootball,ok,RC Lens,sim
+H3b,Copa da França,2025-26,Semifinal,2026-04-22,RC Strasbourg,OGC Nice,RC Strasbourg,0.778,Elo elofootball,ok,OGC Nice,não
+H3b,Copa da Inglaterra,2020-21,Quartas,2021-03-20,AFC Bournemouth,Southampton FC,Southampton FC,0.598,Elo elofootball,ok,Southampton FC,sim
+H3b,Copa da Inglaterra,2020-21,Quartas,2021-03-20,Everton FC,Manchester City,Manchester City,0.824,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2020-21,Quartas,2021-03-21,Chelsea FC,Sheffield United,Chelsea FC,0.919,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Inglaterra,2020-21,Quartas,2021-03-21,Leicester City,Manchester United,Manchester United,0.583,Elo elofootball,ok,Leicester City,não
+H3b,Copa da Inglaterra,2020-21,Semifinal,2021-04-17,Chelsea FC,Manchester City,Manchester City,0.736,Elo elofootball,ok,Chelsea FC,não
+H3b,Copa da Inglaterra,2020-21,Semifinal,2021-04-18,Leicester City,Southampton FC,Leicester City,0.67,Elo elofootball,ok,Leicester City,sim
+H3b,Copa da Inglaterra,2021-22,Quartas,2022-03-19,Middlesbrough FC,Chelsea FC,Chelsea FC,0.93,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Inglaterra,2021-22,Quartas,2022-03-20,Crystal Palace,Everton FC,Crystal Palace,0.671,Elo elofootball,ok,Crystal Palace,sim
+H3b,Copa da Inglaterra,2021-22,Quartas,2022-03-20,Southampton FC,Manchester City,Manchester City,0.838,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2021-22,Quartas,2022-03-20,Nottingham Forest,Liverpool FC,Liverpool FC,0.934,Elo elofootball,ok,Liverpool FC,sim
+H3b,Copa da Inglaterra,2021-22,Semifinal,2022-04-16,Manchester City,Liverpool FC,Liverpool FC,0.517,Elo elofootball,sem favorito (|Δ|<25),Liverpool FC,
+H3b,Copa da Inglaterra,2021-22,Semifinal,2022-04-17,Chelsea FC,Crystal Palace,Chelsea FC,0.809,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Inglaterra,2022-23,Quartas,2023-03-18,Manchester City,Burnley FC,Manchester City,0.923,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2022-23,Quartas,2023-03-19,Sheffield United,Blackburn Rovers,Sheffield United,0.707,Elo elofootball,ok,Sheffield United,sim
+H3b,Copa da Inglaterra,2022-23,Quartas,2023-03-19,Brighton & Hove Albion,Grimsby Town,Brighton & Hove Albion,0.987,Elo elofootball,ok,Brighton & Hove Albion,sim
+H3b,Copa da Inglaterra,2022-23,Quartas,2023-03-19,Manchester United,Fulham FC,Manchester United,0.849,Elo elofootball,ok,Manchester United,sim
+H3b,Copa da Inglaterra,2022-23,Semifinal,2023-04-22,Manchester City,Sheffield United,Manchester City,0.948,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2022-23,Semifinal,2023-04-23,Brighton & Hove Albion,Manchester United,Manchester United,0.576,Elo elofootball,ok,Manchester United,sim
+H3b,Copa da Inglaterra,2023-24,Quartas,2024-03-16,Wolverhampton Wanderers,Coventry City,Wolverhampton Wanderers,0.844,Elo elofootball,ok,Coventry City,não
+H3b,Copa da Inglaterra,2023-24,Quartas,2024-03-16,Manchester City,Newcastle United,Manchester City,0.9,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2023-24,Quartas,2024-03-17,Chelsea FC,Leicester City,Chelsea FC,0.74,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Inglaterra,2023-24,Quartas,2024-03-17,Manchester United,Liverpool FC,Liverpool FC,0.692,Elo elofootball,ok,Manchester United,não
+H3b,Copa da Inglaterra,2023-24,Semifinal,2024-04-20,Manchester City,Chelsea FC,Manchester City,0.853,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2023-24,Semifinal,2024-04-21,Coventry City,Manchester United,Manchester United,0.853,Elo elofootball,ok,Manchester United,sim
+H3b,Copa da Inglaterra,2024-25,Quartas,2025-03-29,Fulham FC,Crystal Palace,Fulham FC,0.546,Elo elofootball,ok,Crystal Palace,não
+H3b,Copa da Inglaterra,2024-25,Quartas,2025-03-29,Brighton & Hove Albion,Nottingham Forest,Brighton & Hove Albion,0.653,Elo elofootball,ok,Nottingham Forest,não
+H3b,Copa da Inglaterra,2024-25,Quartas,2025-03-30,Preston North End,Aston Villa,Aston Villa,0.867,Elo elofootball,ok,Aston Villa,sim
+H3b,Copa da Inglaterra,2024-25,Quartas,2025-03-30,AFC Bournemouth,Manchester City,Manchester City,0.569,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2024-25,Semifinal,2025-04-26,Crystal Palace,Aston Villa,Aston Villa,0.627,Elo elofootball,ok,Crystal Palace,não
+H3b,Copa da Inglaterra,2024-25,Semifinal,2025-04-27,Nottingham Forest,Manchester City,Manchester City,0.703,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2025-26,Quartas,2026-04-04,Manchester City,Liverpool FC,Manchester City,0.658,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2025-26,Quartas,2026-04-04,Chelsea FC,Port Vale,Chelsea FC,0.988,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Inglaterra,2025-26,Quartas,2026-04-04,Southampton FC,Arsenal FC,Arsenal FC,0.938,Elo elofootball,ok,Southampton FC,não
+H3b,Copa da Inglaterra,2025-26,Quartas,2026-04-05,West Ham United,Leeds United,West Ham United,0.557,Elo elofootball,ok,Leeds United,não
+H3b,Copa da Inglaterra,2025-26,Semifinal,2026-04-25,Manchester City,Southampton FC,Manchester City,0.916,Elo elofootball,ok,Manchester City,sim
+H3b,Copa da Inglaterra,2025-26,Semifinal,2026-04-26,Chelsea FC,Leeds United,Chelsea FC,0.606,Elo elofootball,ok,Chelsea FC,sim
+H3b,Copa da Itália,2020-21,Quartas,2021-01-26,Inter,AC Milan,Inter,0.671,Elo elofootball,ok,Inter,sim
+H3b,Copa da Itália,2020-21,Quartas,2021-01-27,Juventus,SPAL 2013 Ferrara,Juventus,0.953,Elo elofootball,ok,Juventus,sim
+H3b,Copa da Itália,2020-21,Quartas,2021-01-27,Atalanta,Lazio Roma,Atalanta,0.709,Elo elofootball,ok,Atalanta,sim
+H3b,Copa da Itália,2020-21,Quartas,2021-01-28,SSC Napoli,Spezia Calcio,SSC Napoli,0.853,Elo elofootball,ok,SSC Napoli,sim
+H3b,Copa da Itália,2021-22,Quartas,2022-02-08,Inter,AS Roma,Inter,0.811,Elo elofootball,ok,Inter,sim
+H3b,Copa da Itália,2021-22,Quartas,2022-02-09,AC Milan,Lazio Roma,AC Milan,0.692,Elo elofootball,ok,AC Milan,sim
+H3b,Copa da Itália,2021-22,Quartas,2022-02-10,Juventus,Sassuolo Calcio,Juventus,0.867,Elo elofootball,ok,Juventus,sim
+H3b,Copa da Itália,2021-22,Quartas,2022-02-10,Atalanta,ACF Fiorentina,Atalanta,0.769,Elo elofootball,ok,ACF Fiorentina,não
+H3b,Copa da Itália,2022-23,Quartas,2023-01-31,Inter,Atalanta,Inter,0.766,Elo elofootball,ok,Inter,sim
+H3b,Copa da Itália,2022-23,Quartas,2023-02-01,AS Roma,US Cremonese,AS Roma,0.913,Elo elofootball,ok,US Cremonese,não
+H3b,Copa da Itália,2022-23,Quartas,2023-02-01,ACF Fiorentina,Torino FC,ACF Fiorentina,0.608,Elo elofootball,ok,ACF Fiorentina,sim
+H3b,Copa da Itália,2022-23,Quartas,2023-02-02,Juventus,Lazio Roma,Juventus,0.591,Elo elofootball,ok,Juventus,sim
+H3b,Copa da Itália,2023-24,Quartas,2024-01-09,ACF Fiorentina,Bologna FC,ACF Fiorentina,0.61,Elo elofootball,ok,ACF Fiorentina,sim
+H3b,Copa da Itália,2023-24,Quartas,2024-01-10,AC Milan,Atalanta,AC Milan,0.662,Elo elofootball,ok,Atalanta,não
+H3b,Copa da Itália,2023-24,Quartas,2024-01-10,Lazio Roma,AS Roma,Lazio Roma,0.617,Elo elofootball,ok,Lazio Roma,sim
+H3b,Copa da Itália,2023-24,Quartas,2024-01-11,Juventus,Frosinone Calcio,Juventus,0.874,Elo elofootball,ok,Juventus,sim
+H3b,Copa da Itália,2024-25,Quartas,2025-02-04,Atalanta,Bologna FC,Atalanta,0.761,Elo elofootball,ok,Bologna FC,não
+H3b,Copa da Itália,2024-25,Quartas,2025-02-05,AC Milan,AS Roma,AC Milan,0.684,Elo elofootball,ok,AC Milan,sim
+H3b,Copa da Itália,2024-25,Quartas,2025-02-25,Inter,Lazio Roma,Inter,0.806,Elo elofootball,ok,Inter,sim
+H3b,Copa da Itália,2024-25,Quartas,2025-02-26,Juventus,Empoli FC,Juventus,0.892,Elo elofootball,ok,Empoli FC,não
+H3b,Copa da Itália,2025-26,Quartas,2026-02-04,Inter,Torino FC,Inter,0.915,Elo elofootball,ok,Inter,sim
+H3b,Copa da Itália,2025-26,Quartas,2026-02-05,Atalanta,Juventus,Atalanta,0.522,Elo elofootball,sem favorito (|Δ|<25),Atalanta,
+H3b,Copa da Itália,2025-26,Quartas,2026-02-10,SSC Napoli,Como 1907,SSC Napoli,0.681,Elo elofootball,ok,Como 1907,não
+H3b,Copa da Itália,2025-26,Quartas,2026-02-11,Bologna FC,Lazio Roma,Bologna FC,0.537,Elo elofootball,ok,Lazio Roma,não
+H3b,Copa do Mundo,2010,Oitavas,2010-06-26,Uruguay,South Korea,Uruguay,0.705,Elo eloratings.net,ok,Uruguay,sim
+H3b,Copa do Mundo,2010,Oitavas,2010-06-26,USA,Ghana,USA,0.625,Elo eloratings.net,ok,Ghana,não
+H3b,Copa do Mundo,2010,Oitavas,2010-06-27,Germany,England,England,0.522,Elo eloratings.net,sem favorito (|Δ|<25),Germany,
+H3b,Copa do Mundo,2010,Oitavas,2010-06-27,Argentina,Mexico,Argentina,0.636,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2010,Oitavas,2010-06-28,Netherlands,Slovakia,Netherlands,0.906,Elo eloratings.net,ok,Netherlands,sim
+H3b,Copa do Mundo,2010,Oitavas,2010-06-28,Brazil,Chile,Brazil,0.756,Elo eloratings.net,ok,Brazil,sim
+H3b,Copa do Mundo,2010,Oitavas,2010-06-29,Paraguay,Japan,Paraguay,0.547,Elo eloratings.net,ok,Paraguay,sim
+H3b,Copa do Mundo,2010,Oitavas,2010-06-29,Spain,Portugal,Spain,0.744,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2010,Quartas,2010-07-02,Netherlands,Brazil,Brazil,0.574,Elo eloratings.net,ok,Netherlands,não
+H3b,Copa do Mundo,2010,Quartas,2010-07-02,Uruguay,Ghana,Uruguay,0.735,Elo eloratings.net,ok,Uruguay,sim
+H3b,Copa do Mundo,2010,Quartas,2010-07-03,Argentina,Germany,Argentina,0.514,Elo eloratings.net,sem favorito (|Δ|<25),Germany,
+H3b,Copa do Mundo,2010,Quartas,2010-07-03,Paraguay,Spain,Spain,0.859,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2010,Semifinal,2010-07-06,Uruguay,Netherlands,Netherlands,0.753,Elo eloratings.net,ok,Netherlands,sim
+H3b,Copa do Mundo,2010,Semifinal,2010-07-07,Germany,Spain,Spain,0.559,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-06-28,Brazil,Chile,Brazil,0.785,Elo eloratings.net,ok,Brazil,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-06-28,Colombia,Uruguay,Colombia,0.621,Elo eloratings.net,ok,Colombia,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-06-29,Netherlands,Mexico,Netherlands,0.766,Elo eloratings.net,ok,Netherlands,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-06-29,Costa Rica,Greece,Costa Rica,0.52,Elo eloratings.net,sem favorito (|Δ|<25),Costa Rica,
+H3b,Copa do Mundo,2014,Oitavas,2014-06-30,France,Nigeria,France,0.764,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-06-30,Germany,Algeria,Germany,0.918,Elo eloratings.net,ok,Germany,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-07-01,Argentina,Switzerland,Argentina,0.746,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2014,Oitavas,2014-07-01,Belgium,USA,Belgium,0.554,Elo eloratings.net,ok,Belgium,sim
+H3b,Copa do Mundo,2014,Quartas,2014-07-04,France,Germany,Germany,0.675,Elo eloratings.net,ok,Germany,sim
+H3b,Copa do Mundo,2014,Quartas,2014-07-04,Brazil,Colombia,Brazil,0.685,Elo eloratings.net,ok,Brazil,sim
+H3b,Copa do Mundo,2014,Quartas,2014-07-05,Argentina,Belgium,Argentina,0.684,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2014,Quartas,2014-07-05,Netherlands,Costa Rica,Netherlands,0.842,Elo eloratings.net,ok,Netherlands,sim
+H3b,Copa do Mundo,2014,Semifinal,2014-07-08,Brazil,Germany,Brazil,0.59,Elo eloratings.net,ok,Germany,não
+H3b,Copa do Mundo,2014,Semifinal,2014-07-09,Netherlands,Argentina,Netherlands,0.519,Elo eloratings.net,sem favorito (|Δ|<25),Argentina,
+H3b,Copa do Mundo,2018,Oitavas,2018-06-30,France,Argentina,France,0.627,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2018,Oitavas,2018-06-30,Uruguay,Portugal,Portugal,0.529,Elo eloratings.net,sem favorito (|Δ|<25),Uruguay,
+H3b,Copa do Mundo,2018,Oitavas,2018-07-01,Spain,Russia,Spain,0.827,Elo eloratings.net,ok,Russia,não
+H3b,Copa do Mundo,2018,Oitavas,2018-07-01,Croatia,Denmark,Croatia,0.595,Elo eloratings.net,ok,Croatia,sim
+H3b,Copa do Mundo,2018,Oitavas,2018-07-02,Brazil,Mexico,Brazil,0.848,Elo eloratings.net,ok,Brazil,sim
+H3b,Copa do Mundo,2018,Oitavas,2018-07-02,Belgium,Japan,Belgium,0.843,Elo eloratings.net,ok,Belgium,sim
+H3b,Copa do Mundo,2018,Oitavas,2018-07-03,Sweden,Switzerland,Switzerland,0.56,Elo eloratings.net,ok,Sweden,não
+H3b,Copa do Mundo,2018,Oitavas,2018-07-03,Colombia,England,England,0.507,Elo eloratings.net,sem favorito (|Δ|<25),England,
+H3b,Copa do Mundo,2018,Quartas,2018-07-06,Uruguay,France,France,0.564,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2018,Quartas,2018-07-06,Brazil,Belgium,Brazil,0.7,Elo eloratings.net,ok,Belgium,não
+H3b,Copa do Mundo,2018,Quartas,2018-07-07,Sweden,England,England,0.556,Elo eloratings.net,ok,England,sim
+H3b,Copa do Mundo,2018,Quartas,2018-07-07,Russia,Croatia,Croatia,0.734,Elo eloratings.net,ok,Croatia,sim
+H3b,Copa do Mundo,2018,Semifinal,2018-07-10,France,Belgium,France,0.524,Elo eloratings.net,sem favorito (|Δ|<25),France,
+H3b,Copa do Mundo,2018,Semifinal,2018-07-11,Croatia,England,England,0.566,Elo eloratings.net,ok,Croatia,não
+H3b,Copa do Mundo,2022,Oitavas,2022-12-03,Netherlands,USA,Netherlands,0.768,Elo eloratings.net,ok,Netherlands,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-03,Argentina,Australia,Argentina,0.875,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-04,France,Poland,France,0.722,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-04,England,Senegal,England,0.757,Elo eloratings.net,ok,England,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-05,Japan,Croatia,Croatia,0.643,Elo eloratings.net,ok,Croatia,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-05,Brazil,South Korea,Brazil,0.874,Elo eloratings.net,ok,Brazil,sim
+H3b,Copa do Mundo,2022,Oitavas,2022-12-06,Morocco,Spain,Spain,0.689,Elo eloratings.net,ok,Morocco,não
+H3b,Copa do Mundo,2022,Oitavas,2022-12-06,Portugal,Switzerland,Portugal,0.592,Elo eloratings.net,ok,Portugal,sim
+H3b,Copa do Mundo,2022,Quartas,2022-12-09,Croatia,Brazil,Brazil,0.775,Elo eloratings.net,ok,Croatia,não
+H3b,Copa do Mundo,2022,Quartas,2022-12-09,Netherlands,Argentina,Argentina,0.584,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2022,Quartas,2022-12-10,Morocco,Portugal,Portugal,0.716,Elo eloratings.net,ok,Morocco,não
+H3b,Copa do Mundo,2022,Quartas,2022-12-10,England,France,France,0.533,Elo eloratings.net,sem favorito (|Δ|<25),France,
+H3b,Copa do Mundo,2022,Semifinal,2022-12-13,Argentina,Croatia,Argentina,0.726,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2022,Semifinal,2022-12-14,France,Morocco,France,0.669,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-04,Paraguay,France,France,0.857,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-04,Canada,Morocco,Morocco,0.667,Elo eloratings.net,ok,Morocco,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-05,Brazil,Norway,Brazil,0.636,Elo eloratings.net,ok,Norway,não
+H3b,Copa do Mundo,2026,Oitavas,2026-07-05,Mexico,England,England,0.553,Elo eloratings.net,ok,England,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-06,Portugal,Spain,Spain,0.699,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-06,USA,Belgium,Belgium,0.566,Elo eloratings.net,ok,Belgium,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-07,Argentina,Egypt,Argentina,0.911,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2026,Oitavas,2026-07-07,Switzerland,Colombia,Colombia,0.594,Elo eloratings.net,ok,Switzerland,não
+H3b,Copa do Mundo,2026,Quartas,2026-07-09,France,Morocco,France,0.782,Elo eloratings.net,ok,France,sim
+H3b,Copa do Mundo,2026,Quartas,2026-07-10,Spain,Belgium,Spain,0.777,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2026,Quartas,2026-07-11,Norway,England,England,0.645,Elo eloratings.net,ok,England,sim
+H3b,Copa do Mundo,2026,Quartas,2026-07-11,Argentina,Switzerland,Argentina,0.767,Elo eloratings.net,ok,Argentina,sim
+H3b,Copa do Mundo,2026,Semifinal,2026-07-14,France,Spain,Spain,0.539,Elo eloratings.net,ok,Spain,sim
+H3b,Copa do Mundo,2026,Semifinal,2026-07-15,England,Argentina,Argentina,0.613,Elo eloratings.net,ok,Argentina,sim
